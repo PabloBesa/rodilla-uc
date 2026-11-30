@@ -195,6 +195,7 @@ function horaConOffset(horaBase, indice, minutosPaso) {
 
 function horarioActivoEnFecha(cohorte, residente, fechaISO) {
   const cambio = cohorte.cambio_horario_fecha;
+  if (!cambio) return residente.horario_inicial;
   const otroHorario = residente.horario_inicial === 'H1' ? 'H2' : 'H1';
   return fechaISO < cambio ? residente.horario_inicial : otroHorario;
 }
@@ -239,9 +240,10 @@ function construirGrid(cohorte, feriados, residente, chipClass) {
 
     const fechaISO = isoDate(anio, mesNum, d);
     const esCambio = fechaISO === cambio;
-    const horarioActivo = fechaISO < cambio ? residente.horario_inicial : otroHorario;
+    const horarioActivo = !cambio ? residente.horario_inicial : (fechaISO < cambio ? residente.horario_inicial : otroHorario);
     const clave = DIAS[diaSemana];
-    const ubicacion = cohorte.horarios[horarioActivo][clave];
+    const excepciones = residente.horario_excepciones && residente.horario_excepciones[horarioActivo];
+    const ubicacion = (excepciones && excepciones[clave]) || cohorte.horarios[horarioActivo][clave];
 
     const feriadoTitulo = feriados.get(fechaISO);
     const chips = [];
@@ -296,7 +298,9 @@ function construirSeccionGeneral(cohorte, feriados) {
   const feriadosDelMes = [...feriados.entries()]
     .filter(([fecha]) => fecha.startsWith(`${cohorte.anio}-${pad2(cohorte.mes_num)}`));
 
-  let equipoRows = `<div class="kd-row"><span class="kd-label">Cambio horario</span><span class="kd-val">${fechaCorta(cohorte.cambio_horario_fecha)} — todos cambian de track</span></div>`;
+  let equipoRows = cohorte.cambio_horario_fecha
+    ? `<div class="kd-row"><span class="kd-label">Cambio horario</span><span class="kd-val">${fechaCorta(cohorte.cambio_horario_fecha)} — todos cambian de track</span></div>`
+    : '';
   feriadosDelMes.forEach(([fecha, titulo]) => {
     equipoRows += `<div class="kd-row"><span class="kd-label">Feriado</span><span class="kd-val">${fechaCorta(fecha)} — ${titulo}</span></div>`;
   });
@@ -347,7 +351,7 @@ function construirSeccionResidente(cohorte, feriados, residente, idx) {
   return `
     <div class="section-header"><div class="section-num">${pad2(idx + 1)}</div><div class="section-title">${residente.nombre} &middot; ${residente.anio}<em>Tu rotaci&oacute;n de ${cohorte.mes.split(' ')[0].toLowerCase()}</em></div></div>
     <div class="keydates">
-      <div class="kd-row"><span class="kd-label">Rotaci&oacute;n</span><span class="kd-val">Horario ${residente.horario_inicial.slice(1)} (hasta ${fechaCorta(cohorte.cambio_horario_fecha).split(' ').slice(1).join(' ')}) &rarr; Horario ${otroHorario.slice(1)} (desde ${fechaCorta(cohorte.cambio_horario_fecha)})</span></div>
+      <div class="kd-row"><span class="kd-label">Rotaci&oacute;n</span><span class="kd-val">${cohorte.cambio_horario_fecha ? `Horario ${residente.horario_inicial.slice(1)} (hasta ${fechaCorta(cohorte.cambio_horario_fecha).split(' ').slice(1).join(' ')}) &rarr; Horario ${otroHorario.slice(1)} (desde ${fechaCorta(cohorte.cambio_horario_fecha)})` : `Horario ${residente.horario_inicial.slice(1)} todo el mes — sin cambio de track`}</span></div>
       <div class="kd-row"><span class="kd-label">Presentaci&oacute;n</span><span class="kd-val">${presentTxt}</span></div>
       <div class="kd-row"><span class="kd-label">Feedback</span><span class="kd-val">${horaMitadTxt}${fechaCorta(cohorte.sesiones.final_fecha)} (final) &middot; ${horaFinal} hrs</span></div>
       <div class="kd-row"><span class="kd-label">Pautas</span><span class="kd-val">2 pabell&oacute;n &middot; 2 policl&iacute;nico &middot; visitas &middot; presentaci&oacute;n — coordina con los evaluadores durante el mes</span></div>
