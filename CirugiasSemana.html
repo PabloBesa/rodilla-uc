@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Cirugías de esta Semana — Rodilla UC</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2744; --navy-mid: #243560; --gold: #c8973a; --gold-light: #e8c47a;
+    --gold-pale: #f5e9cc; --cream: #faf8f3; --warm-gray: #f0ece3; --text: #2c2c2c;
+    --text-muted: #5a5a5a; --border: #d4c9b0; --green: #2a6041; --green-light: #e8f2ec;
+    --red-accent: #8b2e2e; --red-light: #f5eaea;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Source Serif 4', Georgia, serif; background: var(--cream); color: var(--text); font-size: 15px; line-height: 1.6; }
+  .page { max-width: 480px; margin: 0 auto; background: white; min-height: 100vh; }
+
+  .header { background: var(--navy); padding: 32px 24px 22px; position: relative; overflow: hidden; }
+  .header::after { content:''; position:absolute; bottom:0; right:0; width:160px; height:100%; background:linear-gradient(135deg, transparent 50%, rgba(200,151,58,0.12) 100%); pointer-events:none; }
+  .header-tag { font-size: 9px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+  .header h1 { font-family: 'Playfair Display', serif; font-size: 23px; font-weight: 700; color: white; line-height: 1.2; }
+  .header h1 span { color: var(--gold-light); }
+  .header-sub { font-size: 12px; color: rgba(255,255,255,0.6); font-style: italic; margin-top: 6px; }
+  .gold-rule { width: 44px; height: 3px; background: var(--gold); margin: 12px 0 0; }
+
+  .content { padding: 20px 20px 50px; }
+  .loading { text-align: center; color: var(--text-muted); padding: 50px 0; font-style: italic; }
+
+  .intro { background: var(--warm-gray); border: 1px solid var(--border); border-radius: 8px; padding: 13px 15px; margin-bottom: 18px; font-size: 12.5px; color: var(--text-muted); line-height: 1.6; }
+  .intro strong { color: var(--navy); }
+  .week-chip { display:inline-block; background: var(--navy); color: var(--gold-light); font-size: 11px; font-weight:600; padding: 3px 10px; border-radius: 20px; margin-bottom: 14px; }
+
+  .toggle-row { display:flex; gap:8px; margin-bottom: 18px; }
+  .toggle-btn { flex:1; padding: 9px; border: 1.5px solid var(--border); border-radius: 8px; background: white; font-family:'Source Serif 4',serif; font-size: 12.5px; color: var(--text-muted); cursor:pointer; }
+  .toggle-btn.active { background: var(--navy); color: var(--gold-light); border-color: var(--navy); font-weight:600; }
+
+  .bloque-title { font-family:'Playfair Display',serif; font-size: 14px; font-weight:600; color: var(--navy); margin: 20px 0 10px; padding-bottom:6px; border-bottom: 1.5px solid var(--border); }
+  .bloque-title:first-child { margin-top: 0; }
+
+  .tema-card { background: var(--cream); border: 1px solid var(--border); border-radius: 8px; padding: 13px 15px; margin-bottom: 9px; cursor: pointer; }
+  .tema-name { font-family:'Playfair Display',serif; font-size: 13.5px; font-weight:600; color: var(--navy); line-height:1.4; }
+  .chip-row { margin-top: 6px; display:flex; flex-wrap:wrap; gap:5px; }
+  .chip { font-size: 10px; font-weight:600; padding: 2px 8px; border-radius: 20px; white-space:nowrap; }
+  .chip-year { background: var(--gold-pale); color: var(--navy); }
+  .chip-eje { background: var(--warm-gray); color: var(--text-muted); }
+  .chip-eje.cx-f { background: var(--gold-pale); color: #7a5010; }
+  .chip-urgencia { background: var(--red-light); color: var(--red-accent); }
+  .tema-detail { display:none; margin-top:10px; padding-top:10px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text); line-height:1.6; }
+  .tema-detail.open { display:block; }
+  .tema-detail .alcance-label { font-size: 10.5px; font-weight:700; color: var(--text-muted); text-transform:uppercase; letter-spacing:0.5px; margin-bottom:3px; }
+  .nota-f { background: var(--gold-pale); border-radius:6px; padding:9px 11px; margin-top:8px; font-size:12px; color:#7a5010; }
+  .nota-urgencia { background: var(--red-light); border-radius:6px; padding:9px 11px; margin-top:8px; font-size:12px; color: var(--red-accent); }
+  .quiz-btn { width:100%; margin-top:10px; padding:10px; background: var(--green); color:white; border:none; border-radius:7px; font-family:'Playfair Display',serif; font-size:13px; font-weight:600; cursor:pointer; }
+
+  .empty-state { text-align:center; padding: 30px 10px; color: var(--text-muted); font-style:italic; font-size:13px; }
+
+  .footer { background: var(--warm-gray); border-top: 1px solid var(--border); padding: 14px 20px; text-align:center; font-size:10.5px; color:var(--text-muted); font-style:italic; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <div class="header-tag">Rodilla UC · Preparación</div>
+    <h1>Cirugías de esta <span>Semana</span></h1>
+    <p class="header-sub">Prepara tu temario según lo que hay en pabellón</p>
+    <div class="gold-rule"></div>
+  </div>
+  <div class="content" id="content">
+    <div class="loading">Cargando…</div>
+  </div>
+  <div class="footer">Equipo de Rodilla UC</div>
+</div>
+
+<script>
+const PROCEDIMIENTOS_URL = 'PENDIENTE_DEPLOY_URL';
+const TEMARIO_URL = 'https://pablobesa.github.io/coordinacion_beca/finales/rodilla_final.json';
+
+// Reglas de coincidencia: para cada tema del temario, palabras clave (sin tildes,
+// minúsculas) que, si aparecen en el nombre del procedimiento programado, marcan
+// ese tema como relevante esta semana. Generoso a propósito — mejor mostrar algo
+// de más que dejar un tema fuera.
+const MATCH_RULES = {
+  'nuevo-artrocentesis': ['artrocentesis', 'infiltracion'],
+  // Las tres entradas meniscales comparten la misma raíz a propósito: la
+  // redacción real (meniscectomía, meniscocapsular, "ambos meniscos", raíz,
+  // discoide) varía demasiado como para separarlas de forma confiable — mejor
+  // mostrar las tres juntas cuando hay cualquier caso meniscal esta semana.
+  'nuevo-meniscal': ['menisc'],
+  'rodilla-053': ['menisc'],
+  'nuevo-reparacion-meniscal': ['menisc'],
+  'nuevo-colaterales': ['colateral'],
+  'nuevo-lcp-esquinas': ['lcp', 'esquina', 'cruzado posterior'],
+  'nuevo-luxacion': ['luxacion', 'multiligamentari'],
+  'rodilla-027': ['aseo articular', 'artritis septica', 'septic'],
+  'nuevo-ipp': ['infeccion periprotesica', 'dair'],
+  'rodilla-033': ['osteocondr', 'smartnails', 'jointrep'],
+  'nuevo-osteonecrosis': ['osteonecrosis'],
+  'nuevo-sobreuso': ['tendinopatia', 'pata de ganso', 'iliotibial', 'poplite'],
+  'rodilla-034': ['diafisiaria'],
+  'rodilla-040': ['femur distal'],
+  'rodilla-041': ['inestabilidad patelar'],
+  'rodilla-042': ['fractura de patela', 'fractura patelar'],
+  'rodilla-043': ['tendon'],
+  'rodilla-044': ['platillo tibial', 'platillos tibiales'],
+  'rodilla-047': ['fijacion externa', 'fijador externo'],
+  'nuevo-fx-periprotesica': ['fractura periprotesica'],
+  'rodilla-051': ['artroscopia diagnostica'],
+  'rodilla-056': ['lca', 'cruzado anterior'],
+  'rodilla-058': ['realineacion patelar'],
+  'rodilla-050': ['osteotomia'],
+  'rodilla-057': ['osteotomia proximal', 'osteotomia tibial'],
+  'rodilla-029': ['protesis', 'endoprotesis', 'artroplastia'],
+  'rodilla-060': ['protesis total', 'endoprotesis total', 'ptr'],
+  'rodilla-061': ['unicompartimental'],
+  'rodilla-059': ['femoropatelar', 'patelofemoral'],
+  'rodilla-030': ['revision de protesis', 'aflojamiento'],
+  'rodilla-062': ['revision de protesis', 'revision protesica']
+};
+
+// Preguntas de autoevaluación por tema — vacío por ahora, se llena más adelante.
+const QUIZ_BANK = {};
+
+let TEMARIO = null;
+
+function normalizar(s) {
+  return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+}
+
+function temasDeLaSemana(procedimientos) {
+  const vistos = new Set();
+  const resultado = [];
+  TEMARIO.temas.forEach(function (t) {
+    const kws = MATCH_RULES[t.id];
+    if (!kws) return;
+    const hit = procedimientos.some(function (p) {
+      const pn = normalizar(p);
+      return kws.some(function (k) { return pn.includes(k); });
+    });
+    if (hit && !vistos.has(t.id)) { vistos.add(t.id); resultado.push(t); }
+  });
+  return resultado;
+}
+
+async function init() {
+  const content = document.getElementById('content');
+  let procedimientos = [];
+  let semanaLabel = '';
+  let errorCarga = false;
+
+  try {
+    const [rTemario, rSemana] = await Promise.all([
+      fetch(TEMARIO_URL + '?t=' + Date.now(), { cache: 'no-store' }),
+      fetch(PROCEDIMIENTOS_URL + '?t=' + Date.now(), { cache: 'no-store' })
+    ]);
+    TEMARIO = await rTemario.json();
+    const semanaData = await rSemana.json();
+    procedimientos = semanaData.procedimientos || [];
+    semanaLabel = semanaData.semana || '';
+  } catch (e) {
+    errorCarga = true;
+  }
+
+  if (!TEMARIO) {
+    content.innerHTML = '<div class="empty-state">No se pudo cargar el temario. Revisa tu conexión e inténtalo de nuevo.</div>';
+    return;
+  }
+
+  const temasSemana = temasDeLaSemana(procedimientos);
+  render(temasSemana, semanaLabel, errorCarga);
+}
+
+function render(temasSemana, semanaLabel, errorCarga) {
+  const content = document.getElementById('content');
+  const intro = `
+    <div class="intro"><strong>Solo tipos de cirugía, nunca pacientes.</strong> Esta lista se genera desde el pabellón de la semana, sin nombres, RUT ni datos clínicos — únicamente qué procedimientos se están haciendo, para que sepas qué repasar.</div>
+    ${semanaLabel ? `<div class="week-chip">Semana: ${esc(semanaLabel)}</div>` : ''}
+    <div class="toggle-row">
+      <button class="toggle-btn active" id="btn-semana" onclick="mostrarVista('semana')">Esta semana</button>
+      <button class="toggle-btn" id="btn-todos" onclick="mostrarVista('todos')">Temario completo</button>
+    </div>
+    <div id="lista-semana"></div>
+    <div id="lista-todos" style="display:none;"></div>
+  `;
+  content.innerHTML = intro;
+
+  const listaSemana = document.getElementById('lista-semana');
+  if (errorCarga) {
+    listaSemana.innerHTML = '<div class="empty-state">No se pudo leer el pabellón de la semana. Prueba con el temario completo mientras se soluciona.</div>';
+  } else if (!temasSemana.length) {
+    listaSemana.innerHTML = '<div class="empty-state">No encontramos temas que calcen con el pabellón de esta semana todavía. Revisa el temario completo.</div>';
+  } else {
+    listaSemana.innerHTML = renderTemas(temasSemana);
+  }
+
+  document.getElementById('lista-todos').innerHTML = renderTemas(TEMARIO.temas);
+}
+
+function mostrarVista(cual) {
+  document.getElementById('btn-semana').classList.toggle('active', cual === 'semana');
+  document.getElementById('btn-todos').classList.toggle('active', cual === 'todos');
+  document.getElementById('lista-semana').style.display = cual === 'semana' ? 'block' : 'none';
+  document.getElementById('lista-todos').style.display = cual === 'todos' ? 'block' : 'none';
+}
+
+function renderTemas(temas) {
+  const bloques = [];
+  const porBloque = {};
+  temas.forEach(function (t) {
+    if (!porBloque[t.bloque]) { porBloque[t.bloque] = []; bloques.push(t.bloque); }
+    porBloque[t.bloque].push(t);
+  });
+  return bloques.map(function (b) {
+    return `<div class="bloque-title">${esc(b)}</div>` + porBloque[b].map(temaCardHTML).join('');
+  }).join('');
+}
+
+function temaCardHTML(t) {
+  const uid = t.id;
+  const tieneQuiz = !!QUIZ_BANK[t.id];
+  return `
+    <div class="tema-card" onclick="toggleTema('${uid}')">
+      <div class="tema-name">${esc(t.tema)}</div>
+      <div class="chip-row">${badgesHTML(t)}</div>
+      <div class="tema-detail" id="detail-${uid}">
+        ${t.alcance ? `<div class="alcance-label">Alcance / dónde enfocar el estudio</div><div>${esc(t.alcance)}</div>` : '<div style="color:var(--text-muted);font-style:italic;">Sin nota de alcance específica — revisa el nivel esperado arriba.</div>'}
+        ${t.ejes && t.ejes.quirurgico === 'F' ? '<div class="nota-f">Cirugía de subespecialista: debes conocer indicaciones, pasos y lógica de la técnica — no se espera que la realices.</div>' : ''}
+        ${t.urgencia ? '<div class="nota-urgencia">Urgencia: se espera reconocimiento y manejo inicial desde R1.</div>' : ''}
+        ${tieneQuiz ? `<button class="quiz-btn" onclick="event.stopPropagation(); iniciarQuiz('${uid}')">Tomar mini quiz</button>` : ''}
+      </div>
+    </div>`;
+}
+
+function badgesHTML(t) {
+  if (!t.ejes) return `<span class="chip chip-year">${esc(t.anio)}</span>`;
+  const cx = t.ejes.quirurgico;
+  const cxClass = cx === 'F' ? ' cx-f' : '';
+  return `<span class="chip chip-eje">Dx ${esc(t.ejes.diagnostico || '—')}</span>`
+    + `<span class="chip chip-eje">Decisión ${esc(t.ejes.decision || '—')}</span>`
+    + `<span class="chip chip-eje${cxClass}">Cirugía ${esc(cx || '—')}</span>`
+    + (t.urgencia ? '<span class="chip chip-urgencia">Urgencia</span>' : '');
+}
+
+function toggleTema(id) {
+  document.getElementById('detail-' + id).classList.toggle('open');
+}
+
+function iniciarQuiz(id) {
+  // Reservado: se implementa cuando existan preguntas en QUIZ_BANK.
+}
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+  });
+}
+
+init();
+</script>
+</body>
+</html>
