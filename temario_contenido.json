@@ -1,0 +1,36 @@
+{
+  "rodilla-056": {
+    "descripcion": "La reconstrucción del ligamento cruzado anterior (LCA) restaura la estabilidad anteroposterior y rotacional de la rodilla tras su rotura, casi siempre en el contexto de trauma deportivo con mecanismo de pivote. Es una de las cirugías artroscópicas más frecuentes del equipo — vas a verla seguido en pabellón durante la rotación.",
+    "recursos": {
+      "diagnostico": [
+        { "tipo": "[BORRADOR] Video", "texto": "Examen físico de rodilla — Lachman y cajón anterior (10 min)" },
+        { "tipo": "[BORRADOR] Lectura", "texto": "Capítulo de rotura de LCA del manual del servicio" }
+      ],
+      "decision": [
+        { "tipo": "[BORRADOR] Guía", "texto": "Indicaciones de reconstrucción vs. manejo conservador según edad y nivel de actividad" },
+        { "tipo": "[BORRADOR] Caso comentado", "texto": "Selección de injerto: autoinjerto HTH vs. STG vs. alogénico" }
+      ],
+      "quirurgico": [
+        { "tipo": "[BORRADOR] Video", "texto": "Reconstrucción de LCA paso a paso — técnica HTH" },
+        { "tipo": "[BORRADOR] Esquema", "texto": "Portales artroscópicos y secuencia quirúrgica" }
+      ]
+    }
+  },
+  "_quiz": {
+    "rodilla-056": {
+      "R1": [
+        { "enunciado": "[BORRADOR] ¿Cuál es la prueba clínica más sensible para evaluar la integridad del LCA en fase aguda?", "opciones": ["Lachman", "Cajón posterior", "Bostezo en varo", "McMurray"], "correcta": 0, "explicacion": "El test de Lachman es el más sensible para rotura de LCA, incluso en fase aguda con dolor y derrame." },
+        { "enunciado": "[BORRADOR] ¿Qué mecanismo de lesión se asocia con mayor frecuencia a la rotura de LCA?", "opciones": ["Valgo + rotación externa con pie fijo", "Hiperextensión pura", "Varo forzado", "Flexión pasiva"], "correcta": 0, "explicacion": "El mecanismo clásico es valgo con rotación, típico de deportes de pivote (fútbol, básquetbol, esquí)." },
+        { "enunciado": "[BORRADOR] Paciente con rotura aguda de LCA y derrame articular importante — ¿cuál es la conducta inicial más adecuada?", "opciones": ["Cirugía de urgencia", "Inmovilización rígida prolongada", "Manejo del derrame/dolor, rango de movimiento y derivación para estudio con RM", "Alta sin seguimiento"], "correcta": 2, "explicacion": "La reconstrucción no es de urgencia; primero se maneja el derrame y se recupera el rango antes de operar." }
+      ],
+      "R2": [
+        { "enunciado": "[BORRADOR] ¿Cuál es una indicación relativa para reconstrucción quirúrgica de LCA sobre el manejo conservador?", "opciones": ["Paciente sedentario de edad avanzada", "Deportista que requiere pivoteo (fútbol, básquetbol)", "Contraindicación médica absoluta para cirugía", "Rodilla estable al examen bajo anestesia"], "correcta": 1, "explicacion": "La demanda funcional de pivoteo es el factor que más inclina hacia la reconstrucción quirúrgica." },
+        { "enunciado": "[BORRADOR] Rotura de LCA con lesión meniscal medial reparable asociada — ¿cómo afecta esto la decisión terapéutica?", "opciones": ["No afecta, se trata cada lesión por separado en tiempos distintos", "Favorece la reconstrucción combinada en el mismo tiempo quirúrgico para proteger la reparación meniscal", "Contraindica la cirugía", "Solo se repara el menisco, nunca el LCA"], "correcta": 1, "explicacion": "Reparar el menisco sin estabilizar el LCA expone la sutura a fuerzas que la hacen fallar — se tratan juntos." }
+      ],
+      "R3": [
+        { "enunciado": "[BORRADOR] En la reconstrucción con autoinjerto de tendones de la pata de ganso (STG), ¿qué se evalúa típicamente para decidir el tipo de fijación?", "opciones": ["Diámetro del injerto", "Color del injerto", "Temperatura ambiente del pabellón", "Marca del instrumental"], "correcta": 0, "explicacion": "El diámetro del injerto condiciona el tipo de fijación (interferencial, suspensoria, etc.) y el túnel a usar." },
+        { "enunciado": "[BORRADOR] ¿Cuál es un objetivo técnico clave al posicionar los túneles femoral y tibial?", "opciones": ["Reproducir la posición anatómica nativa del ligamento", "Ubicarlos lo más centrales posible sin relación con la anatomía nativa", "Evitar el uso de guías artroscópicas", "Maximizar el diámetro del túnel sin límite"], "correcta": 0, "explicacion": "El posicionamiento anatómico de los túneles es lo que más se asocia a buenos resultados funcionales y menor falla del injerto." }
+      ]
+    }
+  }
+}

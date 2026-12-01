@@ -45,6 +45,7 @@
   .recurso-item { font-size: 12.5px; color: var(--text); padding: 6px 0; border-top: 1px solid var(--border); }
   .recurso-item:first-of-type { border-top: none; }
   .recurso-tipo { font-weight:600; color: var(--navy); }
+  .recurso-item a { color: var(--green); text-decoration: underline; }
   .recursos-vacio { font-size: 12px; color: var(--text-muted); font-style: italic; }
 
   .nota-f { background: var(--gold-pale); border-radius:6px; padding:9px 11px; margin-bottom:14px; font-size:12px; color:#7a5010; }
@@ -91,51 +92,16 @@
 
 <script>
 const TEMARIO_URL = 'https://pablobesa.github.io/coordinacion_beca/finales/rodilla_final.json';
+const CONTENIDO_URL = 'temario_contenido.json';
 const NUM_PREGUNTAS = 3; // cuántas preguntas al azar se toman del pool de ese nivel
 
-// Contenido de estudio por tema — vacío hasta que se complete. CONTENT_BANK['rodilla-056']
-// es un PROTOTIPO con marcadores [EJEMPLO] para revisar la estructura con Pablo antes de
-// construir el resto de los 50 temas.
-const CONTENT_BANK = {
-  'rodilla-056': {
-    descripcion: 'La reconstrucción del ligamento cruzado anterior (LCA) restaura la estabilidad anteroposterior y rotacional de la rodilla tras su rotura, casi siempre en el contexto de trauma deportivo con mecanismo de pivote. Es una de las cirugías artroscópicas más frecuentes del equipo — vas a verla seguido en pabellón durante la rotación.',
-    recursos: {
-      diagnostico: [
-        { tipo: '[EJEMPLO] Video', texto: 'Examen físico de rodilla — Lachman y cajón anterior (10 min)' },
-        { tipo: '[EJEMPLO] Lectura', texto: 'Capítulo de rotura de LCA del manual del servicio' }
-      ],
-      decision: [
-        { tipo: '[EJEMPLO] Guía', texto: 'Indicaciones de reconstrucción vs. manejo conservador según edad y nivel de actividad' },
-        { tipo: '[EJEMPLO] Caso comentado', texto: 'Selección de injerto: autoinjerto HTH vs. STG vs. alogénico' }
-      ],
-      quirurgico: [
-        { tipo: '[EJEMPLO] Video', texto: 'Reconstrucción de LCA paso a paso — técnica HTH' },
-        { tipo: '[EJEMPLO] Esquema', texto: 'Portales artroscópicos y secuencia quirúrgica' }
-      ]
-    }
-  }
-};
-
-// Preguntas de autoevaluación — formativas, nunca se guardan. Separado por completo del
-// pool del agente de remediación (eso es otro sistema, con otro propósito). Vacío salvo el
-// prototipo de rodilla-056, marcado [EJEMPLO] para revisión antes de usarlo con residentes.
-const QUIZ_BANK = {
-  'rodilla-056': {
-    R1: [
-      { enunciado: '[EJEMPLO] ¿Cuál es la prueba clínica más sensible para evaluar la integridad del LCA en fase aguda?', opciones: ['Lachman', 'Cajón posterior', 'Bostezo en varo', 'McMurray'], correcta: 0, explicacion: 'El test de Lachman es el más sensible para rotura de LCA, incluso en fase aguda con dolor y derrame.' },
-      { enunciado: '[EJEMPLO] ¿Qué mecanismo de lesión se asocia con mayor frecuencia a la rotura de LCA?', opciones: ['Valgo + rotación externa con pie fijo', 'Hiperextensión pura', 'Varo forzado', 'Flexión pasiva'], correcta: 0, explicacion: 'El mecanismo clásico es valgo con rotación, típico de deportes de pivote (fútbol, básquetbol, esquí).' },
-      { enunciado: '[EJEMPLO] Paciente con rotura aguda de LCA y derrame articular importante — ¿cuál es la conducta inicial más adecuada?', opciones: ['Cirugía de urgencia', 'Inmovilización rígida prolongada', 'Manejo del derrame/dolor, rango de movimiento y derivación para estudio con RM', 'Alta sin seguimiento'], correcta: 2, explicacion: 'La reconstrucción no es de urgencia; primero se maneja el derrame y se recupera el rango antes de operar.' }
-    ],
-    R2: [
-      { enunciado: '[EJEMPLO] ¿Cuál es una indicación relativa para reconstrucción quirúrgica de LCA sobre el manejo conservador?', opciones: ['Paciente sedentario de edad avanzada', 'Deportista que requiere pivoteo (fútbol, básquetbol)', 'Contraindicación médica absoluta para cirugía', 'Rodilla estable al examen bajo anestesia'], correcta: 1, explicacion: 'La demanda funcional de pivoteo es el factor que más inclina hacia la reconstrucción quirúrgica.' },
-      { enunciado: '[EJEMPLO] Rotura de LCA con lesión meniscal medial reparable asociada — ¿cómo afecta esto la decisión terapéutica?', opciones: ['No afecta, se trata cada lesión por separado en tiempos distintos', 'Favorece la reconstrucción combinada en el mismo tiempo quirúrgico para proteger la reparación meniscal', 'Contraindica la cirugía', 'Solo se repara el menisco, nunca el LCA'], correcta: 1, explicacion: 'Reparar el menisco sin estabilizar el LCA expone la sutura a fuerzas que la hacen fallar — se tratan juntos.' }
-    ],
-    F: [
-      { enunciado: '[EJEMPLO] En la reconstrucción con autoinjerto de tendones de la pata de ganso (STG), ¿qué se evalúa típicamente para decidir el tipo de fijación?', opciones: ['Diámetro del injerto', 'Color del injerto', 'Temperatura ambiente del pabellón', 'Marca del instrumental'], correcta: 0, explicacion: 'El diámetro del injerto condiciona el tipo de fijación (interferencial, suspensoria, etc.) y el túnel a usar.' },
-      { enunciado: '[EJEMPLO] ¿Cuál es un objetivo técnico clave al posicionar los túneles femoral y tibial?', opciones: ['Reproducir la posición anatómica nativa del ligamento', 'Ubicarlos lo más centrales posible sin relación con la anatomía nativa', 'Evitar el uso de guías artroscópicas', 'Maximizar el diámetro del túnel sin límite'], correcta: 0, explicacion: 'El posicionamiento anatómico de los túneles es lo que más se asocia a buenos resultados funcionales y menor falla del injerto.' }
-    ]
-  }
-};
+// Contenido de estudio y preguntas de autoevaluación: viven en temario_contenido.json,
+// no aquí, para que crecer a los 50 temas no infle este archivo. Formato:
+// { "<id>": {descripcion, recursos}, ..., "_quiz": { "<id>": {R1:[...], R2:[...], R3:[...]} } }
+// Las preguntas son formativas, nunca se guardan, y están separadas por completo del pool
+// del agente de remediación (otro sistema, otro propósito).
+let CONTENT_BANK = {};
+let QUIZ_BANK = {};
 
 const EJE_LABEL = { diagnostico: 'Diagnóstico', decision: 'Decisión', quirurgico: 'Quirúrgico' };
 let TEMA = null;
@@ -155,8 +121,15 @@ async function init() {
   const id = getParam('id');
   const content = document.getElementById('content');
   try {
-    const res = await fetch(TEMARIO_URL + '?t=' + Date.now(), { cache: 'no-store' });
-    TEMARIO = await res.json();
+    const [rTemario, rContenido] = await Promise.all([
+      fetch(TEMARIO_URL + '?t=' + Date.now(), { cache: 'no-store' }),
+      fetch(CONTENIDO_URL + '?t=' + Date.now(), { cache: 'no-store' })
+    ]);
+    TEMARIO = await rTemario.json();
+    const contenido = await rContenido.json();
+    QUIZ_BANK = contenido._quiz || {};
+    delete contenido._quiz;
+    CONTENT_BANK = contenido;
   } catch (e) {
     content.innerHTML = '<div class="empty-state">No se pudo cargar el temario. Revisa tu conexión e inténtalo de nuevo.</div>';
     return;
@@ -217,7 +190,10 @@ function nivelBlockHTML(titulo, nivel, descripcionEje, recursos) {
     recursosHTML = '<div class="recursos-vacio">Recursos de estudio en construcción para este nivel.</div>';
   } else {
     recursosHTML = recursos.map(function (r) {
-      return '<div class="recurso-item"><span class="recurso-tipo">' + esc(r.tipo) + ':</span> ' + esc(r.texto) + '</div>';
+      const cuerpo = r.link
+        ? '<a href="' + esc(r.link) + '" target="_blank" rel="noopener">' + esc(r.texto) + '</a>'
+        : esc(r.texto);
+      return '<div class="recurso-item"><span class="recurso-tipo">' + esc(r.tipo) + ':</span> ' + cuerpo + '</div>';
     }).join('');
   }
   return '<div class="nivel-block">'
