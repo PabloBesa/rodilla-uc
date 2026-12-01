@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Tema — Rodilla UC</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2744; --navy-mid: #243560; --gold: #c8973a; --gold-light: #e8c47a;
+    --gold-pale: #f5e9cc; --cream: #faf8f3; --warm-gray: #f0ece3; --text: #2c2c2c;
+    --text-muted: #5a5a5a; --border: #d4c9b0; --green: #2a6041; --green-light: #e8f2ec;
+    --red-accent: #8b2e2e; --red-light: #f5eaea;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Source Serif 4', Georgia, serif; background: var(--cream); color: var(--text); font-size: 15px; line-height: 1.6; }
+  .page { max-width: 480px; margin: 0 auto; background: white; min-height: 100vh; }
+
+  .header { background: var(--navy); padding: 26px 24px 20px; position: relative; overflow: hidden; }
+  .header::after { content:''; position:absolute; bottom:0; right:0; width:160px; height:100%; background:linear-gradient(135deg, transparent 50%, rgba(200,151,58,0.12) 100%); pointer-events:none; }
+  .back-link { font-size: 11.5px; color: rgba(255,255,255,0.55); text-decoration:none; display:inline-block; margin-bottom: 10px; }
+  .header-tag { font-size: 9px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+  .header h1 { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: white; line-height: 1.25; }
+  .header-sub { font-size: 12px; color: rgba(255,255,255,0.6); font-style: italic; margin-top: 6px; }
+  .gold-rule { width: 44px; height: 3px; background: var(--gold); margin: 12px 0 0; }
+
+  .content { padding: 20px 20px 50px; }
+  .loading, .empty-state { text-align: center; color: var(--text-muted); padding: 50px 10px; font-style: italic; font-size: 13px; }
+
+  .chip-row { display:flex; flex-wrap:wrap; gap:5px; margin-bottom: 18px; }
+  .chip { font-size: 10px; font-weight:600; padding: 2px 8px; border-radius: 20px; white-space:nowrap; }
+  .chip-eje { background: var(--warm-gray); color: var(--text-muted); }
+  .chip-eje.cx-f { background: var(--gold-pale); color: #7a5010; }
+  .chip-urgencia { background: var(--red-light); color: var(--red-accent); }
+
+  .section-label { font-size: 11px; font-weight:700; text-transform:uppercase; letter-spacing:0.07em; color: rgba(26,39,68,0.5); margin: 22px 0 10px; }
+  .section-label:first-of-type { margin-top: 0; }
+  .desc-box { background: var(--warm-gray); border-radius: 8px; padding: 14px 16px; font-size: 13.5px; line-height: 1.7; }
+
+  .placeholder-tag { display:inline-block; font-size: 9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color: var(--red-accent); background: var(--red-light); padding: 1px 7px; border-radius: 10px; margin-left: 6px; vertical-align: middle; }
+
+  .nivel-block { background: var(--cream); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; }
+  .nivel-head { font-family:'Playfair Display',serif; font-size: 13.5px; font-weight:600; color: var(--navy); margin-bottom: 4px; }
+  .nivel-eje-desc { font-size: 11.5px; color: var(--text-muted); font-style: italic; margin-bottom: 8px; }
+  .recurso-item { font-size: 12.5px; color: var(--text); padding: 6px 0; border-top: 1px solid var(--border); }
+  .recurso-item:first-of-type { border-top: none; }
+  .recurso-tipo { font-weight:600; color: var(--navy); }
+  .recursos-vacio { font-size: 12px; color: var(--text-muted); font-style: italic; }
+
+  .nota-f { background: var(--gold-pale); border-radius:6px; padding:9px 11px; margin-bottom:14px; font-size:12px; color:#7a5010; }
+  .nota-urgencia { background: var(--red-light); border-radius:6px; padding:9px 11px; margin-bottom:14px; font-size:12px; color: var(--red-accent); }
+
+  .nivel-pick-row { display:flex; gap:8px; margin-bottom: 14px; }
+  .nivel-pick-btn { flex:1; padding: 11px; border: 1.5px solid var(--border); border-radius: 8px; background: white; font-family:'Playfair Display',serif; font-size: 14px; font-weight:600; color: var(--navy); cursor:pointer; }
+  .nivel-pick-btn:active, .nivel-pick-btn.picked { background: var(--navy); color: var(--gold-light); border-color: var(--navy); }
+
+  .quiz-sin-preguntas { text-align:center; padding: 20px 10px; color: var(--text-muted); font-style:italic; font-size:13px; background: var(--warm-gray); border-radius:8px; }
+
+  .pregunta-card { background: var(--cream); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
+  .pregunta-num { font-size: 10.5px; font-weight:700; color: var(--text-muted); text-transform:uppercase; letter-spacing:0.5px; margin-bottom: 5px; }
+  .pregunta-enunciado { font-size: 13.5px; color: var(--navy); font-weight:600; margin-bottom: 10px; line-height:1.5; }
+  .opcion-btn { width:100%; text-align:left; padding: 10px 12px; margin-bottom: 7px; border: 1.5px solid var(--border); border-radius: 7px; background: white; font-family:'Source Serif 4',serif; font-size: 13px; color: var(--text); cursor:pointer; }
+  .opcion-btn.correcta { background: var(--green-light); border-color: var(--green); color: var(--green); font-weight:600; }
+  .opcion-btn.incorrecta { background: var(--red-light); border-color: var(--red-accent); color: var(--red-accent); }
+  .opcion-btn:disabled { cursor: default; }
+  .explicacion { font-size: 12.5px; color: var(--text-muted); margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); line-height: 1.6; display:none; }
+  .explicacion.show { display:block; }
+
+  .resultado-box { text-align:center; background: var(--navy); border-radius: 10px; padding: 20px; margin-top: 10px; }
+  .resultado-box .n { font-family:'Playfair Display',serif; font-size: 30px; font-weight:700; color: var(--gold-light); }
+  .resultado-box .d { font-size: 12px; color: rgba(255,255,255,0.65); margin-top: 4px; }
+  .reintentar-btn { width:100%; margin-top: 14px; padding: 11px; background: white; border: 1.5px solid var(--border); border-radius: 8px; font-family:'Source Serif 4',serif; font-size: 13px; color: var(--navy); cursor:pointer; }
+
+  .footer { background: var(--warm-gray); border-top: 1px solid var(--border); padding: 14px 20px; text-align:center; font-size:10.5px; color:var(--text-muted); font-style:italic; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <a class="back-link" href="CirugiasSemana.html">&larr; Cirugías de esta semana</a>
+    <div class="header-tag" id="hdr-bloque">Rodilla UC</div>
+    <h1 id="hdr-tema">Cargando…</h1>
+    <p class="header-sub" id="hdr-sub"></p>
+    <div class="gold-rule"></div>
+  </div>
+  <div class="content" id="content">
+    <div class="loading">Cargando…</div>
+  </div>
+  <div class="footer">Equipo de Rodilla UC</div>
+</div>
+
+<script>
+const TEMARIO_URL = 'https://pablobesa.github.io/coordinacion_beca/finales/rodilla_final.json';
+const NUM_PREGUNTAS = 3; // cuántas preguntas al azar se toman del pool de ese nivel
+
+// Contenido de estudio por tema — vacío hasta que se complete. CONTENT_BANK['rodilla-056']
+// es un PROTOTIPO con marcadores [EJEMPLO] para revisar la estructura con Pablo antes de
+// construir el resto de los 50 temas.
+const CONTENT_BANK = {
+  'rodilla-056': {
+    descripcion: 'La reconstrucción del ligamento cruzado anterior (LCA) restaura la estabilidad anteroposterior y rotacional de la rodilla tras su rotura, casi siempre en el contexto de trauma deportivo con mecanismo de pivote. Es una de las cirugías artroscópicas más frecuentes del equipo — vas a verla seguido en pabellón durante la rotación.',
+    recursos: {
+      diagnostico: [
+        { tipo: '[EJEMPLO] Video', texto: 'Examen físico de rodilla — Lachman y cajón anterior (10 min)' },
+        { tipo: '[EJEMPLO] Lectura', texto: 'Capítulo de rotura de LCA del manual del servicio' }
+      ],
+      decision: [
+        { tipo: '[EJEMPLO] Guía', texto: 'Indicaciones de reconstrucción vs. manejo conservador según edad y nivel de actividad' },
+        { tipo: '[EJEMPLO] Caso comentado', texto: 'Selección de injerto: autoinjerto HTH vs. STG vs. alogénico' }
+      ],
+      quirurgico: [
+        { tipo: '[EJEMPLO] Video', texto: 'Reconstrucción de LCA paso a paso — técnica HTH' },
+        { tipo: '[EJEMPLO] Esquema', texto: 'Portales artroscópicos y secuencia quirúrgica' }
+      ]
+    }
+  }
+};
+
+// Preguntas de autoevaluación — formativas, nunca se guardan. Separado por completo del
+// pool del agente de remediación (eso es otro sistema, con otro propósito). Vacío salvo el
+// prototipo de rodilla-056, marcado [EJEMPLO] para revisión antes de usarlo con residentes.
+const QUIZ_BANK = {
+  'rodilla-056': {
+    R1: [
+      { enunciado: '[EJEMPLO] ¿Cuál es la prueba clínica más sensible para evaluar la integridad del LCA en fase aguda?', opciones: ['Lachman', 'Cajón posterior', 'Bostezo en varo', 'McMurray'], correcta: 0, explicacion: 'El test de Lachman es el más sensible para rotura de LCA, incluso en fase aguda con dolor y derrame.' },
+      { enunciado: '[EJEMPLO] ¿Qué mecanismo de lesión se asocia con mayor frecuencia a la rotura de LCA?', opciones: ['Valgo + rotación externa con pie fijo', 'Hiperextensión pura', 'Varo forzado', 'Flexión pasiva'], correcta: 0, explicacion: 'El mecanismo clásico es valgo con rotación, típico de deportes de pivote (fútbol, básquetbol, esquí).' },
+      { enunciado: '[EJEMPLO] Paciente con rotura aguda de LCA y derrame articular importante — ¿cuál es la conducta inicial más adecuada?', opciones: ['Cirugía de urgencia', 'Inmovilización rígida prolongada', 'Manejo del derrame/dolor, rango de movimiento y derivación para estudio con RM', 'Alta sin seguimiento'], correcta: 2, explicacion: 'La reconstrucción no es de urgencia; primero se maneja el derrame y se recupera el rango antes de operar.' }
+    ],
+    R2: [
+      { enunciado: '[EJEMPLO] ¿Cuál es una indicación relativa para reconstrucción quirúrgica de LCA sobre el manejo conservador?', opciones: ['Paciente sedentario de edad avanzada', 'Deportista que requiere pivoteo (fútbol, básquetbol)', 'Contraindicación médica absoluta para cirugía', 'Rodilla estable al examen bajo anestesia'], correcta: 1, explicacion: 'La demanda funcional de pivoteo es el factor que más inclina hacia la reconstrucción quirúrgica.' },
+      { enunciado: '[EJEMPLO] Rotura de LCA con lesión meniscal medial reparable asociada — ¿cómo afecta esto la decisión terapéutica?', opciones: ['No afecta, se trata cada lesión por separado en tiempos distintos', 'Favorece la reconstrucción combinada en el mismo tiempo quirúrgico para proteger la reparación meniscal', 'Contraindica la cirugía', 'Solo se repara el menisco, nunca el LCA'], correcta: 1, explicacion: 'Reparar el menisco sin estabilizar el LCA expone la sutura a fuerzas que la hacen fallar — se tratan juntos.' }
+    ],
+    F: [
+      { enunciado: '[EJEMPLO] En la reconstrucción con autoinjerto de tendones de la pata de ganso (STG), ¿qué se evalúa típicamente para decidir el tipo de fijación?', opciones: ['Diámetro del injerto', 'Color del injerto', 'Temperatura ambiente del pabellón', 'Marca del instrumental'], correcta: 0, explicacion: 'El diámetro del injerto condiciona el tipo de fijación (interferencial, suspensoria, etc.) y el túnel a usar.' },
+      { enunciado: '[EJEMPLO] ¿Cuál es un objetivo técnico clave al posicionar los túneles femoral y tibial?', opciones: ['Reproducir la posición anatómica nativa del ligamento', 'Ubicarlos lo más centrales posible sin relación con la anatomía nativa', 'Evitar el uso de guías artroscópicas', 'Maximizar el diámetro del túnel sin límite'], correcta: 0, explicacion: 'El posicionamiento anatómico de los túneles es lo que más se asocia a buenos resultados funcionales y menor falla del injerto.' }
+    ]
+  }
+};
+
+const EJE_LABEL = { diagnostico: 'Diagnóstico', decision: 'Decisión', quirurgico: 'Quirúrgico' };
+let TEMA = null;
+let TEMARIO = null;
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+  });
+}
+
+function getParam(name) {
+  return new URLSearchParams(window.location.search).get(name);
+}
+
+async function init() {
+  const id = getParam('id');
+  const content = document.getElementById('content');
+  try {
+    const res = await fetch(TEMARIO_URL + '?t=' + Date.now(), { cache: 'no-store' });
+    TEMARIO = await res.json();
+  } catch (e) {
+    content.innerHTML = '<div class="empty-state">No se pudo cargar el temario. Revisa tu conexión e inténtalo de nuevo.</div>';
+    return;
+  }
+  TEMA = (TEMARIO.temas || []).find(function (t) { return t.id === id; });
+  if (!TEMA) {
+    content.innerHTML = '<div class="empty-state">No encontramos ese tema. Vuelve a la lista e inténtalo de nuevo.</div>';
+    return;
+  }
+  render();
+}
+
+function render() {
+  document.getElementById('hdr-bloque').textContent = TEMA.bloque;
+  document.getElementById('hdr-tema').textContent = TEMA.tema;
+  document.getElementById('hdr-sub').textContent = TEMA.ejes ? 'Nivel por eje — ver abajo' : 'Nivel esperado: ' + TEMA.anio;
+
+  const content = document.getElementById('content');
+  const banco = CONTENT_BANK[TEMA.id];
+
+  let html = '<div class="chip-row">' + badgesHTML(TEMA) + '</div>';
+
+  if (TEMA.ejes && TEMA.ejes.quirurgico === 'F') {
+    html += '<div class="nota-f">Cirugía de subespecialista: debes conocer indicaciones, pasos y lógica de la técnica — no se espera que la realices.</div>';
+  }
+  if (TEMA.urgencia) {
+    html += '<div class="nota-urgencia">Urgencia: se espera reconocimiento y manejo inicial desde R1.</div>';
+  }
+
+  html += '<div class="section-label">Qué es</div>';
+  html += '<div class="desc-box">' + (banco ? esc(banco.descripcion) : (TEMA.alcance ? esc(TEMA.alcance) : 'Descripción en construcción — por ahora, revisa el nivel esperado arriba.')) + (banco ? '' : '') + '</div>';
+
+  html += '<div class="section-label">Dónde estudiar, por nivel</div>';
+  if (TEMA.ejes) {
+    ['diagnostico', 'decision', 'quirurgico'].forEach(function (eje) {
+      const nivel = TEMA.ejes[eje];
+      if (eje === 'quirurgico' && !nivel) {
+        html += nivelBlockHTML('Quirúrgico', '—', 'Sin cirugía específica para este tema.', null);
+        return;
+      }
+      const recursos = banco && banco.recursos ? banco.recursos[eje] : null;
+      html += nivelBlockHTML(EJE_LABEL[eje], nivel, TEMARIO.ejes[eje], recursos);
+    });
+  } else {
+    const recursos = banco && banco.recursos ? banco.recursos.general : null;
+    html += nivelBlockHTML('Nivel esperado', TEMA.anio, '', recursos);
+  }
+
+  html += '<div class="section-label">Prueba de autoevaluación</div>';
+  html += '<div id="quiz-area">' + quizPickerHTML() + '</div>';
+
+  content.innerHTML = html;
+}
+
+function nivelBlockHTML(titulo, nivel, descripcionEje, recursos) {
+  let recursosHTML;
+  if (!recursos || !recursos.length) {
+    recursosHTML = '<div class="recursos-vacio">Recursos de estudio en construcción para este nivel.</div>';
+  } else {
+    recursosHTML = recursos.map(function (r) {
+      return '<div class="recurso-item"><span class="recurso-tipo">' + esc(r.tipo) + ':</span> ' + esc(r.texto) + '</div>';
+    }).join('');
+  }
+  return '<div class="nivel-block">'
+    + '<div class="nivel-head">' + esc(titulo) + (nivel ? ' — ' + esc(nivel) : '') + '</div>'
+    + (descripcionEje ? '<div class="nivel-eje-desc">' + esc(descripcionEje) + '</div>' : '')
+    + recursosHTML
+    + '</div>';
+}
+
+function badgesHTML(t) {
+  if (!t.ejes) return '<span class="chip chip-eje">' + esc(t.anio) + '</span>';
+  const cx = t.ejes.quirurgico;
+  const cxClass = cx === 'F' ? ' cx-f' : '';
+  return '<span class="chip chip-eje">Dx ' + esc(t.ejes.diagnostico || '—') + '</span>'
+    + '<span class="chip chip-eje">Decisión ' + esc(t.ejes.decision || '—') + '</span>'
+    + '<span class="chip chip-eje' + cxClass + '">Cirugía ' + esc(cx || '—') + '</span>'
+    + (t.urgencia ? '<span class="chip chip-urgencia">Urgencia</span>' : '');
+}
+
+function quizPickerHTML() {
+  const banco = QUIZ_BANK[TEMA.id];
+  if (!banco) {
+    return '<div class="quiz-sin-preguntas">Todavía no hay preguntas para este tema.</div>';
+  }
+  return '<p style="font-size:12.5px;color:var(--text-muted);margin-bottom:10px;">Indica tu año de residencia para recibir ' + NUM_PREGUNTAS + ' preguntas al azar de ese nivel.</p>'
+    + '<div class="nivel-pick-row">'
+    + ['R1', 'R2', 'R3'].map(function (r) { return '<button class="nivel-pick-btn" onclick="elegirNivel(\'' + r + '\')">' + r + '</button>'; }).join('')
+    + '</div>';
+}
+
+function elegirNivel(nivel) {
+  const banco = QUIZ_BANK[TEMA.id] && QUIZ_BANK[TEMA.id][nivel];
+  const area = document.getElementById('quiz-area');
+  if (!banco || !banco.length) {
+    area.innerHTML = quizPickerHTML() + '<div class="quiz-sin-preguntas">Todavía no hay preguntas de ' + nivel + ' para este tema.</div>';
+    return;
+  }
+  const preguntas = sortearPreguntas(banco, Math.min(NUM_PREGUNTAS, banco.length));
+  renderQuiz(preguntas);
+}
+
+function sortearPreguntas(pool, n) {
+  const copia = pool.slice();
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = copia[i]; copia[i] = copia[j]; copia[j] = tmp;
+  }
+  return copia.slice(0, n);
+}
+
+let estadoQuiz = { total: 0, correctas: 0, respondidas: 0 };
+
+function renderQuiz(preguntas) {
+  estadoQuiz = { total: preguntas.length, correctas: 0, respondidas: 0 };
+  const area = document.getElementById('quiz-area');
+  area.innerHTML = preguntas.map(function (p, i) { return preguntaCardHTML(p, i); }).join('') + '<div id="resultado-final"></div>';
+  window.PREGUNTAS_ACTUALES = preguntas;
+}
+
+function preguntaCardHTML(p, i) {
+  return '<div class="pregunta-card">'
+    + '<div class="pregunta-num">Pregunta ' + (i + 1) + '</div>'
+    + '<div class="pregunta-enunciado">' + esc(p.enunciado) + '</div>'
+    + p.opciones.map(function (op, oi) {
+        return '<button class="opcion-btn" id="op-' + i + '-' + oi + '" onclick="responder(' + i + ',' + oi + ')">' + esc(op) + '</button>';
+      }).join('')
+    + '<div class="explicacion" id="exp-' + i + '">' + esc(p.explicacion) + '</div>'
+    + '</div>';
+}
+
+function responder(i, oi) {
+  const p = window.PREGUNTAS_ACTUALES[i];
+  const botones = document.querySelectorAll('[id^="op-' + i + '-"]');
+  if (botones[0].disabled) return; // ya respondida
+  botones.forEach(function (b, idx) {
+    b.disabled = true;
+    if (idx === p.correcta) b.classList.add('correcta');
+    else if (idx === oi) b.classList.add('incorrecta');
+  });
+  document.getElementById('exp-' + i).classList.add('show');
+  estadoQuiz.respondidas++;
+  if (oi === p.correcta) estadoQuiz.correctas++;
+  if (estadoQuiz.respondidas === estadoQuiz.total) mostrarResultado();
+}
+
+function mostrarResultado() {
+  document.getElementById('resultado-final').innerHTML =
+    '<div class="resultado-box">'
+    + '<div class="n">' + estadoQuiz.correctas + ' / ' + estadoQuiz.total + '</div>'
+    + '<div class="d">No se guarda — es solo para que sepas si tu estudio va bien.</div>'
+    + '</div>'
+    + '<button class="reintentar-btn" onclick="document.getElementById(\'quiz-area\').innerHTML = quizPickerHTML()">Elegir otro nivel / repetir</button>';
+}
+
+init();
+</script>
+</body>
+</html>
