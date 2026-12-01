@@ -3,33 +3,3117 @@
     "descripcion": "La reconstrucción del ligamento cruzado anterior (LCA) restaura la estabilidad anteroposterior y rotacional de la rodilla tras su rotura, casi siempre en el contexto de trauma deportivo con mecanismo de pivote. Es una de las cirugías artroscópicas más frecuentes del equipo — vas a verla seguido en pabellón durante la rotación.",
     "recursos": {
       "diagnostico": [
-        { "tipo": "[BORRADOR] Video", "texto": "Examen físico de rodilla — Lachman y cajón anterior (10 min)" },
-        { "tipo": "[BORRADOR] Lectura", "texto": "Capítulo de rotura de LCA del manual del servicio" }
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Examen físico de rodilla — Lachman y cajón anterior (10 min)"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Capítulo de rotura de LCA del manual del servicio"
+        }
       ],
       "decision": [
-        { "tipo": "[BORRADOR] Guía", "texto": "Indicaciones de reconstrucción vs. manejo conservador según edad y nivel de actividad" },
-        { "tipo": "[BORRADOR] Caso comentado", "texto": "Selección de injerto: autoinjerto HTH vs. STG vs. alogénico" }
+        {
+          "tipo": "[BORRADOR] Guía",
+          "texto": "Indicaciones de reconstrucción vs. manejo conservador según edad y nivel de actividad"
+        },
+        {
+          "tipo": "[BORRADOR] Caso comentado",
+          "texto": "Selección de injerto: autoinjerto HTH vs. STG vs. alogénico"
+        }
       ],
       "quirurgico": [
-        { "tipo": "[BORRADOR] Video", "texto": "Reconstrucción de LCA paso a paso — técnica HTH" },
-        { "tipo": "[BORRADOR] Esquema", "texto": "Portales artroscópicos y secuencia quirúrgica" }
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Reconstrucción de LCA paso a paso — técnica HTH"
+        },
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Portales artroscópicos y secuencia quirúrgica"
+        }
       ]
     }
   },
   "_quiz": {
     "rodilla-056": {
       "R1": [
-        { "enunciado": "[BORRADOR] ¿Cuál es la prueba clínica más sensible para evaluar la integridad del LCA en fase aguda?", "opciones": ["Lachman", "Cajón posterior", "Bostezo en varo", "McMurray"], "correcta": 0, "explicacion": "El test de Lachman es el más sensible para rotura de LCA, incluso en fase aguda con dolor y derrame." },
-        { "enunciado": "[BORRADOR] ¿Qué mecanismo de lesión se asocia con mayor frecuencia a la rotura de LCA?", "opciones": ["Valgo + rotación externa con pie fijo", "Hiperextensión pura", "Varo forzado", "Flexión pasiva"], "correcta": 0, "explicacion": "El mecanismo clásico es valgo con rotación, típico de deportes de pivote (fútbol, básquetbol, esquí)." },
-        { "enunciado": "[BORRADOR] Paciente con rotura aguda de LCA y derrame articular importante — ¿cuál es la conducta inicial más adecuada?", "opciones": ["Cirugía de urgencia", "Inmovilización rígida prolongada", "Manejo del derrame/dolor, rango de movimiento y derivación para estudio con RM", "Alta sin seguimiento"], "correcta": 2, "explicacion": "La reconstrucción no es de urgencia; primero se maneja el derrame y se recupera el rango antes de operar." }
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la prueba clínica más sensible para evaluar la integridad del LCA en fase aguda?",
+          "opciones": [
+            "Lachman",
+            "Cajón posterior",
+            "Bostezo en varo",
+            "McMurray"
+          ],
+          "correcta": 0,
+          "explicacion": "El test de Lachman es el más sensible para rotura de LCA, incluso en fase aguda con dolor y derrame."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué mecanismo de lesión se asocia con mayor frecuencia a la rotura de LCA?",
+          "opciones": [
+            "Valgo + rotación externa con pie fijo",
+            "Hiperextensión pura",
+            "Varo forzado",
+            "Flexión pasiva"
+          ],
+          "correcta": 0,
+          "explicacion": "El mecanismo clásico es valgo con rotación, típico de deportes de pivote (fútbol, básquetbol, esquí)."
+        },
+        {
+          "enunciado": "[BORRADOR] Paciente con rotura aguda de LCA y derrame articular importante — ¿cuál es la conducta inicial más adecuada?",
+          "opciones": [
+            "Cirugía de urgencia",
+            "Inmovilización rígida prolongada",
+            "Manejo del derrame/dolor, rango de movimiento y derivación para estudio con RM",
+            "Alta sin seguimiento"
+          ],
+          "correcta": 2,
+          "explicacion": "La reconstrucción no es de urgencia; primero se maneja el derrame y se recupera el rango antes de operar."
+        }
       ],
       "R2": [
-        { "enunciado": "[BORRADOR] ¿Cuál es una indicación relativa para reconstrucción quirúrgica de LCA sobre el manejo conservador?", "opciones": ["Paciente sedentario de edad avanzada", "Deportista que requiere pivoteo (fútbol, básquetbol)", "Contraindicación médica absoluta para cirugía", "Rodilla estable al examen bajo anestesia"], "correcta": 1, "explicacion": "La demanda funcional de pivoteo es el factor que más inclina hacia la reconstrucción quirúrgica." },
-        { "enunciado": "[BORRADOR] Rotura de LCA con lesión meniscal medial reparable asociada — ¿cómo afecta esto la decisión terapéutica?", "opciones": ["No afecta, se trata cada lesión por separado en tiempos distintos", "Favorece la reconstrucción combinada en el mismo tiempo quirúrgico para proteger la reparación meniscal", "Contraindica la cirugía", "Solo se repara el menisco, nunca el LCA"], "correcta": 1, "explicacion": "Reparar el menisco sin estabilizar el LCA expone la sutura a fuerzas que la hacen fallar — se tratan juntos." }
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es una indicación relativa para reconstrucción quirúrgica de LCA sobre el manejo conservador?",
+          "opciones": [
+            "Paciente sedentario de edad avanzada",
+            "Deportista que requiere pivoteo (fútbol, básquetbol)",
+            "Contraindicación médica absoluta para cirugía",
+            "Rodilla estable al examen bajo anestesia"
+          ],
+          "correcta": 1,
+          "explicacion": "La demanda funcional de pivoteo es el factor que más inclina hacia la reconstrucción quirúrgica."
+        },
+        {
+          "enunciado": "[BORRADOR] Rotura de LCA con lesión meniscal medial reparable asociada — ¿cómo afecta esto la decisión terapéutica?",
+          "opciones": [
+            "No afecta, se trata cada lesión por separado en tiempos distintos",
+            "Favorece la reconstrucción combinada en el mismo tiempo quirúrgico para proteger la reparación meniscal",
+            "Contraindica la cirugía",
+            "Solo se repara el menisco, nunca el LCA"
+          ],
+          "correcta": 1,
+          "explicacion": "Reparar el menisco sin estabilizar el LCA expone la sutura a fuerzas que la hacen fallar — se tratan juntos."
+        }
       ],
       "R3": [
-        { "enunciado": "[BORRADOR] En la reconstrucción con autoinjerto de tendones de la pata de ganso (STG), ¿qué se evalúa típicamente para decidir el tipo de fijación?", "opciones": ["Diámetro del injerto", "Color del injerto", "Temperatura ambiente del pabellón", "Marca del instrumental"], "correcta": 0, "explicacion": "El diámetro del injerto condiciona el tipo de fijación (interferencial, suspensoria, etc.) y el túnel a usar." },
-        { "enunciado": "[BORRADOR] ¿Cuál es un objetivo técnico clave al posicionar los túneles femoral y tibial?", "opciones": ["Reproducir la posición anatómica nativa del ligamento", "Ubicarlos lo más centrales posible sin relación con la anatomía nativa", "Evitar el uso de guías artroscópicas", "Maximizar el diámetro del túnel sin límite"], "correcta": 0, "explicacion": "El posicionamiento anatómico de los túneles es lo que más se asocia a buenos resultados funcionales y menor falla del injerto." }
+        {
+          "enunciado": "[BORRADOR] En la reconstrucción con autoinjerto de tendones de la pata de ganso (STG), ¿qué se evalúa típicamente para decidir el tipo de fijación?",
+          "opciones": [
+            "Diámetro del injerto",
+            "Color del injerto",
+            "Temperatura ambiente del pabellón",
+            "Marca del instrumental"
+          ],
+          "correcta": 0,
+          "explicacion": "El diámetro del injerto condiciona el tipo de fijación (interferencial, suspensoria, etc.) y el túnel a usar."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es un objetivo técnico clave al posicionar los túneles femoral y tibial?",
+          "opciones": [
+            "Reproducir la posición anatómica nativa del ligamento",
+            "Ubicarlos lo más centrales posible sin relación con la anatomía nativa",
+            "Evitar el uso de guías artroscópicas",
+            "Maximizar el diámetro del túnel sin límite"
+          ],
+          "correcta": 0,
+          "explicacion": "El posicionamiento anatómico de los túneles es lo que más se asocia a buenos resultados funcionales y menor falla del injerto."
+        }
+      ]
+    },
+    "rodilla-009": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué ligamento es el principal responsable de limitar la traslación anterior de la tibia sobre el fémur?",
+          "opciones": [
+            "Ligamento cruzado anterior (LCA)",
+            "Ligamento cruzado posterior (LCP)",
+            "Ligamento colateral medial (LCM)",
+            "Ligamento colateral lateral (LCL)"
+          ],
+          "correcta": 0,
+          "explicacion": "El LCA es el principal restrictor de la traslación anterior de la tibia; el LCP limita la traslación posterior."
+        },
+        {
+          "enunciado": "[BORRADOR] Un paciente presenta inestabilidad al estrés en valgo con la rodilla en extensión completa y en 30° de flexión. ¿Qué estructura es más probable que esté comprometida?",
+          "opciones": [
+            "Ligamento colateral medial superficial",
+            "Ligamento cruzado anterior aislado",
+            "Menisco lateral aislado",
+            "Tendón rotuliano"
+          ],
+          "correcta": 0,
+          "explicacion": "El LCM superficial es el estabilizador primario contra el valgo en todos los ángulos de flexión; su lesión aislada da inestabilidad en valgo a 0° y 30°."
+        }
+      ]
+    },
+    "rodilla-010": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué porcentaje del menisco tiene irrigación suficiente como para cicatrizar tras una sutura (zona roja-roja)?",
+          "opciones": [
+            "Aproximadamente el 25% periférico",
+            "El 100% del menisco",
+            "Solo el borde libre central",
+            "El menisco no tiene ninguna zona vascularizada"
+          ],
+          "correcta": 0,
+          "explicacion": "Solo el 25% periférico (zona roja-roja) tiene vascularización suficiente para cicatrizar; el resto depende de difusión y cicatriza mal."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la función principal del menisco en la rodilla?",
+          "opciones": [
+            "Mejorar la congruencia articular y transmitir/absorber carga",
+            "Limitar exclusivamente la rotación tibial",
+            "Producir líquido sinovial",
+            "Reemplazar la función del cartílago articular"
+          ],
+          "correcta": 0,
+          "explicacion": "El menisco aumenta la congruencia entre fémur y tibia, distribuye la carga y absorbe impacto, protegiendo el cartílago articular."
+        }
+      ]
+    },
+    "rodilla-011": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el mecanismo de trauma más típicamente asociado a una lesión combinada de LCA y menisco medial?",
+          "opciones": [
+            "Valgo con rotación externa y pie fijo",
+            "Hiperextensión pura sin rotación",
+            "Varo forzado de baja energía",
+            "Flexión pasiva sin carga"
+          ],
+          "correcta": 0,
+          "explicacion": "El mecanismo de valgo + rotación con el pie fijo (típico del pivote deportivo) es el clásico para lesión combinada de LCA y estructuras mediales."
+        },
+        {
+          "enunciado": "[BORRADOR] Durante la cicatrización ligamentosa, ¿en qué orden ocurren las fases principales?",
+          "opciones": [
+            "Inflamación, proliferación, remodelación",
+            "Remodelación, inflamación, proliferación",
+            "Proliferación, remodelación, inflamación",
+            "Las tres fases ocurren simultáneamente desde el inicio sin orden"
+          ],
+          "correcta": 0,
+          "explicacion": "La cicatrización de tejido conectivo sigue la secuencia clásica: inflamación inicial, proliferación celular/de matriz, y remodelación progresiva del tejido cicatricial."
+        }
+      ]
+    },
+    "rodilla-015": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿A qué grado de flexión de rodilla se realiza clásicamente el test de Lachman?",
+          "opciones": [
+            "Aproximadamente 20-30°",
+            "0° (extensión completa)",
+            "90°",
+            "120° o más"
+          ],
+          "correcta": 0,
+          "explicacion": "El Lachman se realiza con la rodilla en 20-30° de flexión, el ángulo donde el LCA es más tenso y la prueba es más sensible."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué elemento de la historia clínica orienta más hacia una lesión meniscal que ligamentosa aguda?",
+          "opciones": [
+            "Sensación de bloqueo articular intermitente",
+            "Inestabilidad inmediata al momento del trauma con caída",
+            "Derrame masivo en las primeras 2 horas",
+            "Dolor exclusivamente nocturno sin relación a actividad"
+          ],
+          "correcta": 0,
+          "explicacion": "El bloqueo articular intermitente (mecánico) es más característico de patología meniscal que de una lesión ligamentosa pura."
+        }
+      ]
+    },
+    "rodilla-016": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué score está diseñado específicamente para medir el nivel de actividad deportiva, y no la función o el dolor de la rodilla?",
+          "opciones": [
+            "Tegner Activity Scale",
+            "WOMAC",
+            "Lysholm",
+            "KOOS"
+          ],
+          "correcta": 0,
+          "explicacion": "El Tegner mide nivel de actividad (desde sedentario hasta deporte competitivo de pivote), por lo que casi siempre se reporta junto a un score de función."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Para qué tipo de pacientes está pensado principalmente el WOMAC?",
+          "opciones": [
+            "Pacientes con artrosis de rodilla o cadera",
+            "Deportistas jóvenes con rotura aguda de LCA",
+            "Pacientes pediátricos con dolor de crecimiento",
+            "Pacientes con artritis séptica aguda"
+          ],
+          "correcta": 0,
+          "explicacion": "El WOMAC fue desarrollado para artrosis (rodilla y cadera), evaluando dolor, rigidez y función — no es el score de elección para lesiones ligamentosas agudas."
+        }
+      ]
+    },
+    "rodilla-019": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el examen de elección para evaluar una sospecha de rotura meniscal o ligamentosa de partes blandas?",
+          "opciones": [
+            "Resonancia nuclear magnética (RNM)",
+            "Tomografía axial computada (TAC)",
+            "Radiografía simple",
+            "Cintigrama óseo"
+          ],
+          "correcta": 0,
+          "explicacion": "La RNM es superior para partes blandas (meniscos, ligamentos, cartílago); la TAC es mejor para detalle óseo."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿En qué situación es más útil el cintigrama óseo (medicina nuclear) frente a RNM o TAC?",
+          "opciones": [
+            "Sospecha de patología ósea oculta (infección, tumor, fractura de estrés) no visible en otros estudios",
+            "Evaluación de rutina de una rotura meniscal aguda",
+            "Primera línea para evaluar el LCA",
+            "Reemplazo habitual de la radiografía simple"
+          ],
+          "correcta": 0,
+          "explicacion": "El cintigrama tiene un rol acotado, reservado para cuando se sospecha patología ósea no evidente en TAC/RNM/radiografía."
+        }
+      ]
+    },
+    "rodilla-021": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué mide específicamente el artrómetro KT-1000?",
+          "opciones": [
+            "La traslación anterior de la tibia respecto al fémur, de forma cuantitativa",
+            "La rotación interna/externa de la tibia",
+            "El rango de flexo-extensión activo de la rodilla",
+            "La fuerza muscular del cuádriceps"
+          ],
+          "correcta": 0,
+          "explicacion": "El KT-1000 cuantifica objetivamente la traslación anterior tibial, útil para documentar insuficiencia del LCA de forma reproducible."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿En qué escenario clínico son más útiles las radiografías en estrés (varo/valgo)?",
+          "opciones": [
+            "Sospecha de lesión ligamentosa compleja o multiligamentaria, para cuantificar apertura articular",
+            "Evaluación de rutina de un esguince leve aislado",
+            "Como primera imagen en toda consulta por dolor de rodilla",
+            "Para medir el nivel de actividad deportiva del paciente"
+          ],
+          "correcta": 0,
+          "explicacion": "Las radiografías en estrés aportan un dato objetivo de inestabilidad articular, especialmente valioso en lesiones complejas o multiligamentarias."
+        }
+      ]
+    },
+    "nuevo-artrocentesis": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es un hallazgo del líquido articular que debe hacer sospechar fuertemente una artritis séptica?",
+          "opciones": [
+            "Recuento de leucocitos muy elevado (>50.000/mm³), predominio polimorfonuclear",
+            "Líquido claro y viscoso con escasas células",
+            "Presencia de cristales birrefringentes negativos",
+            "Líquido hemático franco"
+          ],
+          "correcta": 0,
+          "explicacion": "Un recuento leucocitario muy elevado con predominio de polimorfonucleares es muy sugerente de artritis séptica y obliga a descartarla con cultivo."
+        },
+        {
+          "enunciado": "[BORRADOR] Al realizar una artrocentesis de rodilla con técnica estéril, ¿cuál es un principio básico que siempre debe respetarse?",
+          "opciones": [
+            "Delimitar y desinfectar bien el sitio de punción antes de introducir la aguja",
+            "No es necesario usar guantes si el operador es experimentado",
+            "Se puede reutilizar la misma aguja para aspirar e infiltrar en el mismo procedimiento sin cambiarla",
+            "La asepsia solo es relevante si se va a infiltrar, no si solo se aspira"
+          ],
+          "correcta": 0,
+          "explicacion": "La asepsia del sitio de punción es obligatoria siempre, aspire o infiltre, para evitar introducir infección a una articulación nativa."
+        }
+      ]
+    },
+    "rodilla-001": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál reparo óseo se palpa inmediatamente distal a la rótula, en la línea media?",
+          "opciones": [
+            "Tuberosidad tibial",
+            "Cabeza del peroné",
+            "Epicóndilo femoral medial",
+            "Tubérculo de Gerdy"
+          ],
+          "correcta": 0,
+          "explicacion": "La tuberosidad tibial es el reparo palpable distal a la rótula, donde se inserta el tendón patelar."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué reparo óseo lateral es clave identificar antes de un abordaje lateral de rodilla, por su relación con el nervio fibular común?",
+          "opciones": [
+            "Cabeza del peroné",
+            "Epicóndilo femoral medial",
+            "Tubérculo aductor",
+            "Cóndilo tibial medial"
+          ],
+          "correcta": 0,
+          "explicacion": "El nervio fibular común rodea el cuello del peroné inmediatamente distal a su cabeza, por lo que es un reparo clave antes de abordajes laterales."
+        }
+      ]
+    },
+    "rodilla-002": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la estructura neurovascular más profunda (más cercana al hueso) en la fosa poplítea?",
+          "opciones": [
+            "Arteria poplítea",
+            "Vena poplítea",
+            "Nervio tibial",
+            "Nervio fibular común"
+          ],
+          "correcta": 0,
+          "explicacion": "De superficial a profundo el orden es nervio tibial, vena poplítea y luego arteria poplítea, la más profunda."
+        },
+        {
+          "enunciado": "[BORRADOR] Una luxación posterior de rodilla pone en mayor riesgo a qué estructura neurovascular?",
+          "opciones": [
+            "Arteria poplítea",
+            "Nervio safeno",
+            "Vena safena mayor",
+            "Arteria femoral"
+          ],
+          "correcta": 0,
+          "explicacion": "La arteria poplítea está fijada proximal y distalmente, por lo que es especialmente vulnerable a lesión por tracción en luxaciones de rodilla."
+        }
+      ]
+    },
+    "rodilla-003": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué estructura provee la mayor restricción a la traslación anterior de la tibia sobre el fémur?",
+          "opciones": [
+            "Ligamento cruzado anterior",
+            "Ligamento cruzado posterior",
+            "Ligamento colateral medial",
+            "Tendón patelar"
+          ],
+          "correcta": 0,
+          "explicacion": "El LCA es el principal restrictor de la traslación tibial anterior."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué grupo muscular actúa como estabilizador dinámico secundario de la rodilla, complementando a los ligamentos?",
+          "opciones": [
+            "Cuádriceps e isquiotibiales",
+            "Músculos intrínsecos del pie",
+            "Psoas ilíaco",
+            "Músculos paravertebrales"
+          ],
+          "correcta": 0,
+          "explicacion": "El cuádriceps y los isquiotibiales son los principales estabilizadores dinámicos, junto a los ligamentos como estabilizadores estáticos."
+        }
+      ]
+    },
+    "rodilla-004": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué nervio es puramente sensitivo y contribuye a la inervación de la cara medial de la rodilla?",
+          "opciones": [
+            "Nervio safeno",
+            "Nervio tibial",
+            "Nervio fibular común",
+            "Nervio obturador"
+          ],
+          "correcta": 0,
+          "explicacion": "El nervio safeno, rama terminal del nervio femoral, es puramente sensitivo y cubre la cara medial de la rodilla y la pierna."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué nervio es más vulnerable durante un abordaje posterolateral de rodilla por su curso superficial alrededor del cuello del peroné?",
+          "opciones": [
+            "Nervio fibular común",
+            "Nervio tibial",
+            "Nervio safeno",
+            "Nervio obturador"
+          ],
+          "correcta": 0,
+          "explicacion": "El nervio fibular común es superficial y vulnerable al rodear el cuello del peroné, por eso se protege activamente en abordajes posterolaterales."
+        }
+      ]
+    },
+    "rodilla-005": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la bursa más grande de la rodilla, considerada una extensión superior de la cavidad articular?",
+          "opciones": [
+            "Bursa suprapatelar",
+            "Bursa prepatelar",
+            "Bursa anserina",
+            "Bursa infrapatelar profunda"
+          ],
+          "correcta": 0,
+          "explicacion": "La bursa suprapatelar es la más grande y comunica directamente con la cavidad articular."
+        },
+        {
+          "enunciado": "[BORRADOR] Un paciente con dolor e hinchazón localizados ANTERIOR a la rótula, sin derrame articular verdadero, probablemente tiene:",
+          "opciones": [
+            "Bursitis prepatelar",
+            "Artritis séptica",
+            "Rotura de LCA",
+            "Lesión meniscal"
+          ],
+          "correcta": 0,
+          "explicacion": "La bursa prepatelar es subcutánea y no comunica con la articulación, por lo que su inflamación no implica derrame articular verdadero."
+        }
+      ]
+    },
+    "rodilla-006": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la función principal de los meniscos en la rodilla?",
+          "opciones": [
+            "Distribuir la carga axial y aumentar la congruencia articular",
+            "Producir líquido sinovial",
+            "Limitar exclusivamente la rotación interna",
+            "Servir de inserción del LCA"
+          ],
+          "correcta": 0,
+          "explicacion": "Los meniscos distribuyen la carga axial entre fémur y tibia y mejoran la congruencia articular, además de aportar estabilidad."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué tipo de cartílago recubre las superficies articulares de la rodilla?",
+          "opciones": [
+            "Cartílago hialino",
+            "Cartílago elástico",
+            "Fibrocartílago",
+            "Cartílago calcificado exclusivamente"
+          ],
+          "correcta": 0,
+          "explicacion": "Las superficies articulares están recubiertas por cartílago hialino, que permite un deslizamiento de baja fricción."
+        }
+      ]
+    },
+    "rodilla-007": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué factor anatómico contribuye más directamente a la inestabilidad patelofemoral lateral?",
+          "opciones": [
+            "Displasia troclear",
+            "Aumento de la altura del arco plantar",
+            "Disminución del ángulo del tendón de Aquiles",
+            "Hipertrofia del vasto medial"
+          ],
+          "correcta": 0,
+          "explicacion": "La displasia troclear reduce la contención ósea de la rótula, favoreciendo la inestabilidad lateral."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿En qué rango de flexión de rodilla la fuerza de contacto patelofemoral suele ser mayor?",
+          "opciones": [
+            "Flexión profunda (>90°)",
+            "Extensión completa (0°)",
+            "Flexión leve (10-20°)",
+            "No varía con la flexión"
+          ],
+          "correcta": 0,
+          "explicacion": "La fuerza de contacto patelofemoral aumenta progresivamente con la flexión, siendo mayor en flexión profunda."
+        }
+      ]
+    },
+    "rodilla-008": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] En una alineación en varo (genu varo), ¿qué compartimiento recibe sobrecarga?",
+          "opciones": [
+            "Medial",
+            "Lateral",
+            "Patelofemoral",
+            "Ninguno, la carga no cambia"
+          ],
+          "correcta": 0,
+          "explicacion": "El genu varo desplaza el eje mecánico hacia medial, sobrecargando el compartimiento medial — por eso se asocia a artrosis medial."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué estructura meniscal corresponde a cada compartimiento tibiofemoral?",
+          "opciones": [
+            "Cada compartimiento tiene su propio menisco (medial y lateral)",
+            "Solo el compartimiento lateral tiene menisco",
+            "Ambos comparten un menisco único central",
+            "Los meniscos están en el compartimiento patelofemoral"
+          ],
+          "correcta": 0,
+          "explicacion": "Cada compartimiento tibiofemoral (medial y lateral) tiene su propio menisco correspondiente."
+        }
+      ]
+    },
+    "rodilla-050": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el objetivo principal de una osteotomía de corrección alrededor de la rodilla en un paciente joven con artrosis unicompartimental?",
+          "opciones": [
+            "Trasladar la carga mecánica hacia el compartimento sano y descargar el compartimento artrósico",
+            "Fusionar la articulación para eliminar el dolor",
+            "Aumentar la laxitud ligamentosa general",
+            "Reemplazar el cartílago dañado por injerto óseo"
+          ],
+          "correcta": 0,
+          "explicacion": "La osteotomía corrige el eje mecánico para descargar el compartimento enfermo, retrasando la necesidad de artroplastia."
+        },
+        {
+          "enunciado": "[BORRADOR] Un paciente de 45 años, activo, con artrosis medial aislada y deformidad en varo de 8° — ¿qué tipo de osteotomía es la más indicada?",
+          "opciones": [
+            "Osteotomía valguizante de tibia proximal",
+            "Osteotomía varizante de tibia proximal",
+            "Osteotomía de fémur distal en varo",
+            "Artrodesis de rodilla"
+          ],
+          "correcta": 0,
+          "explicacion": "La osteotomía valguizante (apertura medial o cierre lateral) de tibia proximal es la elección clásica para varo con artrosis medial."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo favorece una osteotomía de fémur distal en vez de una osteotomía tibial en un paciente con artrosis lateral y deformidad en valgo?",
+          "opciones": [
+            "Hipoplasia del cóndilo femoral lateral",
+            "Edad menor a 30 años",
+            "Peso corporal bajo",
+            "Buen rango de movimiento preoperatorio"
+          ],
+          "correcta": 0,
+          "explicacion": "Cuando hay hipoplasia del cóndilo femoral lateral, se prefiere la osteotomía femoral distal sobre la tibial."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] Durante una osteotomía tibial de apertura medial (open-wedge), ¿qué maniobra se usa para confirmar que la osteotomía está lista para la distracción?",
+          "opciones": [
+            "El test de rebote en valgo (valgus bounce test)",
+            "El test de Lachman",
+            "El test de aprensión patelar",
+            "El test de cajón posterior"
+          ],
+          "correcta": 0,
+          "explicacion": "El valgus bounce test evalúa si el corte óseo permite una apertura controlada antes de fijar la placa."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es una complicación descrita con mayor frecuencia tras una osteotomía tibial de apertura medial?",
+          "opciones": [
+            "Retardo de consolidación o pseudoartrosis",
+            "Necrosis avascular de cabeza femoral",
+            "Luxación protésica",
+            "Trombosis de vena cava inferior"
+          ],
+          "correcta": 0,
+          "explicacion": "El retardo de consolidación/pseudoartrosis, junto a pérdida de corrección y rigidez, son las complicaciones más reportadas (hasta 29-37% en algunas series)."
+        }
+      ]
+    },
+    "rodilla-057": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la indicación clásica de la osteotomía tibial proximal (HTO)?",
+          "opciones": [
+            "Gonartrosis medial aislada con deformidad en varo en paciente joven y activo",
+            "Gonartrosis tricompartimental en paciente mayor de 70 años",
+            "Inestabilidad multiligamentaria aguda",
+            "Fractura de platillo tibial desplazada"
+          ],
+          "correcta": 0,
+          "explicacion": "La HTO está indicada en artrosis unicompartimental medial con varo, en pacientes jóvenes/activos que quieren postergar una artroplastia."
+        },
+        {
+          "enunciado": "[BORRADOR] Según series reportadas, ¿cuál es aproximadamente la sobrevida a 10 años de una HTO varizante en comparación con una valguizante?",
+          "opciones": [
+            "Varizante ~87%, valguizante 50-85%",
+            "Ambas ~99%",
+            "Varizante 20%, valguizante 90%",
+            "Ninguna supera el 30% a 10 años"
+          ],
+          "correcta": 0,
+          "explicacion": "Las series reportan ~87% de éxito a 10 años para la HTO varizante, algo menor y más variable para la valguizante."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es una ventaja reportada de la técnica de apertura medial (open-wedge) sobre la de cierre lateral (closing-wedge) en la HTO?",
+          "opciones": [
+            "Menor riesgo de lesión del nervio peroneo",
+            "Menor tiempo quirúrgico siempre",
+            "No requiere placa de fijación",
+            "Se realiza sin control radioscópico"
+          ],
+          "correcta": 0,
+          "explicacion": "La parálisis del nervio peroneo es más frecuente con abordajes laterales (closing-wedge); el open-wedge medial tiene menor riesgo."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué estructura anatómica se busca preservar durante el abordaje de una HTO de apertura medial?",
+          "opciones": [
+            "La pata de ganso (pes anserinus)",
+            "El tendón rotuliano",
+            "El nervio peroneo común",
+            "El ligamento colateral lateral"
+          ],
+          "correcta": 0,
+          "explicacion": "El abordaje medial clásico preserva la inserción de la pata de ganso, relevante para la técnica y la rehabilitación posterior."
+        }
+      ]
+    },
+    "rodilla-030": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] En un paciente con prótesis de rodilla y dolor crónico, ¿cuál es el primer paso en el estudio para diferenciar causa séptica de aséptica?",
+          "opciones": [
+            "Hemograma, VHS y PCR en sangre, seguidos de punción articular si están alterados",
+            "Resonancia magnética de rodilla",
+            "Gammagrafía ósea de entrada",
+            "Iniciar antibióticos empíricos de inmediato"
+          ],
+          "correcta": 0,
+          "explicacion": "El algoritmo clásico parte con marcadores séricos (VHS/PCR); si están elevados o la sospecha clínica es alta, se punciona la articulación."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo de la punción articular es por sí solo criterio mayor de infección periprotésica (MSIS)?",
+          "opciones": [
+            "Trayecto fistuloso (sinus tract) comunicado con la prótesis",
+            "PCR levemente elevada",
+            "Dolor con la marcha",
+            "Rigidez articular leve"
+          ],
+          "correcta": 0,
+          "explicacion": "Un trayecto fistuloso comunicado con la articulación protésica es diagnóstico de infección por sí solo, según los criterios MSIS."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la causa más frecuente de fracaso precoz (temprano) de una artroplastia total de rodilla?",
+          "opciones": [
+            "Infección periprotésica",
+            "Aflojamiento aséptico",
+            "Inestabilidad ligamentosa",
+            "Fractura periprotésica"
+          ],
+          "correcta": 0,
+          "explicacion": "La infección es la causa más común de fracaso precoz; el aflojamiento aséptico predomina en el fracaso tardío."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué componente se afloja con mayor frecuencia en el aflojamiento aséptico de una PTR?",
+          "opciones": [
+            "El componente tibial",
+            "El componente femoral",
+            "El inserto de polietileno patelar",
+            "El vástago femoral de revisión"
+          ],
+          "correcta": 0,
+          "explicacion": "El aflojamiento aséptico es más frecuente en el componente tibial que en el femoral."
+        },
+        {
+          "enunciado": "[BORRADOR] Antes de plantear una revisión por aflojamiento aséptico, ¿qué se debe descartar siempre?",
+          "opciones": [
+            "Infección periprotésica",
+            "Trombosis venosa profunda",
+            "Osteoporosis sistémica",
+            "Alergia al metal"
+          ],
+          "correcta": 0,
+          "explicacion": "La infección debe excluirse siempre antes de tratar un aflojamiento como aséptico, ya que cambia completamente el manejo quirúrgico."
+        }
+      ]
+    },
+    "rodilla-062": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué estudio de imagen es de primera línea para evaluar sospecha de aflojamiento de una prótesis de rodilla?",
+          "opciones": [
+            "Radiografía simple de rodilla (AP y lateral)",
+            "RM con contraste",
+            "PET-CT",
+            "Ecografía articular"
+          ],
+          "correcta": 0,
+          "explicacion": "La radiografía simple sigue siendo el estudio inicial para evaluar líneas radiolúcidas, migración de componentes o pérdida ósea."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo radiográfico sugiere aflojamiento de un componente protésico?",
+          "opciones": [
+            "Línea radiolúcida progresiva alrededor del componente",
+            "Osteofitos marginales",
+            "Esclerosis subcondral difusa",
+            "Calcificación de partes blandas"
+          ],
+          "correcta": 0,
+          "explicacion": "Una línea radiolúcida progresiva o migración del componente en controles seriados es el signo clásico de aflojamiento."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] En la revisión de una PTR por aflojamiento aséptico, ¿qué objetivo técnico es clave al retirar los componentes previos?",
+          "opciones": [
+            "Preservar la mayor cantidad de hueso posible",
+            "Resecar la mayor cantidad de hueso posible por seguridad",
+            "Evitar el uso de cualquier aumento o vástago",
+            "Dejar el cemento antiguo in situ siempre"
+          ],
+          "correcta": 0,
+          "explicacion": "La preservación ósea es un objetivo central en cirugía de revisión, ya que condiciona las opciones de reconstrucción."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué tipo de componentes se usan característicamente en una revisión de PTR para lograr estabilidad con pérdida ósea?",
+          "opciones": [
+            "Vástagos intramedulares y aumentos metálicos",
+            "Solo polietileno de mayor espesor sin otros cambios",
+            "Tornillos canulados aislados",
+            "Clavos endomedulares largos"
+          ],
+          "correcta": 0,
+          "explicacion": "Los vástagos y aumentos permiten lograr fijación y estabilidad adecuadas cuando hay pérdida ósea significativa."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuándo se prefiere una revisión en dos tiempos sobre una en un tiempo?",
+          "opciones": [
+            "Cuando se confirma infección periprotésica, especialmente por organismos resistentes",
+            "Cuando el fracaso es puramente mecánico sin infección",
+            "Siempre, independiente de la causa",
+            "Nunca, la revisión en dos tiempos está en desuso"
+          ],
+          "correcta": 0,
+          "explicacion": "La revisión en dos tiempos (retiro + espaciador + antibióticos + reimplante) es el estándar para infección periprotésica, especialmente con organismos difíciles."
+        }
+      ]
+    },
+    "rodilla-027": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo en el líquido articular es más sugerente de artritis séptica?",
+          "opciones": [
+            "Leucocitos >50.000/mm³ con predominio de polimorfonucleares",
+            "Leucocitos 500/mm³ con predominio linfocitario",
+            "Cristales de pirofosfato de calcio",
+            "Líquido xantocrómico sin células"
+          ],
+          "correcta": 0,
+          "explicacion": "Un recuento >50.000/mm³ con predominio de PMN es muy sugerente de artritis séptica, aunque recuentos menores no la descartan si hay Gram o cultivo positivos."
+        },
+        {
+          "enunciado": "[BORRADOR] Paciente con sospecha de artritis séptica de rodilla y derrame importante — ¿cuál es la conducta más adecuada?",
+          "opciones": [
+            "Observación ambulatoria con control en 1 semana",
+            "Punción diagnóstica y aseo articular urgente si se confirma",
+            "Inmovilización con yeso por 3 semanas",
+            "Antibióticos orales empíricos sin punción"
+          ],
+          "correcta": 1,
+          "explicacion": "El daño condral puede iniciarse desde las 8 horas de evolución, por lo que retrasar el diagnóstico y el aseo es riesgoso."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el objetivo principal del aseo articular (abierto o artroscópico) en artritis séptica?",
+          "opciones": [
+            "Remover tejido sinovial infectado y disminuir la carga bacteriana/enzimática intraarticular",
+            "Reparar el cartílago ya dañado",
+            "Reconstruir el LCA de forma preventiva",
+            "Fijar fracturas asociadas"
+          ],
+          "correcta": 0,
+          "explicacion": "El aseo busca reducir el inóculo bacteriano y las enzimas proteolíticas que destruyen el cartílago, no reparar daño ya establecido."
+        }
+      ]
+    },
+    "nuevo-ipp": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es un criterio mayor para el diagnóstico de infección periprotésica según los criterios ICM/EBJIS?",
+          "opciones": [
+            "Trayecto fistuloso comunicado con la prótesis",
+            "Dolor articular leve aislado",
+            "Radiografía con signos de aflojamiento",
+            "VHS elevada de forma aislada"
+          ],
+          "correcta": 0,
+          "explicacion": "Un trayecto fistuloso en comunicación con la articulación prostésica es diagnóstico por sí solo; los demás son hallazgos inespecíficos que requieren combinarse con otros criterios."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] Infección periprotésica aguda (<4 semanas desde la cirugía), prótesis estable, sin trayecto fistuloso — ¿cuál es la estrategia más razonable?",
+          "opciones": [
+            "DAIR: aseo, antibióticos y retención del implante",
+            "Revisión en dos tiempos de entrada",
+            "Amputación",
+            "Observación sin tratamiento"
+          ],
+          "correcta": 0,
+          "explicacion": "El DAIR tiene mejores resultados cuando la infección es aguda, el implante está bien fijo y no hay trayecto fistuloso."
+        },
+        {
+          "enunciado": "[BORRADOR] Infección crónica con aflojamiento protésico — ¿qué estrategia se prefiere habitualmente?",
+          "opciones": [
+            "Revisión en uno o dos tiempos con recambio protésico",
+            "DAIR exclusivamente",
+            "Solo antibióticos orales prolongados",
+            "Artrodesis de primera línea"
+          ],
+          "correcta": 0,
+          "explicacion": "Con aflojamiento o infección crónica, retener el implante rara vez controla la infección; se prefiere el recambio protésico."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] En el DAIR (debridement, antibióticos e implant retention), ¿qué componente SÍ se recambia habitualmente aunque se retenga el implante fijo?",
+          "opciones": [
+            "El inserto de polietileno (componente móvil)",
+            "El componente femoral",
+            "El componente tibial",
+            "Ninguno, todo se retiene igual"
+          ],
+          "correcta": 0,
+          "explicacion": "Cambiar el inserto de polietileno permite un mejor acceso para el aseo de superficies posteriores sin retirar los componentes fijos."
+        }
+      ]
+    },
+    "nuevo-osteonecrosis": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el examen de elección para confirmar y evaluar la extensión de una osteonecrosis de rodilla?",
+          "opciones": [
+            "Resonancia magnética",
+            "Radiografía simple",
+            "Ecografía",
+            "Gammagrafía ósea exclusivamente"
+          ],
+          "correcta": 0,
+          "explicacion": "La radiografía puede ser normal en etapas tempranas; la RM es el examen más sensible y permite estimar la extensión de la lesión."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el manejo inicial recomendado ante una osteonecrosis espontánea de rodilla (SONK) de reciente diagnóstico?",
+          "opciones": [
+            "Manejo conservador: AINES, descarga parcial y fortalecimiento de cuádriceps",
+            "Artroplastia total inmediata",
+            "Aseo articular urgente",
+            "Quimioterapia"
+          ],
+          "correcta": 0,
+          "explicacion": "La SONK es frecuentemente autolimitada; el manejo conservador es la primera línea salvo progresión o colapso."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] En osteonecrosis de rodilla que falla el manejo conservador, con lesión pequeña y buen eje mecánico, ¿qué opción quirúrgica es razonable?",
+          "opciones": [
+            "Prótesis unicompartimental",
+            "Amputación",
+            "Artrodesis",
+            "Observación indefinida"
+          ],
+          "correcta": 0,
+          "explicacion": "Lesiones pequeñas y contenidas, sin mala alineación, son candidatas razonables a prótesis unicompartimental; lesiones más extensas o colapsadas suelen requerir prótesis total."
+        }
+      ]
+    },
+    "nuevo-sobreuso": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] Dolor anterior de rodilla en 'rodilla del saltador', que empeora con el salto y la carga excéntrica — ¿qué estructura está más probablemente afectada?",
+          "opciones": [
+            "Tendón patelar",
+            "Ligamento colateral medial",
+            "Menisco lateral",
+            "Bursa prepatelar"
+          ],
+          "correcta": 0,
+          "explicacion": "La tendinopatía patelar ('jumper's knee') es clásica en deportes de salto repetido y duele con la carga excéntrica del cuádriceps."
+        },
+        {
+          "enunciado": "[BORRADOR] Dolor lateral de rodilla en corredor, que aumenta cerca de los 30° de flexión — ¿cuál es el diagnóstico más probable?",
+          "opciones": [
+            "Síndrome de la banda iliotibial",
+            "Rotura de LCA",
+            "Luxación patelar",
+            "Fractura de platillo tibial"
+          ],
+          "correcta": 0,
+          "explicacion": "El síndrome de la banda iliotibial produce dolor lateral por fricción sobre el epicóndilo femoral lateral, típico en corredores y ciclistas."
+        },
+        {
+          "enunciado": "[BORRADOR] Paciente con quiste poplíteo (de Baker) sintomático secundario a patología meniscal — ¿cuál es el manejo inicial más adecuado?",
+          "opciones": [
+            "Tratar la patología intraarticular de base; el quiste suele regresar",
+            "Extirpación quirúrgica aislada del quiste como primera línea",
+            "Antibióticos",
+            "Artrodesis"
+          ],
+          "correcta": 0,
+          "explicacion": "El quiste poplíteo en el adulto es casi siempre secundario; tratar la causa intraarticular habitualmente lleva a su regresión."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuándo está indicada la cirugía en patología de sobreuso/quística de rodilla (tendinopatías, síndrome de banda iliotibial, quiste poplíteo)?",
+          "opciones": [
+            "Cuando el manejo conservador prolongado fracasa y los síntomas son invalidantes",
+            "Siempre, de entrada",
+            "Nunca está indicada",
+            "Solo en deportistas profesionales"
+          ],
+          "correcta": 0,
+          "explicacion": "La cirugía es excepcional en este grupo de patologías y se reserva para fracaso franco del manejo conservador bien llevado."
+        }
+      ]
+    },
+    "rodilla-051": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el portal de visualización principal en la artroscopia diagnóstica de rodilla?",
+          "opciones": [
+            "Anterolateral",
+            "Posteromedial",
+            "Transpatelar central",
+            "Far medial"
+          ],
+          "correcta": 0,
+          "explicacion": "El portal anterolateral es la vía de visualización estándar; el anteromedial es el portal de trabajo principal."
+        },
+        {
+          "enunciado": "[BORRADOR] Al iniciar la exploración artroscópica sistemática de la rodilla, ¿qué se revisa primero habitualmente?",
+          "opciones": [
+            "El receso suprapatelar, en busca de cuerpos libres",
+            "El compartimento posterior",
+            "El surco intercondíleo",
+            "El menisco lateral"
+          ],
+          "correcta": 0,
+          "explicacion": "La exploración sistemática suele comenzar en el receso suprapatelar con la rodilla en extensión, buscando cuerpos libres antes de avanzar a los compartimentos."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué instrumento ayuda a posicionar con precisión el portal anteromedial antes de introducir el instrumental?",
+          "opciones": [
+            "Una aguja espinal de localización",
+            "Un clavo de Kirschner",
+            "Un bisturí de hoja ancha",
+            "No se requiere ninguna guía"
+          ],
+          "correcta": 0,
+          "explicacion": "Se usa una aguja espinal para confirmar la trayectoria y el ángulo correctos antes de hacer la incisión del portal de trabajo."
+        }
+      ]
+    },
+    "rodilla-058": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo clínico se asocia clásicamente a inestabilidad patelofemoral?",
+          "opciones": [
+            "Aprensión a la lateralización pasiva de la rótula (signo de aprensión)",
+            "Bostezo en varo",
+            "Cajón posterior positivo",
+            "Signo de McMurray positivo"
+          ],
+          "correcta": 0,
+          "explicacion": "El signo de aprensión patelar es el hallazgo clásico de inestabilidad patelofemoral al desplazar la rótula lateralmente."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué factor anatómico aumenta la indicación de asociar una osteotomía de la tuberosidad tibial a la reconstrucción del LPFM?",
+          "opciones": [
+            "Una distancia TT-TG aumentada (mala alineación ósea significativa)",
+            "Rodilla sin antecedentes de luxación",
+            "Rótula con altura normal",
+            "Ausencia de displasia troclear"
+          ],
+          "correcta": 0,
+          "explicacion": "Un TT-TG aumentado refleja mala alineación ósea que la reconstrucción ligamentosa sola no corrige, por lo que favorece asociar la osteotomía."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el objetivo principal de la reconstrucción del ligamento patelofemoral medial (LPFM)?",
+          "opciones": [
+            "Restaurar el principal freno estático a la luxación lateral de la rótula",
+            "Reemplazar el tendón patelar",
+            "Fijar una fractura de rótula",
+            "Realizar un reemplazo articular"
+          ],
+          "correcta": 0,
+          "explicacion": "El LPFM es el principal estabilizador estático contra la luxación lateral de la rótula; su reconstrucción busca restaurar esa función."
+        }
+      ]
+    },
+    "rodilla-013": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] Paciente con dolor y derrame bilateral de rodillas, de ritmo inflamatorio, con compromiso además de muñecas y manos. ¿Cuál es el diagnóstico más probable?",
+          "opciones": [
+            "Artrosis de rodilla",
+            "Artritis reumatoide",
+            "Artritis séptica",
+            "Lesión meniscal bilateral"
+          ],
+          "correcta": 1,
+          "explicacion": "El compromiso poliarticular, simétrico y de ritmo inflamatorio en pequeñas y grandes articulaciones es característico de artritis reumatoide, no de artrosis ni de un proceso infeccioso localizado."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la conducta inicial más adecuada ante la sospecha de una artropatía inflamatoria de rodilla?",
+          "opciones": [
+            "Artroplastia total de rodilla inmediata",
+            "Estudio dirigido (laboratorio, líquido articular si hay derrame) y derivación a reumatología",
+            "Aseo articular artroscópico de urgencia",
+            "Alta sin estudio, es autolimitada"
+          ],
+          "correcta": 1,
+          "explicacion": "El manejo de base es médico y multidisciplinario; la cirugía ortopédica entra recién si hay destrucción articular avanzada que no responde a tratamiento médico."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo NO es típico de una artropatía inflamatoria y debería hacer sospechar otro diagnóstico?",
+          "opciones": [
+            "Rigidez matinal prolongada",
+            "Compromiso simétrico de múltiples articulaciones",
+            "Fiebre alta con articulación única, caliente y muy dolorosa de instalación súbita",
+            "Derrame articular recurrente"
+          ],
+          "correcta": 2,
+          "explicacion": "Ese cuadro es más propio de artritis séptica (urgencia que requiere punción y aseo) que de una artropatía inflamatoria crónica."
+        }
+      ]
+    },
+    "nuevo-artrosis": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el hallazgo radiográfico más característico de la artrosis de rodilla?",
+          "opciones": [
+            "Disminución del espacio articular con osteofitos",
+            "Erosiones óseas periarticulares simétricas",
+            "Fractura por estrés subcondral",
+            "Calcificación meniscal lineal aislada"
+          ],
+          "correcta": 0,
+          "explicacion": "La disminución del espacio articular, osteofitos y esclerosis subcondral son los signos radiográficos clásicos de artrosis."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el tratamiento de primera línea en artrosis de rodilla leve a moderada?",
+          "opciones": [
+            "Prótesis total de rodilla",
+            "Ejercicio/kinesiología, baja de peso y AINEs",
+            "Infiltración de corticoides mensual indefinida",
+            "Osteotomía de inmediato"
+          ],
+          "correcta": 1,
+          "explicacion": "El manejo no quirúrgico (ejercicio, control de peso, AINEs) es siempre la primera línea antes de considerar procedimientos invasivos."
+        },
+        {
+          "enunciado": "[BORRADOR] Un paciente con artrosis leve pide una infiltración de ácido hialurónico cada mes. ¿Cuál es la conducta más adecuada?",
+          "opciones": [
+            "Indicarla sin reservas, no tiene límite de frecuencia",
+            "Explicar que su evidencia es limitada y que no reemplaza el manejo de base (ejercicio, peso, AINEs)",
+            "Derivar a cirugía de reemplazo de inmediato",
+            "Indicar reposo absoluto prolongado"
+          ],
+          "correcta": 1,
+          "explicacion": "Las infiltraciones son un complemento, no el pilar del tratamiento, y su uso debe ser criterioso."
+        }
+      ]
+    },
+    "rodilla-025": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo en una herida sobre la rodilla debe hacer sospechar una artrotomía traumática?",
+          "opciones": [
+            "Salida de líquido claro seroso",
+            "Comunicación visible o sospechada con la articulación (ej. salida de grasa intraarticular)",
+            "Eritema perilesional leve",
+            "Dolor a la palpación"
+          ],
+          "correcta": 1,
+          "explicacion": "La sospecha de comunicación con la articulación (salida de grasa intraarticular, líquido sinovial) define la artrotomía traumática, que cambia el manejo (aseo quirúrgico, antibióticos)."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué signo clínico distingue a una rótula bipartita de una fractura de patela aguda?",
+          "opciones": [
+            "La bipartita siempre duele igual que una fractura aguda",
+            "Bordes lisos y regulares en la radiografía, sin dolor agudo ni mecanismo traumático claro",
+            "La bipartita solo se ve en niños",
+            "No existe forma de diferenciarlas"
+          ],
+          "correcta": 1,
+          "explicacion": "La rótula bipartita es una variante anatómica con bordes corticalizados lisos, generalmente asintomática, distinta del trazo agudo de una fractura."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la indicación más clara de manejo quirúrgico en una fractura de patela?",
+          "opciones": [
+            "Fractura no desplazada con aparato extensor íntegro",
+            "Fractura desplazada con pérdida de la continuidad del aparato extensor",
+            "Dolor leve sin derrame",
+            "Rótula bipartita asintomática"
+          ],
+          "correcta": 1,
+          "explicacion": "La pérdida de continuidad del aparato extensor (no puede extender activamente la rodilla) con desplazamiento es la indicación quirúrgica clásica."
+        }
+      ]
+    },
+    "rodilla-026": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] Ante una rodilla con derrame agudo postraumático e inestabilidad subjetiva, ¿cuál es el primer paso diagnóstico?",
+          "opciones": [
+            "Cirugía exploratoria inmediata",
+            "Examen físico sistemático dirigido (Lachman, cajón posterior, bostezo varo/valgo) y luego imagen",
+            "Yeso circular sin evaluación",
+            "Alta con analgesia, sin más estudio"
+          ],
+          "correcta": 1,
+          "explicacion": "El examen ligamentario dirigido orienta qué estructura(s) estudiar con imagen antes de decidir conducta."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Por qué es importante descartar lesión multiligamentaria antes de enfocarse en un solo ligamento lesionado?",
+          "opciones": [
+            "Porque nunca coexisten dos lesiones ligamentosas",
+            "Porque una lesión combinada (ej. LCA + LCP, o + colateral) cambia el manejo y el pronóstico, y puede implicar riesgo vascular",
+            "Porque solo importa el ligamento más doloroso",
+            "Porque la imagen nunca muestra más de un ligamento"
+          ],
+          "correcta": 1,
+          "explicacion": "Las lesiones combinadas tienen implicancias de manejo y pronóstico distintas, y en grados mayores obligan a evaluar compromiso vascular (ver luxación de rodilla)."
+        }
+      ]
+    },
+    "nuevo-colaterales": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué mecanismo de lesión es típico de una lesión del ligamento colateral medial (LCM)?",
+          "opciones": [
+            "Golpe directo en varo sobre la rodilla",
+            "Golpe directo en valgo sobre la cara lateral de la rodilla",
+            "Hiperextensión pura sin fuerza lateral",
+            "Rotación interna sin carga"
+          ],
+          "correcta": 1,
+          "explicacion": "El LCM se lesiona clásicamente por una fuerza en valgo (golpe en la cara lateral de la rodilla que empuja hacia medial)."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo en el examen sugiere una lesión grado III (completa) de un ligamento colateral?",
+          "opciones": [
+            "Dolor leve sin apertura articular al estrés",
+            "Apertura articular aumentada al estrés en varo/valgo, sin punto final firme",
+            "Rango de movimiento conservado y estable",
+            "Ausencia de dolor a la palpación"
+          ],
+          "correcta": 1,
+          "explicacion": "La pérdida del punto final firme (end point) junto con apertura aumentada indica una rotura completa (grado III)."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] Lesión aislada de LCL grado III con inestabilidad persistente a las 6 semanas. ¿Cuál es la conducta más adecuada?",
+          "opciones": [
+            "Manejo conservador indefinido, el LCL siempre cicatriza bien",
+            "Considerar reparación o reconstrucción quirúrgica, ya que el LCL tiene peor capacidad de cicatrización que el LCM",
+            "No requiere seguimiento",
+            "Inmovilización en flexión máxima permanente"
+          ],
+          "correcta": 1,
+          "explicacion": "A diferencia del LCM, el LCL cicatriza mal de forma aislada y con inestabilidad persistente suele requerir cirugía."
+        }
+      ]
+    },
+    "nuevo-lcp-esquinas": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué prueba clínica es más específica para evaluar la integridad del LCP?",
+          "opciones": [
+            "Test de Lachman",
+            "Cajón posterior con el pie en rotación neutra",
+            "McMurray",
+            "Test de aprehensión patelar"
+          ],
+          "correcta": 1,
+          "explicacion": "El cajón posterior (posterior drawer) es la prueba clásica para evaluar la traslación posterior de la tibia y la integridad del LCP."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo hace sospechar una lesión de esquina posterolateral asociada a una lesión de LCP?",
+          "opciones": [
+            "Inestabilidad solo en flexión de 90°, estable en extensión completa",
+            "Aumento de la rotación externa de la tibia (dial test) y bostezo en varo a 30°",
+            "Dolor exclusivo en la cara medial",
+            "Rango de movimiento completamente normal"
+          ],
+          "correcta": 1,
+          "explicacion": "El dial test positivo y la inestabilidad en varo orientan a compromiso de la esquina posterolateral, que acompaña con frecuencia a la lesión de LCP."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Por qué es clínicamente relevante no pasar por alto una lesión de esquina posterolateral antes de una reconstrucción de LCA?",
+          "opciones": [
+            "No tiene relevancia, son estructuras independientes",
+            "Una esquina PL no tratada es una causa reconocida de falla de la reconstrucción de LCA por sobrecarga del injerto",
+            "La esquina PL siempre se repara sola, sin relación con el LCA",
+            "Solo afecta el rango de flexión, no la estabilidad"
+          ],
+          "correcta": 1,
+          "explicacion": "Una esquina PL insuficiente aumenta las fuerzas sobre el injerto de LCA reconstruido, llevando a su falla temprana si no se trata."
+        },
+        {
+          "enunciado": "[BORRADOR] En lesiones agudas grado III de esquina posterolateral, ¿cuál es el enfoque quirúrgico generalmente preferido?",
+          "opciones": [
+            "Siempre manejo conservador, nunca se opera en agudo",
+            "Reparación directa precoz cuando es posible, o reconstrucción de las estructuras lesionadas",
+            "Amputación en casos severos",
+            "Esperar siempre 1 año antes de cualquier intervención"
+          ],
+          "correcta": 1,
+          "explicacion": "La literatura favorece el tratamiento quirúrgico temprano (reparación directa si el tejido lo permite, o reconstrucción) sobre el manejo conservador en lesiones agudas grado III."
+        }
+      ]
+    },
+    "nuevo-luxacion": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] Paciente llega con deformidad evidente de la rodilla tras un accidente de alta energía. ¿Cuál es la primera prioridad antes de cualquier estudio de imagen?",
+          "opciones": [
+            "Solicitar RM de rodilla",
+            "Evaluar pulsos distales y reducir la luxación si está presente",
+            "Dar de alta con analgesia y control ambulatorio",
+            "Esperar a que baje la inflamación antes de examinar"
+          ],
+          "correcta": 1,
+          "explicacion": "Ante sospecha de luxación de rodilla, la prioridad inmediata es evaluar el estado vascular y reducir si corresponde — hasta 18% tiene lesión vascular asociada."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo obliga a cirugía vascular de urgencia sin esperar más estudios, en sospecha de luxación de rodilla?",
+          "opciones": [
+            "Pulsos pedios simétricos y llene capilar normal",
+            "Pierna isquémica (fría, pálida, sin pulsos) — signo duro de lesión vascular",
+            "Dolor leve a la palpación",
+            "Edema leve sin otros signos"
+          ],
+          "correcta": 1,
+          "explicacion": "Los signos duros de lesión vascular (isquemia franca) indican exploración quirúrgica inmediata, sin esperar angiografía."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Para qué sirve la clasificación de Schenck (KD I-V) en luxación de rodilla?",
+          "opciones": [
+            "Para medir el dolor del paciente",
+            "Para describir qué ligamentos están comprometidos y orientar la planificación quirúrgica",
+            "Para decidir solamente el tipo de anestesia",
+            "No tiene uso clínico actual"
+          ],
+          "correcta": 1,
+          "explicacion": "La clasificación de Schenck describe el patrón de ligamentos lesionados (incluyendo subtipos vascular 'v' y neurológico 'n'), orientando el plan de tratamiento."
+        },
+        {
+          "enunciado": "[BORRADOR] Paciente sin signos duros de lesión vascular tras luxación de rodilla. ¿Cuál es la conducta recomendada según la evidencia?",
+          "opciones": [
+            "Angiografía a todos los pacientes sin excepción",
+            "Medir índice tobillo-brazo (ITB); si es ≥0,9 con examen normal, el riesgo de lesión vascular es muy bajo",
+            "No es necesario ningún examen vascular",
+            "Amputación preventiva"
+          ],
+          "correcta": 1,
+          "explicacion": "Un examen normal con ITB ≥0,9 tiene sensibilidad cercana al 100% para descartar lesión vascular, evitando angiografías innecesarias."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] En lesiones multiligamentarias de rodilla, ¿qué favorece actualmente la literatura respecto al momento y tipo de reconstrucción?",
+          "opciones": [
+            "Reparación simple de los ligamentos lesionados, nunca reconstrucción",
+            "Reconstrucción anatómica en un tiempo quirúrgico, dado el alto riesgo de falla de la reparación aislada",
+            "Esperar siempre más de 2 años antes de operar",
+            "Nunca operar lesiones multiligamentarias"
+          ],
+          "correcta": 1,
+          "explicacion": "Dada la alta tasa de falla de la reparación simple, la literatura actual favorece la reconstrucción anatómica en un tiempo quirúrgico."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué lado de la lesión multiligamentaria (medial vs. lateral) suele requerir reparación/reconstrucción más urgente?",
+          "opciones": [
+            "El lado medial siempre es más urgente",
+            "El lado lateral, ya que estas lesiones tienden a peor resultado si no se tratan precozmente, mientras que el lado medial se asocia más a rigidez con cirugía temprana",
+            "Ambos lados tienen exactamente la misma urgencia siempre",
+            "Ninguno requiere manejo precoz"
+          ],
+          "correcta": 1,
+          "explicacion": "Las lesiones de lado lateral se benefician de reparación/reconstrucción más precoz para un buen resultado a largo plazo, mientras que el lado medial operado en agudo se asocia más a rigidez postoperatoria."
+        }
+      ]
+    },
+    "rodilla-034": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué lesión asociada NUNCA debe omitirse al evaluar una fractura diafisiaria de fémur de alta energía?",
+          "opciones": [
+            "Fractura ipsilateral de cuello femoral",
+            "Fractura de la muñeca contralateral",
+            "Luxación de hombro contralateral",
+            "Fractura de clavícula ipsilateral"
+          ],
+          "correcta": 0,
+          "explicacion": "La fractura de cuello femoral ipsilateral puede quedar oculta por el dolor de la diáfisis y debe descartarse activamente con radiografía dedicada de cadera."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la conducta no operatoria aceptable en una fractura diafisiaria de fémur?",
+          "opciones": [
+            "Nunca existe manejo no operatorio",
+            "Yeso pelvipédico o férula en fracturas no desplazadas con comorbilidad médica que contraindique cirugía",
+            "Reposo en cama indefinido sin inmovilización",
+            "Movilización completa sin restricciones"
+          ],
+          "correcta": 1,
+          "explicacion": "El manejo no operatorio (yeso/férula) se reserva para casos no desplazados con alto riesgo quirúrgico; la mayoría se trata con enclavado."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el tratamiento estándar de la fractura diafisiaria de fémur en el adulto sano?",
+          "opciones": [
+            "Enclavado endomedular",
+            "Yeso pelvipédico prolongado",
+            "Fijación externa definitiva",
+            "Tracción esquelética prolongada sin cirugía"
+          ],
+          "correcta": 0,
+          "explicacion": "El enclavado endomedular (anterógrado o retrógrado) tiene tasas de consolidación >95% y es el estándar en adultos."
+        }
+      ]
+    },
+    "rodilla-040": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué estudio de imagen es habitualmente necesario además de la radiografía simple en una fractura de fémur distal?",
+          "opciones": [
+            "TAC para evaluar extensión intraarticular",
+            "Ecografía de partes blandas",
+            "Densitometría ósea urgente",
+            "Cintigrama óseo"
+          ],
+          "correcta": 0,
+          "explicacion": "La TAC complementa la radiografía para planificar la cirugía cuando hay sospecha de extensión intraarticular."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué factor es más determinante para elegir entre ORIF, clavo endomedular o reemplazo distal de fémur?",
+          "opciones": [
+            "El color de la piel del paciente",
+            "Stock óseo, edad y demanda funcional",
+            "La preferencia del pabellón ese día",
+            "El peso del instrumental disponible"
+          ],
+          "correcta": 1,
+          "explicacion": "La decisión se basa en patrón de fractura, calidad del hueso, edad y nivel de actividad del paciente."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] En la fijación con placa de fémur distal, ¿qué debe corregirse antes de fijar la placa lateral?",
+          "opciones": [
+            "La hiperextensión del fragmento distal (uso de bolster supracondíleo)",
+            "El color del implante",
+            "La temperatura del pabellón",
+            "El tipo de sutura de piel"
+          ],
+          "correcta": 0,
+          "explicacion": "La tracción del gastrocnemio tiende a hiperextender el fragmento distal; debe corregirse con maniobras (bolster, flexión de la mesa) antes de fijar."
+        }
+      ]
+    },
+    "rodilla-041": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el manejo inicial de una primera luxación patelar sin avulsión osteocondral ni cuerpo libre?",
+          "opciones": [
+            "Cirugía de urgencia",
+            "Manejo conservador con inmovilización/rehabilitación",
+            "Amputación",
+            "Artrodesis"
+          ],
+          "correcta": 1,
+          "explicacion": "El primer episodio sin avulsión ósea ni cuerpos libres se trata de forma conservadora en la mayoría de los casos."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la principal indicación para cirugía en inestabilidad patelar?",
+          "opciones": [
+            "Inestabilidad recurrente o crónica",
+            "Cualquier primer episodio sin excepción",
+            "Edad menor a 10 años siempre",
+            "Nunca está indicada la cirugía"
+          ],
+          "correcta": 0,
+          "explicacion": "La recurrencia (generalmente ≥2 episodios documentados) es lo que más inclina hacia manejo quirúrgico."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el procedimiento quirúrgico de primera línea más usado en inestabilidad patelar recurrente?",
+          "opciones": [
+            "Reconstrucción del MPFL",
+            "Artroplastia total de rodilla",
+            "Meniscectomía total",
+            "Osteotomía femoral proximal"
+          ],
+          "correcta": 0,
+          "explicacion": "La reconstrucción del ligamento patelofemoral medial (MPFL) es el procedimiento más usado como primera línea, a veces combinado con corrección ósea (TT-TG, trocleoplastía)."
+        }
+      ]
+    },
+    "rodilla-042": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo clínico sugiere rotura del mecanismo extensor en una fractura de patela?",
+          "opciones": [
+            "Incapacidad de extensión activa de la rodilla contra gravedad",
+            "Dolor leve sin limitación funcional",
+            "Aumento de volumen sin dolor",
+            "Rango de movimiento completo indoloro"
+          ],
+          "correcta": 0,
+          "explicacion": "La incapacidad de extensión activa (extensor lag) sugiere compromiso del mecanismo extensor y orienta a manejo quirúrgico."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué diagnóstico diferencial radiológico de la fractura de patela debe considerarse?",
+          "opciones": [
+            "Rótula bipartita",
+            "Fractura de cadera",
+            "Fractura de tobillo",
+            "Quiste de Baker"
+          ],
+          "correcta": 0,
+          "explicacion": "La rótula bipartita puede confundirse con una fractura; se distingue por bordes lisos y regulares en la radiografía."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué técnica se usa clásicamente en la reducción abierta y fijación de una fractura transversa desplazada de patela?",
+          "opciones": [
+            "Banda de tensión con cerclaje y agujas de Kirschner",
+            "Clavo endomedular largo",
+            "Prótesis total de rodilla",
+            "Artrodesis de rodilla"
+          ],
+          "correcta": 0,
+          "explicacion": "La técnica de banda de tensión (cerclaje en 8 + agujas K) es la fijación clásica para fracturas transversas desplazadas de patela."
+        }
+      ]
+    },
+    "rodilla-043": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué grupo de edad se asocia más a rotura de tendón cuadricipital v/s tendón patelar?",
+          "opciones": [
+            "Cuadricipital: mayores de 40 años; patelar: 3ª-4ª década",
+            "Ambos ocurren solo en menores de 20 años",
+            "Cuadricipital solo en mujeres jóvenes",
+            "No hay diferencia de edad entre ambos"
+          ],
+          "correcta": 0,
+          "explicacion": "La rotura del tendón cuadricipital predomina en mayores de 40 años; la del tendón patelar en la 3ª-4ª década."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo clínico es característico de la rotura completa de tendón cuadricipital o patelar?",
+          "opciones": [
+            "Gap palpable y falla de extensión activa (straight leg raise)",
+            "Rango de movimiento completamente normal",
+            "Hipersensibilidad sin alteración funcional",
+            "Aumento de la flexión activa"
+          ],
+          "correcta": 0,
+          "explicacion": "Un defecto palpable asociado a incapacidad de realizar la elevación de pierna extendida es característico de rotura completa."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué factores de riesgo se asocian a rotura espontánea/atraumática del tendón cuadricipital?",
+          "opciones": [
+            "Insuficiencia renal crónica, diabetes, artritis reumatoide, uso de corticoides",
+            "Actividad física regular sin comorbilidades",
+            "Edad pediátrica",
+            "Hipotiroidismo aislado sin otros factores"
+          ],
+          "correcta": 0,
+          "explicacion": "La insuficiencia renal, diabetes, AR y el uso crónico de corticoides debilitan el tendón y predisponen a rotura."
+        }
+      ]
+    },
+    "rodilla-044": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué platillo tibial está comprometido con mayor frecuencia en las fracturas de platillo tibial?",
+          "opciones": [
+            "El platillo lateral (70-80% de los casos)",
+            "El platillo medial exclusivamente",
+            "Ambos por igual siempre",
+            "Ninguno, son siempre diafisiarias"
+          ],
+          "correcta": 0,
+          "explicacion": "El platillo lateral está involucrado en 70-80% de las fracturas de platillo tibial."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué factor es clave al decidir el momento quirúrgico en una fractura de platillo tibial de alta energía?",
+          "opciones": [
+            "El estado de las partes blandas y el edema",
+            "El color del vendaje usado en urgencias",
+            "La hora del día en que llegó el paciente",
+            "El tamaño del calzado del paciente"
+          ],
+          "correcta": 0,
+          "explicacion": "El compromiso de partes blandas y el edema condicionan el momento de la cirugía definitiva — muchas veces se usa fijación externa puente primero."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué abordaje se recomienda para visualizar fracturas con fragmento posterior del platillo tibial?",
+          "opciones": [
+            "Abordaje posteromedial o posterolateral específico",
+            "Siempre abordaje anterior estándar es suficiente",
+            "No se requiere abordaje, se trata cerrado siempre",
+            "Abordaje transglúteo"
+          ],
+          "correcta": 0,
+          "explicacion": "Los fragmentos posteriores requieren abordajes posteriores dedicados, distintos del abordaje anterolateral estándar."
+        }
+      ]
+    },
+    "rodilla-047": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el objetivo principal de un fijador externo puente de rodilla en control de daños?",
+          "opciones": [
+            "Estabilización temporal y reducción por distracción, no tratamiento definitivo",
+            "Corrección anatómica definitiva de la fractura",
+            "Reemplazo de la fijación interna de forma permanente",
+            "Tratamiento exclusivo del dolor sin estabilizar"
+          ],
+          "correcta": 0,
+          "explicacion": "El fijador puente es siempre temporal: estabiliza y permite distracción/alineación mientras se resuelve el paciente o las partes blandas."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué se debe vigilar en las primeras 48 horas tras instalar un fijador externo de control de daños?",
+          "opciones": [
+            "Síndrome compartimental y perfusión distal",
+            "Solo el aspecto estético del montaje",
+            "Nada en particular, se revisa a la semana",
+            "Únicamente la temperatura ambiente"
+          ],
+          "correcta": 0,
+          "explicacion": "El síndrome compartimental y la perfusión distal son las complicaciones precoces más relevantes a vigilar tras la fijación externa."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuándo se procede habitualmente a la fijación interna definitiva tras un fijador externo temporal?",
+          "opciones": [
+            "Una vez resuelto el edema/partes blandas y sin signos de infección del trayecto de los pines",
+            "Inmediatamente, en las primeras 6 horas siempre",
+            "Nunca se convierte a fijación interna",
+            "Solo después de un año de seguimiento"
+          ],
+          "correcta": 0,
+          "explicacion": "La conversión a fijación definitiva se planifica cuando mejoran las partes blandas y no hay infección activa del trayecto de los pines."
+        }
+      ]
+    },
+    "nuevo-fx-periprotesica": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el sitio más frecuente de fractura periprotésica tras una prótesis total de rodilla?",
+          "opciones": [
+            "Fémur distal (60-80% de los casos)",
+            "Platillo tibial exclusivamente",
+            "Rótula en el 90% de los casos",
+            "Diáfisis tibial media"
+          ],
+          "correcta": 0,
+          "explicacion": "El fémur distal es el sitio más frecuente de fractura periprotésica después de una PTR (60-80% según revisiones)."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué determina principalmente la elección entre osteosíntesis y reemplazo distal de fémur en una fractura periprotésica?",
+          "opciones": [
+            "La estabilidad del implante y el stock óseo disponible",
+            "El color de la cicatriz previa",
+            "La marca original de la prótesis exclusivamente",
+            "El día de la semana"
+          ],
+          "correcta": 0,
+          "explicacion": "La estabilidad del componente femoral y la calidad/cantidad de hueso disponible son los factores clave de la decisión quirúrgica."
+        },
+        {
+          "enunciado": "[BORRADOR] En control de daños de una fractura periprotésica de rodilla inestable, ¿qué opción temporal es razonable antes de la cirugía definitiva?",
+          "opciones": [
+            "Fijador externo temporal",
+            "Alta sin inmovilización",
+            "Yeso circular cerrado inmediato definitivo",
+            "Observación sin ninguna estabilización"
+          ],
+          "correcta": 0,
+          "explicacion": "El fijador externo temporal puede usarse como puente mientras se planifica la fijación definitiva o el reemplazo distal de fémur."
+        }
+      ]
+    },
+    "rodilla-033": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la localización más frecuente de la osteocondritis disecante en la rodilla?",
+          "opciones": [
+            "Cóndilo femoral medial, borde posterolateral",
+            "Rótula",
+            "Platillo tibial lateral",
+            "Tróclea femoral"
+          ],
+          "correcta": 0,
+          "explicacion": "Hasta un 70% de las lesiones de OCD en rodilla se ubican en el borde posterolateral del cóndilo femoral medial."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué hallazgo clínico es más característico de una lesión osteocondral inestable?",
+          "opciones": [
+            "Dolor vago y alteración de la marcha",
+            "Síntomas mecánicos (bloqueo, chasquido) y derrame articular",
+            "Ausencia completa de síntomas",
+            "Fiebre y compromiso sistémico"
+          ],
+          "correcta": 1,
+          "explicacion": "Las lesiones estables suelen dar dolor vago; las inestables se presentan con síntomas mecánicos y derrame."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué porcentaje aproximado de lesiones osteocondrales juveniles sana con manejo conservador (descarga y restricción de carga)?",
+          "opciones": [
+            "10-20%",
+            "50-75%",
+            "95-100%",
+            "0%, siempre requieren cirugía"
+          ],
+          "correcta": 1,
+          "explicacion": "Entre 50-75% de las lesiones juveniles sin fragmentación sanan con manejo conservador."
+        },
+        {
+          "enunciado": "[BORRADOR] Según la clasificación ICRS, ¿qué grados de lesión condral suelen requerir manejo quirúrgico?",
+          "opciones": [
+            "Grados 1 y 2",
+            "Grados 3 y 4",
+            "Solo grado 1",
+            "Ninguno, siempre es conservador"
+          ],
+          "correcta": 1,
+          "explicacion": "Los grados 3 y 4 (lesión profunda/expuesta) suelen requerir manejo quirúrgico; 1 y 2 se manejan conservador."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] Para una lesión osteocondral aguda e inestable en un paciente joven con buen stock óseo, ¿cuál es una opción quirúrgica de primera línea?",
+          "opciones": [
+            "Fijación del fragmento (tornillos/clavos biodegradables)",
+            "Artrodesis de rodilla",
+            "Amputación",
+            "Observación sin seguimiento"
+          ],
+          "correcta": 0,
+          "explicacion": "En lesiones agudas e inestables con fragmento viable, la fijación tiene tasas de curación reportadas de hasta 85% en OCD juvenil."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué técnica se usa para defectos condrales pequeños y contenidos, buscando estimular fibrocartílago reparativo?",
+          "opciones": [
+            "Microfractura/perforaciones subcondrales",
+            "Artroplastia total de rodilla",
+            "Meniscectomía total",
+            "Osteotomía de fémur distal"
+          ],
+          "correcta": 0,
+          "explicacion": "La microfractura estimula sangrado subcondral y formación de fibrocartílago en defectos pequeños."
+        }
+      ]
+    },
+    "rodilla-053": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es el hallazgo en resonancia magnética más sugerente de una rotura meniscal?",
+          "opciones": [
+            "Señal lineal que alcanza la superficie articular",
+            "Edema óseo difuso",
+            "Derrame articular aislado",
+            "Quiste de Baker"
+          ],
+          "correcta": 0,
+          "explicacion": "Una señal lineal hiperintensa en T2 que alcanza una superficie articular del menisco es el signo clásico de rotura."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué prueba clínica, combinada con dolor en la interlínea articular, mejora el rendimiento diagnóstico para rotura meniscal?",
+          "opciones": [
+            "McMurray",
+            "Lachman",
+            "Cajón posterior",
+            "Bostezo en valgo"
+          ],
+          "correcta": 0,
+          "explicacion": "McMurray combinado con dolor en la interlínea articular mejora la utilidad diagnóstica según revisiones de examen físico."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál de los siguientes NO es indicación típica de meniscectomía parcial sobre reparación?",
+          "opciones": [
+            "Rotura radial compleja no reparable",
+            "Rotura degenerativa en paciente mayor sedentario",
+            "Rotura periférica longitudinal aguda en paciente joven y activo",
+            "Falla de reparación meniscal previa (más de 2 veces)"
+          ],
+          "correcta": 2,
+          "explicacion": "Las roturas periféricas longitudinales en zona vascularizada de pacientes jóvenes son las de mejor pronóstico para REPARAR, no resecar."
+        },
+        {
+          "enunciado": "[BORRADOR] Durante la meniscectomía parcial, ¿qué principio técnico reduce el riesgo de artrosis a largo plazo?",
+          "opciones": [
+            "Resecar la menor cantidad de tejido posible, dejando un borde estable",
+            "Resecar todo el menisco siempre para evitar reroturas",
+            "Usar siempre sonda térmica para todo el perímetro",
+            "Resecar también el menisco contralateral de forma profiláctica"
+          ],
+          "correcta": 0,
+          "explicacion": "El daño degenerativo es proporcional a la cantidad de menisco resecado; se busca minimizar la resección."
+        }
+      ]
+    },
+    "nuevo-reparacion-meniscal": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué zona del menisco tiene mejor potencial de cicatrización tras una reparación?",
+          "opciones": [
+            "Zona roja-roja (periférica, vascularizada)",
+            "Zona blanca-blanca (central, avascular)",
+            "Cualquier zona, el potencial es igual",
+            "Solo el cuerno posterior, independiente de la zona"
+          ],
+          "correcta": 0,
+          "explicacion": "La periferia vascularizada (roja-roja) tiene mejor aporte sanguíneo y mayor potencial de cicatrización."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es un hallazgo característico en RM de una rotura de la raíz meniscal?",
+          "opciones": [
+            "Signo del fantasma (ausencia del menisco en el plano sagital) y extrusión >3mm",
+            "Quiste poplíteo aislado",
+            "Edema óseo difuso femoral",
+            "Derrame articular masivo sin otros hallazgos"
+          ],
+          "correcta": 0,
+          "explicacion": "El signo del fantasma y la extrusión meniscal mayor a 3mm son hallazgos clave de rotura de raíz."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la técnica más usada para reparar una rotura de raíz meniscal medial?",
+          "opciones": [
+            "Reparación transósea con técnica de pullout transtibial",
+            "Meniscectomía total",
+            "Osteotomía valguizante aislada",
+            "Prótesis unicompartimental"
+          ],
+          "correcta": 0,
+          "explicacion": "La técnica transtibial de pullout es la más usada para reparar roturas de raíz meniscal medial."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué factor se asocia a peor pronóstico tras reparación de raíz meniscal?",
+          "opciones": [
+            "Varo mayor a 5° y degeneración condral grado III-IV de Outerbridge",
+            "Edad menor a 30 años",
+            "Ausencia de artrosis previa",
+            "Reparación realizada de forma aguda"
+          ],
+          "correcta": 0,
+          "explicacion": "El varo significativo y la degeneración condral avanzada empeoran el pronóstico de la reparación."
+        }
+      ]
+    },
+    "nuevo-meniscal": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué signo clínico sugiere bloqueo articular mecánico por un fragmento meniscal inestable?",
+          "opciones": [
+            "Incapacidad de extender completamente la rodilla de forma súbita",
+            "Dolor nocturno aislado",
+            "Fiebre y derrame purulento",
+            "Debilidad progresiva sin dolor"
+          ],
+          "correcta": 0,
+          "explicacion": "El bloqueo mecánico se presenta como incapacidad súbita de completar la extensión por interposición de un fragmento."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué estructura anatómica, si está rota, puede simular inestabilidad del LCA por aumento de la traslación tibial?",
+          "opciones": [
+            "Raíz meniscal posterior medial",
+            "Tendón rotuliano",
+            "Retináculo lateral",
+            "Músculo poplíteo"
+          ],
+          "correcta": 0,
+          "explicacion": "Una rotura de la raíz meniscal posterior medial aumenta significativamente la traslación tibial anterior, similar a insuficiencia del LCA."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] Ante una rotura meniscal con bloqueo articular agudo, ¿cuál es la conducta más adecuada?",
+          "opciones": [
+            "Evaluación oportuna y planificación artroscópica según hallazgos",
+            "Manejo expectante indefinido sin estudio",
+            "Inmovilización rígida por 6 semanas sin RM",
+            "Alta sin seguimiento"
+          ],
+          "correcta": 0,
+          "explicacion": "El bloqueo articular agudo requiere evaluación oportuna, con RM y planificación quirúrgica según el patrón de rotura."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué complicación biomecánica se busca evitar con la reparación oportuna de una rotura de raíz meniscal?",
+          "opciones": [
+            "Pérdida de la función de carga del menisco y progresión acelerada a artrosis",
+            "Aumento del rango de flexión",
+            "Mejoría espontánea de la alineación",
+            "Ninguna, la raíz no tiene función biomecánica relevante"
+          ],
+          "correcta": 0,
+          "explicacion": "Sin reparación, la rotura de raíz se comporta funcionalmente como una meniscectomía total, acelerando la artrosis."
+        }
+      ]
+    },
+    "rodilla-029": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la indicación principal para considerar una artroplastia de rodilla?",
+          "opciones": [
+            "Artrosis en etapa terminal con dolor refractario a manejo conservador",
+            "Esguince agudo de rodilla",
+            "Rotura meniscal aislada en paciente joven",
+            "Tendinopatía patelar"
+          ],
+          "correcta": 0,
+          "explicacion": "La artrosis terminal con dolor refractario al manejo conservador es la indicación clásica de artroplastia."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué factor favorece elegir una prótesis unicompartimental sobre una total?",
+          "opciones": [
+            "Artrosis aislada de un solo compartimento con ligamentos estables",
+            "Artrosis tricompartimental severa",
+            "Inestabilidad ligamentosa multidireccional",
+            "Deformidad en flexión fija mayor a 20°"
+          ],
+          "correcta": 0,
+          "explicacion": "La enfermedad limitada a un compartimento, con ligamentos estables, es la indicación clásica para prótesis unicompartimental."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] En artroplastia total de rodilla, ¿qué complicación postoperatoria debe descartarse siempre antes de plantear una revisión?",
+          "opciones": [
+            "Infección periprotésica",
+            "Rotura de LCA (ya resecado en la cirugía)",
+            "Rotura meniscal",
+            "Esguince colateral"
+          ],
+          "correcta": 0,
+          "explicacion": "La infección periprotésica debe descartarse siempre antes de cualquier revisión de artroplastia."
+        }
+      ]
+    },
+    "rodilla-060": {
+      "R1": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la presentación clínica típica que motiva la evaluación para PTR?",
+          "opciones": [
+            "Dolor articular progresivo que limita actividades diarias, con rigidez y deformidad en artrosis avanzada",
+            "Dolor agudo postraumático sin artrosis previa",
+            "Inestabilidad aguda sin dolor",
+            "Fiebre y derrame purulento"
+          ],
+          "correcta": 0,
+          "explicacion": "El dolor progresivo, rigidez y deformidad por artrosis avanzada que limita la función es la presentación clásica."
+        }
+      ],
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué consideración preoperatoria es relevante antes de una PTR electiva en relación a anticoagulación?",
+          "opciones": [
+            "Suspensión programada de anticoagulantes orales según riesgo trombótico/hemorrágico",
+            "No se requiere ningún ajuste de medicamentos",
+            "Se debe aumentar la dosis de anticoagulante antes de operar",
+            "Solo se evalúa en el postoperatorio"
+          ],
+          "correcta": 0,
+          "explicacion": "El manejo perioperatorio de anticoagulantes (suspensión programada) es parte estándar de la preparación para PTR."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] Según revisiones de abordajes quirúrgicos en PTR, ¿qué diferencia funcional a mediano/largo plazo existe entre el abordaje parapatelar medial, midvastus y subvastus?",
+          "opciones": [
+            "No hay diferencias significativas en resultados funcionales a mediano/largo plazo",
+            "El subvastus siempre es claramente superior",
+            "El parapatelar medial está contraindicado en PTR primaria",
+            "El midvastus aumenta el riesgo de infección comparado con los otros"
+          ],
+          "correcta": 0,
+          "explicacion": "Las revisiones no muestran diferencias consistentes en resultados funcionales a mediano/largo plazo entre estos abordajes."
+        }
+      ]
+    },
+    "rodilla-061": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál de los siguientes ya NO se considera una contraindicación absoluta para prótesis unicompartimental?",
+          "opciones": [
+            "Dolor anterior de rodilla preoperatorio aislado",
+            "Artrosis tricompartimental severa",
+            "Inestabilidad ligamentosa completa del LCA",
+            "Deformidad fija mayor a 15°"
+          ],
+          "correcta": 0,
+          "explicacion": "El dolor anterior preoperatorio aislado ya no se considera contraindicación absoluta, según revisiones recientes."
+        },
+        {
+          "enunciado": "[BORRADOR] ¿Qué corrección del eje mecánico se busca típicamente en la implantación de una prótesis unicompartimental?",
+          "opciones": [
+            "Subcorrección de 2-3°, evitando sobrecorrección",
+            "Corrección completa a eje neutro siempre",
+            "Sobrecorrección deliberada hacia el compartimento contrario",
+            "No se busca ninguna corrección del eje"
+          ],
+          "correcta": 0,
+          "explicacion": "Un tip técnico habitual es subcorregir el eje mecánico 2-3° para evitar sobrecargar el compartimento contralateral."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] Comparado con la prótesis total, ¿qué característica tienen históricamente las tasas de revisión de la prótesis unicompartimental?",
+          "opciones": [
+            "Son mayores que las de la prótesis total",
+            "Son siempre menores que las de la prótesis total",
+            "Son idénticas en todos los estudios",
+            "No existen datos comparativos"
+          ],
+          "correcta": 0,
+          "explicacion": "Las tasas de revisión de la unicompartimental han sido históricamente mayores que las de la prótesis total."
+        }
+      ]
+    },
+    "rodilla-059": {
+      "R2": [
+        {
+          "enunciado": "[BORRADOR] ¿Cuál es la indicación clásica para una prótesis femoropatelar aislada?",
+          "opciones": [
+            "Artrosis patelofemoral aislada, sin compromiso tibiofemoral significativo",
+            "Artrosis tricompartimental severa",
+            "Rotura aguda de LCA",
+            "Inestabilidad patelar aguda sin artrosis"
+          ],
+          "correcta": 0,
+          "explicacion": "La prótesis patelofemoral se indica en artrosis aislada de ese compartimento, sin compromiso tibiofemoral relevante."
+        }
+      ],
+      "R3": [
+        {
+          "enunciado": "[BORRADOR] ¿Qué complicación se asociaba más frecuentemente a los diseños antiguos ('inlay') de prótesis patelofemoral, y qué principio técnico ayuda a prevenirla en los diseños actuales?",
+          "opciones": [
+            "Inestabilidad patelar — prevenida medializando el botón rotuliano y resecando osteofitos laterales",
+            "Infección — prevenida con antibióticos profilácticos únicamente",
+            "Fractura periprotésica — prevenida con cemento adicional",
+            "Rigidez articular — prevenida con movilización bajo anestesia inmediata"
+          ],
+          "correcta": 0,
+          "explicacion": "Los diseños inlay antiguos tenían alta inestabilidad patelar; medializar el botón y resecar osteofitos laterales ayuda a prevenir el mal-tracking."
+        }
+      ]
+    }
+  },
+  "rodilla-009": {
+    "descripcion": "Los ligamentos cruzado anterior (LCA), cruzado posterior (LCP), colateral medial (LCM) y colateral lateral (LCL) son los principales estabilizadores estáticos de la rodilla. El LCA limita la traslación anterior de la tibia, el LCP la traslación posterior, el LCM resiste el estrés en valgo y el LCL el estrés en varo — junto con las estructuras del rincón posterolateral y posteromedial, controlan además la rotación.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Anatomía de los ligamentos de la rodilla (ACL, PCL, MCL, LCL) — OrthoBullets",
+          "link": "https://www.orthobullets.com/knee-and-sports/3001/anatomy-of-the-knee"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar en un atlas de anatomía los orígenes/inserciones de cada ligamento y su rol biomecánico específico"
+        }
+      ]
+    }
+  },
+  "rodilla-010": {
+    "descripcion": "Los meniscos medial y lateral son cuñas de fibrocartílago que mejoran la congruencia articular, transmiten carga y absorben impacto; su zona periférica (25%) tiene vascularización e irrigación capaz de cicatrizar, mientras el resto depende de difusión y cicatriza mal. El cartílago articular hialino cubre las superficies de carga y carece de capacidad de regeneración significativa.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Anatomía y función del menisco (zonas de vascularización, inserciones) — OrthoBullets",
+          "link": "https://www.orthobullets.com/knee-and-sports/9019/meniscus"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar las diferencias de cicatrización entre zona roja-roja, roja-blanca y blanca-blanca del menisco"
+        }
+      ]
+    }
+  },
+  "rodilla-011": {
+    "descripcion": "Las lesiones ligamentosas, óseas y combinadas de la rodilla siguen mecanismos típicos (valgo/varo, rotación, hiperextensión, carga axial) que determinan el patrón de lesión. La cicatrización ligamentosa pasa por fases de inflamación, proliferación y remodelación; el hueso cicatriza por osificación directa o por callo según la estabilidad de la fijación — entender esto orienta el pronóstico y los tiempos de rehabilitación.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar en un texto de ciencias básicas las fases de cicatrización ligamentosa y ósea (inflamación, proliferación, remodelación; osificación directa vs. callo)"
+        },
+        {
+          "tipo": "[BORRADOR] Caso comentado",
+          "texto": "Relacionar mecanismo de trauma (valgo+rotación, hiperextensión, varo) con el patrón de lesión esperado en casos vistos en pabellón"
+        }
+      ]
+    }
+  },
+  "rodilla-015": {
+    "descripcion": "La historia y el examen físico siguen siendo la base del diagnóstico en patología de rodilla: mecanismo de lesión, tiempo de evolución, derrame, bloqueo e inestabilidad orientan el diagnóstico antes de cualquier imagen. El examen sistemático incluye inspección, palpación, rango de movimiento, pruebas ligamentosas (Lachman, cajón anterior/posterior, bostezo varo/valgo) y meniscales (McMurray, Thessaly).",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Stanford Medicine 25 — examen físico completo de rodilla, con video de técnica",
+          "link": "https://med.stanford.edu/stanfordmedicine25/the25/knee.html"
+        },
+        {
+          "tipo": "[BORRADOR] Práctica",
+          "texto": "Practicar Lachman, cajón anterior/posterior y McMurray con un compañero antes de hacerlo en paciente real"
+        }
+      ]
+    }
+  },
+  "rodilla-016": {
+    "descripcion": "Los scores funcionales estandarizan cómo medimos el resultado percibido por el paciente. IKDC y Lysholm se usan sobre todo en lesiones ligamentosas/meniscales; KOOS y WOMAC en artrosis (WOMAC también en cadera); y Tegner mide nivel de actividad deportiva, casi siempre junto a otro score de función — no reemplaza el examen clínico, lo complementa.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Collins et al., 'Measures of Knee Function' — revisión de IKDC, KOOS, Lysholm, WOMAC y Tegner, de acceso abierto",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4336550"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Comparar qué dominio mide cada score (dolor, función, actividad deportiva) para saber cuál usar en cada contexto clínico"
+        }
+      ]
+    }
+  },
+  "rodilla-019": {
+    "descripcion": "La TAC define bien el detalle óseo (fracturas, conminución, planificación quirúrgica) mientras la RNM es la mejor herramienta para partes blandas: meniscos, ligamentos, cartílago y edema óseo oculto. La medicina nuclear (cintigrama óseo) tiene un rol más acotado, principalmente ante sospecha de patología ósea no visible en otros estudios (infección, tumor, fractura de estrés).",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar cortes de RNM normal de rodilla (sagital/coronal/axial) identificando meniscos, LCA, LCP y cartílago"
+        },
+        {
+          "tipo": "[BORRADOR] Caso comentado",
+          "texto": "Correlacionar hallazgos de TAC/RNM con casos reales de pabellón de la semana — pedir al tutor revisar las imágenes contigo antes de la cirugía"
+        }
+      ]
+    }
+  },
+  "rodilla-021": {
+    "descripcion": "El artrómetro KT-1000 cuantifica objetivamente la traslación anterior de la tibia, útil para documentar insuficiencia de LCA de forma más reproducible que el examen manual. Las radiografías en estrés (varo/valgo, cajón posterior) cuantifican la apertura articular o el desplazamiento tibial bajo carga, aportando un dato objetivo en lesiones ligamentosas complejas o multiligamentarias.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar el fundamento y la técnica de medición del KT-1000/KT-2000 y su interpretación (diferencia lado a lado en mm)"
+        },
+        {
+          "tipo": "[BORRADOR] Caso comentado",
+          "texto": "Revisar con el tutor una radiografía en estrés de un caso con sospecha de lesión multiligamentaria"
+        }
+      ]
+    }
+  },
+  "nuevo-artrocentesis": {
+    "descripcion": "La artrocentesis de rodilla permite obtener líquido articular para diagnóstico (recuento celular, cristales, cultivo) y, en el mismo procedimiento, infiltrar (corticoides, ácido hialurónico). Es una habilidad clínica básica que todo residente debe dominar desde R1: abordaje, técnica estéril, y reconocer cuándo el líquido obtenido sugiere una artritis séptica que requiere manejo urgente.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Video/Guía",
+          "texto": "Merck Manual — Cómo hacer artrocentesis de rodilla, técnica y video",
+          "link": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/how-to-do-arthrocentesis/how-to-do-knee-arthrocentesis"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar la interpretación del líquido articular (claro/turbio, recuento celular, cristales) y los criterios que hacen sospechar artritis séptica"
+        }
+      ]
+    }
+  },
+  "rodilla-001": {
+    "descripcion": "Reconocimiento de los reparos óseos y de tejidos blandos palpables de la rodilla — rótula, cóndilos femorales, tuberosidad tibial, interlínea articular medial y lateral, cabeza del peroné. Es la base del examen físico y de la planificación de portales e incisiones quirúrgicas.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Articulación de la rodilla: reparos óseos y relaciones anatómicas",
+          "link": "https://teachmeanatomy.info/lower-limb/joints/knee-joint/"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisión de la anatomía de la rodilla",
+          "link": "https://www.kenhub.com/en/library/anatomy/the-knee-joint"
+        }
+      ]
+    }
+  },
+  "rodilla-002": {
+    "descripcion": "Relación de las estructuras neurovasculares (arteria y vena poplítea, nervio tibial, nervio fibular común) con los abordajes quirúrgicos anteriores y posteriores de la rodilla — clave para evitar lesiones iatrogénicas durante la cirugía.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Fosa poplítea: límites, contenido y relaciones neurovasculares",
+          "link": "https://www.kenhub.com/en/library/anatomy/popliteal-fossa"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Anatomía de la rodilla y su relación con los abordajes quirúrgicos",
+          "link": "https://teachmeanatomy.info/lower-limb/joints/knee-joint/"
+        }
+      ]
+    }
+  },
+  "rodilla-003": {
+    "descripcion": "Los ligamentos (cruzados, colaterales, patelar) y los músculos periarticulares (cuádriceps, isquiotibiales, gastrocnemios) trabajan juntos para dar estabilidad estática y dinámica a la rodilla durante la carga y el movimiento.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Ligamentos de la rodilla: anatomía y función estabilizadora",
+          "link": "https://teachmeanatomy.info/lower-limb/joints/knee-joint/"
+        },
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Anatomía funcional de la rodilla — estabilidad estática vs. dinámica",
+          "link": "https://www.physio-pedia.com/Functional_Anatomy_of_the_Knee"
+        }
+      ]
+    }
+  },
+  "rodilla-004": {
+    "descripcion": "La cápsula y los ligamentos de la rodilla reciben inervación sensitiva de múltiples ramos (femoral, safeno, tibial, fibular común, obturador), mientras los músculos periarticulares siguen la inervación motora de esos mismos troncos — relevante para el dolor referido y los bloqueos anestésicos.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Inervación de la articulación de la rodilla, por ramos nerviosos",
+          "link": "https://www.kenhub.com/en/library/anatomy/the-knee-joint"
+        }
+      ]
+    }
+  },
+  "rodilla-005": {
+    "descripcion": "La membrana sinovial recubre la cápsula articular y forma extensiones (bursas) que reducen la fricción entre tendones, músculos y prominencias óseas. Conocer su distribución (suprapatelar, prepatelar, anserina, etc.) ayuda a diferenciar una bursitis de una artritis verdadera.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Bursas de la rodilla: cuáles comunican con la articulación y cuáles no",
+          "link": "https://www.radiopaedia.org/articles/knee-bursae?lang=us"
+        }
+      ]
+    }
+  },
+  "rodilla-006": {
+    "descripcion": "Los meniscos son fibrocartílagos en forma de C que profundizan la superficie tibial, distribuyen la carga axial y contribuyen a la estabilidad; el cartílago articular hialino recubre las superficies óseas y permite el deslizamiento con fricción mínima. Su daño acumulado predispone a artrosis.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Menisco medial: estructura y función biomecánica",
+          "link": "https://www.kenhub.com/en/library/anatomy/medial-meniscus"
+        },
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Revisión de la función de los meniscos en la distribución de carga articular",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435920"
+        }
+      ]
+    }
+  },
+  "rodilla-007": {
+    "descripcion": "La articulación patelofemoral transmite las fuerzas del mecanismo extensor, y su congruencia depende de la morfología de la tróclea, la altura patelar y el vector del cuádriceps (ángulo Q). Alteraciones en estos factores predisponen a inestabilidad y dolor patelofemoral.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Revisión sistemática de evaluación no invasiva del estrés patelofemoral",
+          "link": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1197014/full"
+        }
+      ]
+    }
+  },
+  "rodilla-008": {
+    "descripcion": "El compartimiento medial y el lateral de la articulación tibiofemoral funcionan como dos superficies de carga independientes, cada una con su propio menisco y relación cóndilo-platillo. El compartimiento medial suele soportar mayor carga en el eje mecánico neutro, lo que explica la mayor frecuencia de artrosis medial.",
+    "recursos": {
+      "general": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Anatomía de los compartimientos tibiofemorales y reparto de carga",
+          "link": "https://teachmeanatomy.info/lower-limb/joints/knee-joint/"
+        }
+      ]
+    }
+  },
+  "rodilla-050": {
+    "descripcion": "Las osteotomías de corrección alrededor de la rodilla (tibiales y femorales) buscan realinear el eje mecánico de la extremidad para descargar el compartimento artrósico y postergar la necesidad de una artroplastia, especialmente en pacientes jóvenes y activos con artrosis unicompartimental y deformidad en varo o valgo.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Osteotomía tibial proximal (HTO): indicaciones y evaluación de la deformidad",
+          "link": "https://www.orthobullets.com/recon/3135/high-tibial-osteotomy"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — HTO varizante vs. valguizante, y cuándo preferir osteotomía femoral distal",
+          "link": "https://www.orthobullets.com/recon/3135/high-tibial-osteotomy"
+        },
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Revisión sobre sobrevida y selección de pacientes en osteotomías alrededor de la rodilla (PMC, acceso abierto)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4969364"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "AAOS — Osteotomía tibial con instrumentación específica para el paciente (revisado por pares)",
+          "link": "https://aaos.org/videos/video-detail-page/27025__Videos"
+        }
+      ]
+    }
+  },
+  "rodilla-057": {
+    "descripcion": "La osteotomía proximal de tibia (HTO) corrige la deformidad en varo asociada a gonartrosis medial, trasladando la carga hacia el compartimento lateral sano. Es la osteotomía de rodilla más frecuente y la alternativa clásica a la artroplastia en pacientes jóvenes con artrosis unicompartimental medial.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — High Tibial Osteotomy: evaluación clínica y radiográfica",
+          "link": "https://www.orthobullets.com/recon/3135/high-tibial-osteotomy"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Selección de técnica (varizante/valguizante) y resultados a 10 años",
+          "link": "https://www.orthobullets.com/recon/3135/high-tibial-osteotomy"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "AAOS — HTO con instrumentación específica para el paciente, técnica paso a paso",
+          "link": "https://aaos.org/videos/video-detail-page/27025__Videos"
+        },
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Secuencia técnica: pin guía, valgus bounce test, apertura progresiva y fijación con placa (ver sección Técnica de OrthoBullets)",
+          "link": "https://www.orthobullets.com/recon/3135/high-tibial-osteotomy"
+        }
+      ]
+    }
+  },
+  "rodilla-030": {
+    "descripcion": "Antes de indicar una revisión de prótesis de rodilla hay que distinguir si el fracaso es séptico o aséptico, ya que cambia completamente el manejo. La infección es la causa más frecuente de fracaso precoz, mientras que el aflojamiento aséptico predomina en el fracaso tardío — descartar infección es siempre el primer paso antes de planificar cualquier revisión.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Aflojamiento aséptico de PTR: diagnóstico y estudio",
+          "link": "https://orthobullets.com/recon/12754/tka-aseptic-loosening"
+        },
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Revisión sobre el diagnóstico de infección periprotésica (PMC, acceso abierto)",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9107560"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Revisión de PTR: causas de fracaso precoz vs. tardío y decisión terapéutica",
+          "link": "https://orthobullets.com/recon/5021/tka-revision"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Principios generales de la revisión quirúrgica de PTR",
+          "link": "https://orthobullets.com/recon/5021/tka-revision"
+        }
+      ]
+    }
+  },
+  "rodilla-062": {
+    "descripcion": "La revisión de una artroplastia total de rodilla es una cirugía de mayor complejidad que la primaria: requiere manejar la pérdida ósea, retirar implantes bien fijados, restaurar la línea articular y lograr estabilidad con componentes de revisión (vástagos, aumentos, prótesis más constreñidas). La indicación de revisar es una decisión de R3; la ejecución quirúrgica es de subespecialista.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Signos radiográficos de aflojamiento protésico",
+          "link": "https://orthobullets.com/recon/12754/tka-aseptic-loosening"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — TKA Revision: planificación según causa de fracaso",
+          "link": "https://orthobullets.com/recon/5021/tka-revision"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Manejo de pérdida ósea, vástagos y aumentos en revisión de PTR",
+          "link": "https://orthobullets.com/recon/5021/tka-revision"
+        }
+      ]
+    }
+  },
+  "rodilla-027": {
+    "descripcion": "La artritis séptica de rodilla es una infección articular bacteriana aguda que destruye el cartílago rápidamente si no se trata — es una urgencia traumatológica real, con daño condral que puede iniciarse desde las 8 horas de evolución. El diagnóstico se confirma con punción articular (un recuento >50.000 leucocitos/mm³ con predominio de polimorfonucleares es muy sugerente, aunque recuentos menores no la descartan si hay Gram o cultivo positivos). El manejo es aseo articular urgente (abierto o artroscópico) más antibióticos dirigidos por cultivo.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Orthobullets — Septic Arthritis, Adult: epidemiología, diagnóstico por punción y criterios de laboratorio",
+          "link": "https://www.orthobullets.com/trauma/1058/septic-arthritis--adult"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Mismo artículo de Orthobullets — sección de manejo: por qué el aseo urgente no es opcional en adultos"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Aseo articular artroscópico de rodilla ante artritis séptica — técnica y objetivos"
+        },
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Aseo abierto vs. artroscópico: cuándo elegir cada uno"
+        }
+      ]
+    }
+  },
+  "nuevo-ipp": {
+    "descripcion": "La infección periprotésica (IPP) es una de las complicaciones más graves de una artroplastia de rodilla y la principal causa de revisión. Se sospecha ante dolor, derrame o signos inflamatorios tras una prótesis, y se confirma con los criterios ICM/EBJIS (trayecto fistuloso, cultivo, recuento celular, marcadores inflamatorios, histología). El manejo depende de la cronicidad: la infección aguda con implante estable favorece el DAIR (debridement, antibióticos y retención del implante); la crónica o con aflojamiento suele requerir revisión en uno o dos tiempos.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Orthobullets — Prosthetic Joint Infection: epidemiología, factores de riesgo y criterios diagnósticos",
+          "link": "https://www.orthobullets.com/recon/5004/prosthetic-joint-infection"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Mismo artículo de Orthobullets — sección de clasificación aguda vs. crónica y su implicancia terapéutica"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "DAIR vs. revisión en uno/dos tiempos — técnica y selección de pacientes"
+        }
+      ]
+    }
+  },
+  "nuevo-osteonecrosis": {
+    "descripcion": "La osteonecrosis de rodilla puede ser espontánea (SONK, clásicamente en el cóndilo femoral medial de mujeres mayores de 55 años, asociada a fractura subcondral por insuficiencia o a rotura de la raíz meniscal medial) o secundaria (corticoides, alcohol, enfermedad de descompresión). Se presenta con dolor agudo y derrame; la radiografía puede ser normal al inicio y la RM es el examen de elección. El manejo inicial es conservador; la cirugía (osteotomía, prótesis uni o total) se reserva para lesiones progresivas que fallan el tratamiento conservador.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Orthobullets — Spontaneous Osteonecrosis of the Knee (SONK): presentación, imagen y diagnósticos diferenciales",
+          "link": "https://www.orthobullets.com/sports/3026/spontaneous-osteonecrosis-of-the-knee-sonk"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Mismo artículo de Orthobullets — manejo conservador inicial y criterios para derivar a cirugía"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Elección entre osteotomía, prótesis unicompartimental y total según tamaño/colapso de la lesión y alineación"
+        }
+      ]
+    }
+  },
+  "nuevo-sobreuso": {
+    "descripcion": "Agrupa patologías de sobreuso y quísticas de rodilla: tendinopatía patelar y cuadricipital (\"rodilla del saltador\"), bursitis de la pata de ganso, síndrome de la banda iliotibial (dolor lateral en corredores/ciclistas) y el quiste poplíteo (de Baker), casi siempre secundario a patología intraarticular. El diagnóstico es clínico; la RM se reserva para casos atípicos. El manejo inicial es siempre conservador (reposo relativo, fisioterapia, AINES); la cirugía es excepcional y dirigida a la causa de base.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Cuadro comparativo: tendinopatía patelar vs. pata de ganso vs. banda iliotibial vs. quiste poplíteo — localización del dolor y maniobras clínicas"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Por qué el quiste poplíteo sintomático se trata abordando la patología intraarticular de base, no el quiste en sí"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Criterios para indicar cirugía tras fracaso de manejo conservador prolongado"
+        }
+      ]
+    }
+  },
+  "rodilla-051": {
+    "descripcion": "La artroscopia diagnóstica es la base de toda la cirugía artroscópica de rodilla: posicionamiento, portal anterolateral como vía de visualización principal, portal anteromedial como vía de trabajo, y portales accesorios (posteromediales/posterolaterales) para hallazgos posteriores. La exploración sistemática recorre el receso suprapatelar, los compartimentos medial y lateral, el surco intercondíleo y el compartimento posterior, para no pasar por alto lesiones.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Orthobullets — Knee Arthroscopy: indicaciones, posicionamiento, portales primarios y secundarios",
+          "link": "https://www.orthobullets.com/approaches/3031/knee-arthroscopy"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Mismo artículo de Orthobullets — secuencia de exploración sistemática de los compartimentos"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Colocación de portales y recorrido diagnóstico sistemático paso a paso"
+        }
+      ]
+    }
+  },
+  "rodilla-058": {
+    "descripcion": "La realineación patelar agrupa las técnicas quirúrgicas para la inestabilidad patelofemoral recurrente: reconstrucción del ligamento patelofemoral medial (LPFM) para restaurar el principal freno estático a la luxación lateral, y osteotomía de la tuberosidad tibial cuando hay mala alineación ósea significativa (TT-TG aumentado) o patela alta. La decisión de combinar ambas técnicas depende de los factores de riesgo anatómicos presentes en cada paciente.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Signo de aprensión y otros hallazgos del examen físico en inestabilidad patelofemoral"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Factores anatómicos (TT-TG, patela alta, displasia troclear) que inclinan hacia asociar osteotomía a la reconstrucción del LPFM"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Reconstrucción del LPFM: injerto, túneles y secuencia quirúrgica"
+        }
+      ]
+    }
+  },
+  "rodilla-013": {
+    "descripcion": "Las artropatías inflamatorias (artritis reumatoide, espondiloartropatías, artropatía por cristales como gota o pseudogota) afectan la rodilla con dolor, derrame y rigidez de ritmo inflamatorio, a menudo bilateral y con compromiso de otras articulaciones. El residente debe reconocerlas, diferenciarlas de la artrosis y la artritis séptica, e iniciar el manejo y la derivación — no existe una cirugía específica para la enfermedad de base, aunque pueden requerir eventualmente la cirugía convencional (ej. artroplastia) con ajustes perioperatorios.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Rheumatoid Arthritis — AAOS OrthoInfo, patrón articular, diagnóstico diferencial",
+          "link": "https://orthoinfo.aaos.org/en/diseases--conditions/rheumatoid-arthritis/"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar el diagnóstico diferencial con artritis séptica y artrosis (ver esos temas) antes de clasificar un derrame como inflamatorio"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Knee Surgery for Rheumatoid Arthritis — cuándo derivar a reumatología vs. manejo ortopédico",
+          "link": "https://orthop.washington.edu/patient-care/articles/knee/knee-surgery-for-rheumatoid-arthritis.html"
+        }
+      ]
+    }
+  },
+  "nuevo-artrosis": {
+    "descripcion": "La artrosis de rodilla (gonartrosis) es la causa más frecuente de dolor articular crónico en el adulto mayor: degeneración del cartílago con osteofitos, disminución del espacio articular y deformidad progresiva. El manejo inicial es no quirúrgico — educación, ejercicio, kinesiología, AINEs e infiltraciones — antes de considerar cualquier alternativa quirúrgica, que se estudia en Cirugía electiva (osteotomías, UNI, PTR).",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Arthritis of the Knee — AAOS OrthoInfo, clínica, clasificación radiográfica e imágenes",
+          "link": "https://www.orthoinfo.org/diseases--conditions/arthritis-of-the-knee/"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Manejo escalonado: ejercicio/kinesiología, AINEs orales/tópicos, baja de peso, infiltraciones — ver sección de tratamiento no quirúrgico en el mismo recurso de OrthoInfo"
+        },
+        {
+          "tipo": "[BORRADOR] Caso comentado",
+          "texto": "Cuándo una infiltración (corticoide vs. ácido hialurónico) tiene indicación y cuándo no aporta más"
+        }
+      ]
+    }
+  },
+  "rodilla-025": {
+    "descripcion": "Agrupa la patología traumática de piel/partes blandas y las fracturas y luxaciones patelares, femorales (distales) y tibiales (platillos), con su manejo conservador y quirúrgico. Incluye reconocer una artrotomía traumática (herida que comunica con la articulación), una urgencia relativa que cambia el manejo. El residente R1 debe evaluar y decidir el manejo inicial; la indicación quirúrgica específica se profundiza en R2.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Patellar (Kneecap) Fractures — AAOS OrthoInfo, mecanismo, clínica y clasificación",
+          "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-kneecap-fractures/"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Patella fracture — Radiopaedia, hallazgos radiológicos y diagnóstico diferencial con rótula bipartita",
+          "link": "https://radiopaedia.org/articles/1357"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Criterios de manejo conservador (fractura no desplazada, aparato extensor íntegro) vs. quirúrgico"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Reducción abierta de fractura de patela — técnica de cerclaje/banda de tensión (ver también tema específico rodilla-042)"
+        }
+      ]
+    }
+  },
+  "rodilla-026": {
+    "descripcion": "Visión general de la patología ligamentosa traumática intra y extraarticular de la rodilla (LCA, LCP, colaterales, esquinas) y su manejo conservador vs. quirúrgico. Este tema da el panorama; la cirugía específica de cada ligamento se estudia en su propio tema (colaterales, LCP/esquinas, luxación multiligamentaria, reconstrucción de LCA).",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Enfoque sistemático del examen ligamentario de rodilla (Lachman, cajón posterior, bostezo varo/valgo, dial test) antes de profundizar en cada ligamento por separado"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisar en conjunto los temas de colaterales, LCP/esquinas y LCA para construir el algoritmo de decisión global"
+        }
+      ]
+    }
+  },
+  "nuevo-colaterales": {
+    "descripcion": "El esguince de rodilla y las lesiones del ligamento colateral medial (LCM) y lateral (LCL) suelen originarse por un golpe en valgo (LCM) o varo (LCL) sobre la rodilla. El LCM es el ligamento de rodilla lesionado con más frecuencia y, a diferencia del LCL, cicatriza bien con manejo conservador en la mayoría de los grados. El LCL raramente se lesiona en forma aislada — casi siempre se asocia a lesión del LCP o de la esquina posterolateral.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Collateral Ligament Injuries — AAOS OrthoInfo, mecanismo, grados I-III y examen de bostezo en varo/valgo",
+          "link": "https://www.orthoinfo.org/diseases--conditions/collateral-ligament-injuries/"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Grado I-II: manejo conservador (ortesis, rehabilitación). Grado III con inestabilidad persistente, o LCL con lesión asociada: considerar cirugía"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Reparación vs. reconstrucción de colateral — por qué el LCL tiene peor pronóstico de cicatrización que el LCM"
+        }
+      ]
+    }
+  },
+  "nuevo-lcp-esquinas": {
+    "descripcion": "La lesión del ligamento cruzado posterior (LCP) y de las esquinas posteromedial (PM) y posterolateral (PL) son menos frecuentes que las del LCA pero con frecuencia se pasan por alto, lo que es causa reconocida de falla de una reconstrucción de LCA. La esquina posterolateral rara vez se lesiona de forma aislada: hasta el 60% de las rupturas de LCP tienen una lesión de esquina PL asociada.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Posterior Cruciate Ligament Injuries — AAOS OrthoInfo, mecanismo y examen (cajón posterior, sag test)",
+          "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries/"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Posterolateral Corner Knee Injuries: Review of Anatomy and Clinical Evaluation — por qué una esquina PL no diagnosticada hace fallar una reconstrucción de LCA",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/4852053/"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Reparación aguda vs. reconstrucción diferida de esquina PL y LCP — lógica de la técnica, no se espera que la realices"
+        }
+      ]
+    }
+  },
+  "nuevo-luxacion": {
+    "descripcion": "La luxación de rodilla y las lesiones multiligamentarias son una urgencia ortopédica: comprometen habitualmente ambos cruzados con compromiso variable de colaterales, y hasta un 18% se asocian a lesión vascular poplítea. Desde R1 debes reconocerla, reducirla si está luxada, evaluar el compromiso vascular (pulsos, índice tobillo-brazo) y estabilizar antes de cualquier manejo definitivo.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Utilidad del índice tobillo-brazo (ITB) para descartar lesión vascular tras luxación de rodilla — un examen normal + ITB ≥0,9 tiene sensibilidad cercana al 100%",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/4117866"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Clasificación de Schenck (KD I-V) para describir el patrón de ligamentos comprometidos y guiar el plan quirúrgico"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Multiligament Knee Injuries — revisión de reconstrucción en un tiempo vs. estadiada, y por qué el lado lateral se repara de forma más urgente que el medial",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9235428/"
+        }
+      ]
+    }
+  },
+  "rodilla-034": {
+    "descripcion": "La fractura diafisiaria de fémur es una lesión de alta energía, frecuente en trauma de alta velocidad, que puede acompañarse de lesiones torácicas, craneales o de la cadera ipsilateral (fractura de cuello femoral asociada, que no debe pasarse por alto). El tratamiento estándar es el enclavado endomedular, con tasas de consolidación superiores al 95%.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Femoral Shaft Fractures: epidemiología, lesiones asociadas y estudio radiológico (incluye regla de descarte de fractura de cuello femoral)",
+          "link": "https://www.orthobullets.com/trauma/1040/femoral-shaft-fractures"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Femoral Shaft Fractures: indicaciones de manejo no operatorio vs. operatorio",
+          "link": "https://www.orthobullets.com/trauma/1040/femoral-shaft-fractures"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Principios del enclavado endomedular anterógrado/retrógrado — revisar técnica y vía de abordaje antes de pabellón"
+        }
+      ]
+    }
+  },
+  "rodilla-040": {
+    "descripcion": "Las fracturas de fémur distal van desde patrones extraarticulares simples hasta fracturas intraarticulares multifragmentarias, con distribución bimodal (jóvenes de alta energía vs. adultos mayores osteopénicos). El manejo es mayoritariamente quirúrgico — placa de ángulo fijo, clavo o, en casos seleccionados de hueso muy pobre, reemplazo distal de fémur.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Distal Femur Fractures: definición, epidemiología y estudio con radiografía/TAC",
+          "link": "https://www.orthobullets.com/trauma/1041/distal-femur-fractures"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Distal Femur Fractures: indicaciones de ORIF vs. clavo vs. reemplazo según stock óseo y edad",
+          "link": "https://www.orthobullets.com/trauma/1041/distal-femur-fractures"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "AO Surgery Reference — técnica de placa (blade plate / condylar LCP) en fémur distal",
+          "link": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-femur/basic-technique/orif-blade-plate"
+        }
+      ]
+    }
+  },
+  "rodilla-041": {
+    "descripcion": "La inestabilidad patelar es un espectro que va de la subluxación a la luxación franca, asociado a laxitud ligamentosa, aumento del ángulo Q o displasia troclear. La primera luxación sin avulsión ósea ni cuerpos libres se maneja de forma conservadora; la inestabilidad recurrente o crónica es la principal indicación quirúrgica.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Patellar Instability: espectro clínico, factores de riesgo y TT-TG",
+          "link": "https://www.orthobullets.com/sports/3020/patellar-instability"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Patellar Instability: manejo conservador en primer episodio vs. indicación quirúrgica en recurrencia",
+          "link": "https://www.orthobullets.com/sports/3020/patellar-instability"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Revisión de reconstrucción del MPFL y procedimientos óseos asociados (osteotomía de TT, trocleoplastía) en inestabilidad recurrente",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5970114"
+        }
+      ]
+    }
+  },
+  "rodilla-042": {
+    "descripcion": "La fractura de patela suele producirse por un golpe directo (patrón conminuto/estrellado) o por tracción indirecta del cuádriceps con la rodilla en flexión (patrón transverso). La decisión quirúrgica depende del desplazamiento, la congruencia articular y la integridad del mecanismo extensor.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Patella Fracture: mecanismo, clasificación descriptiva y diferencial con rótula bipartita",
+          "link": "https://www.orthobullets.com/trauma/1042/patella-fracture"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Patella Fracture: indicación de manejo no quirúrgico vs. quirúrgico según desplazamiento y mecanismo extensor",
+          "link": "https://www.orthobullets.com/trauma/1042/patella-fracture"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Reducción abierta y fijación con banda de tensión (cerclaje + agujas) — revisar técnica antes de la cirugía"
+        }
+      ]
+    }
+  },
+  "rodilla-043": {
+    "descripcion": "La rotura del tendón cuadricipital es más frecuente que la del tendón patelar y predomina en mayores de 40 años; la del tendón patelar predomina en la tercera-cuarta década. Ambas se diagnostican clínicamente (gap palpable, incapacidad de extensión activa) y las roturas completas requieren reparación quirúrgica.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Quadriceps Tendon Rupture: examen físico y factores de riesgo (ERC, diabetes, AR, corticoides)",
+          "link": "https://www.orthobullets.com/knee-and-sports/3023/quadriceps-tendon-rupture"
+        },
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Patellar Tendon Rupture: mecanismo y demografía",
+          "link": "https://www.orthobullets.com/knee-and-sports/3024/patellar-tendon-rupture"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — rotura completa (reparación quirúrgica) vs. parcial con mecanismo extensor íntegro (manejo no operatorio)",
+          "link": "https://www.orthobullets.com/knee-and-sports/3024/patellar-tendon-rupture"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Reparación transósea aguda vs. aumentación con auto/aloinjerto en roturas crónicas"
+        }
+      ]
+    }
+  },
+  "rodilla-044": {
+    "descripcion": "Las fracturas de platillos tibiales son lesiones periarticulares de alta energía, frecuentemente con compromiso de tejidos blandos. El platillo lateral está comprometido en 70-80% de los casos (clasificación de Schatzker); las fracturas bicondíleas y los patrones con componente posterior requieren abordajes especiales.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Tibial Plateau Fractures: clasificación de Schatzker y estudio con TAC",
+          "link": "https://www.orthobullets.com/trauma/1044/tibial-plateau-fractures"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — Tibial Plateau Fractures: indicación quirúrgica según desplazamiento, escalón articular y estado de partes blandas",
+          "link": "https://www.orthobullets.com/trauma/1044/tibial-plateau-fractures"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "AO Surgery Reference — fracturas de platillo tibial: abordajes y fijación según patrón (incluye bicondíleas y abordaje posterior)",
+          "link": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-tibia/further-reading/proximal-tibia-fractures"
+        }
+      ]
+    }
+  },
+  "rodilla-047": {
+    "descripcion": "La fijación externa transarticular (puente de rodilla) es la herramienta de control de daños en fracturas de alta energía o con compromiso de partes blandas: estabiliza temporalmente mientras se resuelve el edema o se planifica la fijación definitiva. Se espera que la maneje un R1 como medida inicial, no como tratamiento final.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "AO Surgery Reference — indicaciones de fijador externo puente de rodilla en control de daños",
+          "link": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-femur/extraarticular-fracture-wedge/temporary-external-fixator"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "AO Surgery Reference — cuándo pasar de fijador externo temporal a fijación interna definitiva",
+          "link": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-tibia/partial-articular-fracture-split/bridging-external-fixator-temporary"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "AO Surgery Reference — posicionamiento de pines femorales y tibiales en el fijador puente de rodilla",
+          "link": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-femur/extraarticular-fracture-wedge/temporary-external-fixator"
+        }
+      ]
+    }
+  },
+  "nuevo-fx-periprotesica": {
+    "descripcion": "La fractura periprotésica de rodilla ocurre en un fémur distal o tibia proximal ya protetizados. El fémur distal es el sitio más frecuente (60-80% tras PTR). El manejo depende de la estabilidad del implante y el stock óseo — desde manejo no operatorio hasta osteosíntesis o reemplazo distal de fémur según la clasificación de Lewis y Rorabeck o de Su.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — TKA Periprosthetic Fracture: clasificación de Su (fémur) y Lewis-Rorabeck, factores de riesgo",
+          "link": "https://www.orthobullets.com/recon/5027/tka-periprosthetic-fracture"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "OrthoBullets — indicación de manejo no operatorio vs. operatorio según estabilidad del implante y stock óseo",
+          "link": "https://www.orthobullets.com/recon/5027/tka-periprosthetic-fracture"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "AO Surgery Reference — fijador externo temporal en fractura periprotésica de rodilla como puente a definitivo",
+          "link": "https://surgeryreference.aofoundation.org/orthopedic-trauma/periprosthetic-fractures/knee/fracture-around-a-stable-femoral-component-with-good-bone-stock/temporary-external-fixator"
+        }
+      ]
+    }
+  },
+  "rodilla-033": {
+    "descripcion": "Las lesiones osteocondrales de la rodilla comprenden defectos del cartílago articular y el hueso subcondral subyacente, ya sea por trauma agudo, osteocondritis disecante o sobrecarga repetida. Su manejo va desde observación y descarga hasta fijación o técnicas de reparación/restauración del cartílago, según el tamaño, la estabilidad y la edad del paciente.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Revisión de osteocondritis disecante de rodilla: clasificación y diagnóstico por imágenes"
+        },
+        {
+          "tipo": "[BORRADOR] Guía",
+          "texto": "Clasificación de Clanton/ICRS para lesiones condrales — revisar en manual del servicio"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones de manejo conservador vs. quirúrgico según tamaño y estabilidad de la lesión"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Técnicas de fijación artroscópica y microfractura en lesiones osteocondrales"
+        },
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Opciones de restauración del cartílago: mosaicoplastia, aloinjerto osteocondral, implante de condrocitos"
+        }
+      ]
+    }
+  },
+  "rodilla-053": {
+    "descripcion": "La meniscectomía parcial artroscópica reseca el fragmento de menisco roto no reparable, aliviando síntomas mecánicos y dolor. Se reserva para roturas degenerativas, radiales complejas o fallas de reparación previa, minimizando la resección para proteger la función de carga del menisco remanente.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Roturas meniscales: epidemiología, clasificación, hallazgos clínicos y en RM",
+          "link": "https://www.orthobullets.com/knee-and-sports/3005/meniscal-tears"
+        },
+        {
+          "tipo": "[BORRADOR] Guía",
+          "texto": "Patrones de rotura meniscal: longitudinal, radial, en asa de balde, degenerativo"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones de meniscectomía vs. reparación según patrón de rotura, edad y alineación"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Técnica de meniscectomía parcial artroscópica — principios de resección mínima"
+        }
+      ]
+    }
+  },
+  "nuevo-reparacion-meniscal": {
+    "descripcion": "La reparación meniscal busca preservar el tejido meniscal mediante sutura, indicada en roturas periféricas vascularizadas, especialmente en pacientes jóvenes, para reducir el riesgo de artrosis asociado a la resección. Incluye técnicas de sutura dentro-fuera, fuera-dentro y todo-dentro, así como reparación de raíz meniscal.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones de reparación: edad, patrón de rotura, zona vascularizada (roja-roja o roja-blanca)"
+        },
+        {
+          "tipo": "[BORRADOR] Caso comentado",
+          "texto": "Reparación de raíz meniscal: diagnóstico por RM (signo del fantasma, extrusión meniscal)"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones de reparación: edad, patrón de rotura, zona vascularizada (roja-roja o roja-blanca)"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Técnicas de sutura meniscal: todo-dentro, dentro-fuera, fuera-dentro"
+        },
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Reparación de raíz meniscal: técnica transtibial con anclaje de sutura"
+        }
+      ]
+    }
+  },
+  "nuevo-meniscal": {
+    "descripcion": "Las lesiones meniscales incluyen roturas del cuerpo meniscal y de la raíz, pudiendo generar bloqueo articular mecánico cuando un fragmento inestable se interpone en la articulación. El diagnóstico combina clínica y RM; la decisión terapéutica (observación, meniscectomía o reparación) depende del patrón, la zona de vascularización y la edad.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Resumen de roturas meniscales: clínica, clasificación y hallazgos en RM",
+          "link": "https://www.orthobullets.com/knee-and-sports/3005/meniscal-tears"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Guía",
+          "texto": "Algoritmo de decisión: observación vs. meniscectomía vs. reparación según patrón y zona"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Manejo artroscópico de rotura de raíz meniscal y bloqueo articular"
+        }
+      ]
+    }
+  },
+  "rodilla-029": {
+    "descripcion": "Este tema agrupa los conceptos generales de artroplastia de rodilla — patelofemoral, unicompartimental y total, primaria y de revisión — incluyendo alineación, manejo de la pérdida ósea, estabilidad ligamentosa, rango de movimiento y complicaciones postoperatorias más frecuentes.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Indicaciones generales de artroplastia según compartimento afectado (patelofemoral, uni, total)"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Comparación de indicaciones entre prótesis unicompartimental, patelofemoral y total",
+          "link": "https://www.orthobullets.com/recon/5020/unicompartmental-knee-replacement"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Principios de alineación mecánica y manejo de pérdida ósea en artroplastia de rodilla"
+        }
+      ]
+    }
+  },
+  "rodilla-060": {
+    "descripcion": "La prótesis total de rodilla (PTR) reemplaza las superficies articulares del fémur, tibia y, frecuentemente, la rótula, siendo el tratamiento definitivo más efectivo para la artrosis tricompartimental en etapa terminal. Es una de las cirugías más frecuentes y de mejores resultados funcionales en ortopedia.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Lectura",
+          "texto": "Evaluación clínica y radiográfica de la artrosis tricompartimental candidata a PTR"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Guía",
+          "texto": "Indicaciones, contraindicaciones y manejo prequirúrgico (anticoagulantes, preparación de piel) para PTR"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Abordajes quirúrgicos en PTR: parapatelar medial, midvastus, subvastus"
+        },
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Secuencia de cortes óseos y balance ligamentoso en PTR"
+        }
+      ]
+    }
+  },
+  "rodilla-061": {
+    "descripcion": "La prótesis unicompartimental de rodilla reemplaza únicamente el compartimento medial o lateral afectado por artrosis aislada, preservando el resto de la articulación y ambos cruzados. Ofrece recuperación más rápida que la PTR en candidatos adecuados, pero con tasas de revisión históricamente mayores.",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones, contraindicaciones (ya no absolutas: dolor anterior, condrocalcinosis, IMC alto) y resultados",
+          "link": "https://www.orthobullets.com/recon/5020/unicompartmental-knee-replacement"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones, contraindicaciones (ya no absolutas: dolor anterior, condrocalcinosis, IMC alto) y resultados",
+          "link": "https://www.orthobullets.com/recon/5020/unicompartmental-knee-replacement"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Video",
+          "texto": "Técnica quirúrgica de prótesis unicompartimental: corrección parcial del eje mecánico (2-3°)"
+        }
+      ]
+    }
+  },
+  "rodilla-059": {
+    "descripcion": "La prótesis femoropatelar (patelofemoral) reemplaza selectivamente la articulación entre la rótula y la tróclea femoral en casos de artrosis aislada de este compartimento, preservando los compartimentos tibiofemorales. Los diseños modernos ('outlay') redujeron la inestabilidad patelar asociada a diseños antiguos ('inlay').",
+    "recursos": {
+      "diagnostico": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones de prótesis patelofemoral: artrosis aislada del compartimento patelofemoral, displasia troclear asociada"
+        }
+      ],
+      "decision": [
+        {
+          "tipo": "[BORRADOR] Artículo",
+          "texto": "Indicaciones de prótesis patelofemoral: artrosis aislada del compartimento patelofemoral, displasia troclear asociada"
+        }
+      ],
+      "quirurgico": [
+        {
+          "tipo": "[BORRADOR] Esquema",
+          "texto": "Principios técnicos: evitar sobrerrelleno patelofemoral, medializar el botón rotuliano, resecar osteofitos laterales para prevenir mal-tracking"
+        }
       ]
     }
   }
