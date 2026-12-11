@@ -80,11 +80,6 @@
 
   .intro-p { font-size: 12.5px; color: var(--text); line-height: 1.65; margin: 0 0 4px; }
   .footer-note { margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-muted); font-style: italic; text-align: center; }
-
-  .video-card { cursor: pointer; flex-wrap: wrap; }
-  .video-player { flex-basis: 100%; position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #000; }
-  .video-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .video-card.playing .video-thumb { display: none; }
 </style>
 </head>
 <body>
@@ -106,7 +101,7 @@
       <div class="section-title">Prótesis Total de Rodilla<em>Técnica básica · serie de 3 partes</em></div>
     </div>
 
-    <div class="video-card" data-yt="J1jMVaH0z2s" role="button" tabindex="0" aria-label="Reproducir video">
+    <a class="video-card" href="https://youtu.be/J1jMVaH0z2s" target="_blank" rel="noopener">
       <div class="video-thumb">
         <img src="https://i.ytimg.com/vi/J1jMVaH0z2s/hqdefault.jpg" alt="Parte 1 — Abordaje y corte patelar" loading="lazy">
         <span class="play-badge"></span>
@@ -117,9 +112,9 @@
         <div class="video-desc">Abordaje quirúrgico inicial y técnica de corte de la rótula.</div>
         <div class="video-source">Orthopaedic Surgical Videos · YouTube</div>
       </div>
-    </div>
+    </a>
 
-    <div class="video-card" data-yt="Vnf4q7HGuzY" role="button" tabindex="0" aria-label="Reproducir video">
+    <a class="video-card" href="https://youtu.be/Vnf4q7HGuzY" target="_blank" rel="noopener">
       <div class="video-thumb">
         <img src="https://i.ytimg.com/vi/Vnf4q7HGuzY/hqdefault.jpg" alt="Parte 2 — Corte femoral distal a corte tibial proximal" loading="lazy">
         <span class="play-badge"></span>
@@ -130,9 +125,9 @@
         <div class="video-desc">Secuencia de cortes óseos, desde el fémur distal hasta la tibia proximal.</div>
         <div class="video-source">Orthopaedic Surgical Videos · YouTube</div>
       </div>
-    </div>
+    </a>
 
-    <div class="video-card" data-yt="3pAq5gRZFpM" role="button" tabindex="0" aria-label="Reproducir video">
+    <a class="video-card" href="https://youtu.be/3pAq5gRZFpM" target="_blank" rel="noopener">
       <div class="video-thumb">
         <img src="https://i.ytimg.com/vi/3pAq5gRZFpM/hqdefault.jpg" alt="Parte 3 — Balance en extensión a pruebas finales" loading="lazy">
         <span class="play-badge"></span>
@@ -143,36 +138,12 @@
         <div class="video-desc">Balance del espacio en extensión y pruebas de componentes definitivos.</div>
         <div class="video-source">Orthopaedic Surgical Videos · YouTube</div>
       </div>
-    </div>
+    </a>
 
     <div class="footer-note">Equipo de Rodilla UC</div>
 
   </div>
 
 </div>
-
-<script>
-// Videos se reproducen dentro de la página (YouTube, modo de privacidad mejorada).
-// No se descarga ni se guarda nada: el video se transmite desde YouTube.
-document.querySelectorAll('.video-card[data-yt]').forEach(function (card) {
-  function play() {
-    if (card.classList.contains('playing')) return;
-    var id = card.getAttribute('data-yt');
-    var box = document.createElement('div');
-    box.className = 'video-player';
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
-    f.title = card.querySelector('.video-title') ? card.querySelector('.video-title').textContent : 'Video';
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-    box.appendChild(f);
-    card.insertBefore(box, card.firstChild);
-    card.classList.add('playing');
-  }
-  card.addEventListener('click', play);
-  card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
-});
-</script>
 </body>
 </html>
