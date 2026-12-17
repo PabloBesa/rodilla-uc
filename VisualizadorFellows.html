@@ -280,6 +280,80 @@
   .comment-meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
   .comment-evaluador { font-size: 0.8rem; font-weight: 600; color: var(--navy); }
   .comment-fecha { font-size: 0.68rem; color: rgba(26,39,68,0.45); }
+
+  /* COMENTARIOS AGRUPADOS */
+  .fb-group { margin-top: 18px; }
+  .fb-group-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 8px; padding-bottom: 6px; border-bottom: 2px solid currentColor;
+  }
+  .fb-group-head h3 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; }
+  .fb-group.pos .fb-group-head { color: var(--green); }
+  .fb-group.neg .fb-group-head { color: var(--orange); }
+  .fb-toggle-all {
+    background: none; border: none; font-family: var(--font-body); font-size: 0.72rem;
+    color: rgba(26,39,68,0.5); text-decoration: underline; cursor: pointer;
+  }
+  .fb-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: white; border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px 12px; margin-bottom: 8px; cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .fb-item input { margin-top: 3px; width: 18px; height: 18px; flex-shrink: 0; cursor: pointer; }
+  .fb-group.pos .fb-item input { accent-color: var(--green); }
+  .fb-group.neg .fb-item input { accent-color: var(--orange); }
+  .fb-group.pos .fb-item.checked { border-color: var(--green); background: var(--green-light); }
+  .fb-group.neg .fb-item.checked { border-color: var(--orange); background: var(--orange-light); }
+  .fb-text { font-size: 0.84rem; line-height: 1.5; color: var(--navy); white-space: pre-line; }
+  .fb-meta { font-size: 0.66rem; color: rgba(26,39,68,0.45); margin-top: 3px; }
+
+  .sheet-bar {
+    position: sticky; bottom: 0; z-index: 50;
+    background: linear-gradient(to top, var(--cream) 70%, rgba(250,248,243,0));
+    padding: 14px 0 12px; margin-top: 10px;
+  }
+  .sheet-btn {
+    width: 100%; padding: 13px; background: var(--navy); color: var(--gold);
+    border: none; border-radius: 10px; font-family: var(--font-display);
+    font-size: 0.95rem; font-weight: 700; cursor: pointer;
+  }
+
+  /* MODAL HOJA */
+  .sheet-modal {
+    display: none; position: fixed; inset: 0; z-index: 200;
+    background: rgba(26,39,68,0.75); overflow-y: auto; padding: 16px;
+  }
+  .sheet-modal.open { display: block; }
+  .sheet-panel {
+    max-width: 480px; margin: 0 auto; background: var(--cream);
+    border-radius: 12px; padding: 16px;
+  }
+  .sheet-panel label {
+    display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.07em; color: rgba(26,39,68,0.55); margin-bottom: 6px;
+  }
+  .sheet-title-input {
+    width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px;
+    font-family: var(--font-display); font-size: 0.95rem; color: var(--navy);
+    background: white; outline: none; margin-bottom: 12px;
+  }
+  .sheet-preview {
+    width: 100%; border-radius: 8px; border: 1px solid var(--border);
+    display: block; background: white; min-height: 120px;
+  }
+  .sheet-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .sheet-actions button {
+    padding: 12px; border-radius: 10px; font-family: var(--font-display);
+    font-size: 0.9rem; font-weight: 700; cursor: pointer; border: none;
+  }
+  .btn-share { background: #25d366; color: white; }
+  .btn-download { background: var(--navy); color: var(--gold); }
+  .btn-close {
+    grid-column: 1 / -1; background: transparent !important;
+    color: rgba(26,39,68,0.5) !important; border: 1px solid var(--border) !important;
+    font-family: var(--font-body) !important; font-weight: 400 !important;
+  }
 </style>
 </head>
 <body>
@@ -308,6 +382,19 @@
 
   <div class="content" id="mainContent">
     <div class="empty-state"><p>Selecciona un fellow para ver sus evaluaciones</p></div>
+  </div>
+</div>
+
+<div class="sheet-modal" id="sheetModal" onclick="if(event.target===this)closeSheet()">
+  <div class="sheet-panel">
+    <label for="sheetTitle">Título de la hoja</label>
+    <input class="sheet-title-input" id="sheetTitle" value="Feedback 6 meses" oninput="scheduleSheetRender()">
+    <img class="sheet-preview" id="sheetPreview" alt="Vista previa de la hoja de feedback">
+    <div class="sheet-actions">
+      <button class="btn-share" onclick="shareSheet()">Compartir</button>
+      <button class="btn-download" onclick="downloadSheet()">Descargar</button>
+      <button class="btn-close" onclick="closeSheet()">Cerrar</button>
+    </div>
   </div>
 </div>
 
@@ -416,7 +503,8 @@ function buildRadarSVG(categorias, avgByTitulo) {
 
     const v = avgByTitulo[c.titulo];
     if (v != null) {
-      const vr = Math.min(((v - 1) / 6) * maxR + 10, maxR - 6);
+      const rv = ((v - 1) / 6) * maxR;
+      const vr = rv + 11 > maxR - 5 ? rv - 13 : rv + 11;
       const vp = polarPoint(cx, cy, vr, i * step);
       svg += `<text x="${vp.x.toFixed(1)}" y="${vp.y.toFixed(1)}" class="radar-val">${v.toFixed(1).replace('.', ',')}</text>`;
     }
@@ -496,24 +584,334 @@ function renderFellow(fellow, rows) {
     });
   }
 
-  // Comentarios
-  const conComentarios = rows.filter(r => !r['No observado'] && (r['Fortalezas'] || r['Oportunidades']));
-  if (conComentarios.length) {
-    html += '<div class="pauta-block-title" style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:rgba(26,39,68,0.5);margin:18px 0 10px;">Comentarios</div>';
-    conComentarios.forEach(row => {
-      html += `<div class="comment-card">
-        <div class="comment-meta">
-          <span class="comment-evaluador">${row['Evaluador'] || ''}</span>
-          <span class="comment-fecha">${fechaLegible(row['Fecha'])}</span>
-        </div>
-        ${row['Fortalezas'] ? `<div class="comentarios-block"><span class="comentarios-label">Fortalezas</span>${row['Fortalezas']}</div>` : ''}
-        ${row['Oportunidades'] ? `<div class="comentarios-block"><span class="comentarios-label">Oportunidades de mejora</span>${row['Oportunidades']}</div>` : ''}
-      </div>`;
+  // Comentarios agrupados: fortalezas y oportunidades, con casillas para la hoja entregable
+  const avgByTituloAll = {};
+  (COHORTE_META.categorias || []).forEach(c => {
+    const vals = observadas.map(r => parseFloat(r[c.titulo])).filter(v => !isNaN(v));
+    avgByTituloAll[c.titulo] = vals.length ? (vals.reduce((a, b) => a + b, 0) / vals.length) : null;
+  });
+  const items = [];
+  rows.filter(r => !r['No observado']).forEach(r => {
+    [['pos', 'Fortalezas'], ['neg', 'Oportunidades']].forEach(([tipo, campo]) => {
+      const texto = String(r[campo] || '').trim();
+      if (!texto) return;
+      items.push({ tipo, texto, evaluador: r['Evaluador'] || '', fecha: fechaLegible(r['Fecha']),
+        key: tipo + '_' + hashStr(texto + '|' + (r['Evaluador'] || '') + '|' + (r['Fecha'] || '')) });
     });
+  });
+  CURRENT = { fellow, avgByTitulo: avgByTituloAll, items, selected: loadSelection(fellow) };
+
+  if (items.length) {
+    html += fbGroupHTML('pos', 'Fortalezas', items.filter(i => i.tipo === 'pos'));
+    html += fbGroupHTML('neg', 'Oportunidades de mejora', items.filter(i => i.tipo === 'neg'));
   }
+  html += `<div class="sheet-bar"><button class="sheet-btn" id="sheetBtn" onclick="openSheet()"></button></div>`;
 
   html += `<button class="refresh-btn" onclick="loadFellow()">Actualizar datos</button>`;
   content.innerHTML = html;
+  updateSheetBtn();
+}
+
+/* ===== Selección de comentarios ===== */
+let CURRENT = null;
+
+function hashStr(str) {
+  let h = 5381;
+  for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0;
+  return (h >>> 0).toString(36);
+}
+function escHTML(t) {
+  return String(t).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+}
+function loadSelection(fellow) {
+  try { return new Set(JSON.parse(localStorage.getItem('vf_sel_' + fellow) || '[]')); }
+  catch (e) { return new Set(); }
+}
+function saveSelection() {
+  try { localStorage.setItem('vf_sel_' + CURRENT.fellow, JSON.stringify([...CURRENT.selected])); } catch (e) {}
+}
+
+function fbGroupHTML(tipo, titulo, list) {
+  if (!list.length) return '';
+  const itemsHTML = list.map(it => {
+    const on = CURRENT.selected.has(it.key);
+    return `<label class="fb-item${on ? ' checked' : ''}">
+      <input type="checkbox" data-key="${it.key}" ${on ? 'checked' : ''} onchange="toggleItem(this)">
+      <div>
+        <div class="fb-text">${escHTML(it.texto)}</div>
+        <div class="fb-meta">${escHTML(it.evaluador)}${it.fecha ? ' · ' + escHTML(it.fecha) : ''}</div>
+      </div>
+    </label>`;
+  }).join('');
+  return `<div class="fb-group ${tipo}">
+    <div class="fb-group-head"><h3>${titulo} (${list.length})</h3>
+      <button class="fb-toggle-all" onclick="toggleGroup('${tipo}')">Marcar todos</button></div>
+    ${itemsHTML}
+  </div>`;
+}
+
+function toggleItem(cb) {
+  const key = cb.dataset.key;
+  if (cb.checked) CURRENT.selected.add(key); else CURRENT.selected.delete(key);
+  cb.closest('.fb-item').classList.toggle('checked', cb.checked);
+  saveSelection();
+  updateSheetBtn();
+}
+
+function toggleGroup(tipo) {
+  const boxes = [...document.querySelectorAll(`.fb-group.${tipo} input[type=checkbox]`)];
+  const allOn = boxes.every(b => b.checked);
+  boxes.forEach(b => { b.checked = !allOn; toggleItem(b); });
+}
+
+function updateSheetBtn() {
+  const btn = document.getElementById('sheetBtn');
+  if (!btn || !CURRENT) return;
+  const n = CURRENT.items.filter(i => CURRENT.selected.has(i.key)).length;
+  btn.textContent = `Crear hoja de feedback (${n} comentario${n === 1 ? '' : 's'})`;
+}
+
+/* ===== Hoja entregable (imagen PNG para WhatsApp) ===== */
+const SHEET = { W: 1080, PAD: 64, SCALE: 2 };
+let sheetBlob = null, sheetTimer = null;
+
+function wrapLines(ctx, text, maxW) {
+  const out = [];
+  String(text).split(/\n+/).forEach(par => {
+    const words = par.trim().split(/\s+/).filter(Boolean);
+    let line = '';
+    words.forEach(w => {
+      const test = line ? line + ' ' + w : w;
+      if (ctx.measureText(test).width > maxW && line) { out.push(line); line = w; }
+      else line = test;
+    });
+    if (line) out.push(line);
+  });
+  return out;
+}
+
+function fmt1(v) { return v.toFixed(1).replace('.', ','); }
+
+function drawRadar(ctx, cx, cy, R, cats, avg, draw) {
+  if (!draw) return;
+  const n = cats.length, step = 360 / n;
+  const pt = (r, i) => polarPoint(cx, cy, r, i * step);
+  ctx.lineWidth = 1.5; ctx.strokeStyle = '#d4c9b0';
+  [1/3, 2/3, 1].forEach(f => {
+    ctx.beginPath();
+    cats.forEach((c, i) => { const p = pt(R * f, i); i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y); });
+    ctx.closePath(); ctx.stroke();
+  });
+  cats.forEach((c, i) => { const p = pt(R, i); ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p.x, p.y); ctx.stroke(); });
+  const dps = cats.map((c, i) => { const v = avg[c.titulo]; return pt(v != null ? Math.max((v - 1) / 6 * R, 0) : 0, i); });
+  ctx.beginPath(); dps.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)); ctx.closePath();
+  ctx.fillStyle = 'rgba(200,151,58,0.28)'; ctx.fill();
+  ctx.lineWidth = 3; ctx.strokeStyle = '#c8973a'; ctx.lineJoin = 'round'; ctx.stroke();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  cats.forEach((c, i) => {
+    const d = dps[i];
+    ctx.fillStyle = '#1a2744'; ctx.beginPath(); ctx.arc(d.x, d.y, 5, 0, Math.PI * 2); ctx.fill();
+    const lp = pt(R + 26, i);
+    ctx.font = '700 22px "Source Serif 4", serif'; ctx.fillStyle = '#1a2744';
+    ctx.fillText(String(i + 1), lp.x, lp.y);
+    const v = avg[c.titulo];
+    if (v != null) {
+      const rv = (v - 1) / 6 * R;
+      const vp = pt(rv + 20 > R - 8 ? rv - 24 : rv + 20, i);
+      ctx.font = '700 19px "Playfair Display", serif'; ctx.fillStyle = '#7a5a1a';
+      ctx.fillText(fmt1(v), vp.x, vp.y);
+    }
+  });
+}
+
+// Una tarjeta de radar: devuelve su altura; dibuja si draw=true
+function radarCard(ctx, x, y, w, h, gi, grupo, cats, avg, draw) {
+  const pad = 24, R = 130;
+  let cy = y + pad;
+  if (draw) {
+    ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#d4c9b0'; ctx.lineWidth = 1.5;
+    roundRect(ctx, x, y, w, h, 16); ctx.fill(); ctx.stroke();
+  }
+  ctx.font = '700 25px "Playfair Display", serif';
+  const tl = wrapLines(ctx, `${gi + 1}. ${grupo.titulo}`, w - pad * 2);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = '#1a2744';
+  tl.forEach(l => { if (draw) ctx.fillText(l, x + w / 2, cy); cy += 32; });
+  cy += 14;
+  drawRadar(ctx, x + w / 2, cy + R + 30, R, cats, avg, draw);
+  cy += 2 * (R + 30) + 14;
+  ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+  cats.forEach((c, i) => {
+    const v = avg[c.titulo];
+    ctx.font = '400 19px "Source Serif 4", serif';
+    const lines = wrapLines(ctx, c.titulo + (v != null ? ' — ' + fmt1(v) : ''), w - pad * 2 - 30);
+    if (draw) {
+      ctx.font = '700 19px "Playfair Display", serif'; ctx.fillStyle = '#c8973a';
+      ctx.fillText(String(i + 1), x + pad, cy);
+      ctx.font = '400 19px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(26,39,68,0.75)';
+    }
+    lines.forEach(l => { if (draw) ctx.fillText(l, x + pad + 30, cy); cy += 26; });
+    cy += 4;
+  });
+  return cy + pad - 4 - y;
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+}
+
+function layoutSheet(ctx, draw, H) {
+  const { W, PAD } = SHEET;
+  const titulo = document.getElementById('sheetTitle').value.trim() || 'Feedback';
+  const cw = W - PAD * 2;
+  if (draw) { ctx.fillStyle = '#faf8f3'; ctx.fillRect(0, 0, W, H); }
+
+  // Encabezado
+  let y = 0;
+  ctx.font = '700 62px "Playfair Display", serif';
+  const titleLines = wrapLines(ctx, titulo, cw);
+  ctx.font = '600 42px "Playfair Display", serif';
+  const nameLines = wrapLines(ctx, CURRENT.fellow, cw);
+  const headH = 64 + 30 + titleLines.length * 74 + 8 + nameLines.length * 52 + 48;
+  if (draw) {
+    ctx.fillStyle = '#1a2744'; ctx.fillRect(0, 0, W, headH);
+    ctx.fillStyle = '#c8973a'; ctx.fillRect(0, headH - 8, W, 8);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.font = '700 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(255,255,255,0.55)';
+    ctx.fillText('EQUIPO DE RODILLA UC  ·  FELLOWSHIP', PAD, 64);
+  }
+  y = 64 + 30 + 14;
+  ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+  titleLines.forEach(l => { if (draw) { ctx.font = '700 62px "Playfair Display", serif'; ctx.fillStyle = '#c8973a'; ctx.fillText(l, PAD, y); } y += 74; });
+  y += 8;
+  nameLines.forEach(l => { if (draw) { ctx.font = '600 42px "Playfair Display", serif'; ctx.fillStyle = '#ffffff'; ctx.fillText(l, PAD, y); } y += 52; });
+  y = headH + 44;
+
+  // Radares
+  const grupos = COHORTE_META.grupos || [];
+  const hasData = Object.values(CURRENT.avgByTitulo).some(v => v != null);
+  if (grupos.length && hasData) {
+    if (draw) {
+      ctx.font = '700 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(26,39,68,0.5)';
+      ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.fillText('EVALUACIÓN PROMEDIO DEL STAFF  (ESCALA 1–7)', PAD, y);
+    }
+    y += 40;
+    const cols = Math.min(grupos.length, 2), gap = 28;
+    const cardW = (cw - gap * (cols - 1)) / cols;
+    for (let r = 0; r < grupos.length; r += cols) {
+      const row = grupos.slice(r, r + cols);
+      const hs = row.map((g, k) => radarCard(ctx, 0, 0, cardW, 0, r + k, g,
+        COHORTE_META.categorias.filter(c => c.grupo === g.id), CURRENT.avgByTitulo, false));
+      const rowH = Math.max(...hs);
+      if (draw) row.forEach((g, k) => radarCard(ctx, PAD + k * (cardW + gap), y, cardW, rowH, r + k, g,
+        COHORTE_META.categorias.filter(c => c.grupo === g.id), CURRENT.avgByTitulo, true));
+      y += rowH + gap;
+    }
+    y += 12;
+  }
+
+  // Comentarios marcados
+  const sel = CURRENT.items.filter(i => CURRENT.selected.has(i.key));
+  [['pos', 'Fortalezas', '#2a6041'], ['neg', 'Oportunidades de mejora', '#c46020']].forEach(([tipo, tit, color]) => {
+    const list = sel.filter(i => i.tipo === tipo);
+    if (!list.length) return;
+    if (draw) {
+      ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.font = '700 34px "Playfair Display", serif'; ctx.fillStyle = color;
+      ctx.fillText(tit, PAD, y);
+      ctx.fillRect(PAD, y + 50, cw, 3);
+    }
+    y += 76;
+    list.forEach(it => {
+      ctx.font = '400 26px "Source Serif 4", serif';
+      const lines = wrapLines(ctx, it.texto, cw - 34);
+      if (draw) {
+        ctx.fillStyle = color; ctx.beginPath(); ctx.arc(PAD + 8, y + 17, 6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#1a2744'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      }
+      lines.forEach(l => { if (draw) ctx.fillText(l, PAD + 34, y); y += 38; });
+      y += 18;
+    });
+    y += 26;
+  });
+
+  // Pie
+  y += 10;
+  if (draw) {
+    ctx.fillStyle = '#d4c9b0'; ctx.fillRect(PAD, y, cw, 1.5);
+    ctx.font = '400 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(26,39,68,0.5)';
+    ctx.textBaseline = 'top'; ctx.textAlign = 'left';
+    ctx.fillText('Equipo de Rodilla UC', PAD, y + 20);
+    ctx.textAlign = 'right';
+    const hoy = new Date().toLocaleDateString('es-CL', { month: 'long', year: 'numeric' });
+    ctx.fillText(hoy.charAt(0).toUpperCase() + hoy.slice(1), W - PAD, y + 20);
+  }
+  y += 20 + 26 + PAD - 10;
+  return y;
+}
+
+async function renderSheet() {
+  try {
+    await Promise.all([
+      document.fonts.load('700 62px "Playfair Display"'),
+      document.fonts.load('600 42px "Playfair Display"'),
+      document.fonts.load('400 26px "Source Serif 4"'),
+      document.fonts.load('700 20px "Source Serif 4"')
+    ]);
+  } catch (e) {}
+  const { W, SCALE } = SHEET;
+  const measure = document.createElement('canvas').getContext('2d');
+  const H = Math.ceil(layoutSheet(measure, false, 0));
+  const canvas = document.createElement('canvas');
+  canvas.width = W * SCALE; canvas.height = H * SCALE;
+  const ctx = canvas.getContext('2d');
+  ctx.scale(SCALE, SCALE);
+  layoutSheet(ctx, true, H);
+  sheetBlob = await new Promise(res => canvas.toBlob(res, 'image/png'));
+  const img = document.getElementById('sheetPreview');
+  if (img.dataset.url) URL.revokeObjectURL(img.dataset.url);
+  img.dataset.url = URL.createObjectURL(sheetBlob);
+  img.src = img.dataset.url;
+}
+
+function scheduleSheetRender() {
+  clearTimeout(sheetTimer);
+  sheetTimer = setTimeout(renderSheet, 250);
+}
+
+function openSheet() {
+  if (!CURRENT) return;
+  document.getElementById('sheetModal').classList.add('open');
+  renderSheet();
+}
+function closeSheet() { document.getElementById('sheetModal').classList.remove('open'); }
+
+function sheetFileName() {
+  const t = (document.getElementById('sheetTitle').value || 'feedback') + ' ' + CURRENT.fellow;
+  return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase() + '.png';
+}
+
+async function shareSheet() {
+  if (!sheetBlob) return;
+  const file = new File([sheetBlob], sheetFileName(), { type: 'image/png' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: document.getElementById('sheetTitle').value }); }
+    catch (e) { /* cancelado por el usuario */ }
+  } else {
+    downloadSheet();
+    alert('Este navegador no permite compartir directo. La imagen se descargó: adjúntala en WhatsApp.');
+  }
+}
+
+function downloadSheet() {
+  if (!sheetBlob) return;
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(sheetBlob);
+  a.download = sheetFileName();
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
 (async function () {
