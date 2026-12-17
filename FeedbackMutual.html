@@ -9,23 +9,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#0a4a32;
-    --gold:#6cb33f;
-    --cream:#f7faf7;
+    --navy:#4f5052;
+    --gold:#a5c32a;
+    --cream:#f8f8f6;
     --green:#2f7d4f;
     --green-dark:#256340;
-    --line:#dce6de;
+    --line:#e2e3de;
     --ink:#2a2f3a;
     --muted:#6c6f78;
     --band-i:#8b2e2e;
     --band-lm:#c46020;
     --band-lp:#2f7d4f;
-    --band-lc:#6cb33f;
+    --band-lc:#a5c32a;
   }
   *{box-sizing:border-box;}
   body{
     margin:0;
-    background:#fbfdfb;
+    background:#fcfcfb;
     color:var(--ink);
     font-family:"Source Serif 4",Georgia,serif;
     font-size:16px;
@@ -61,7 +61,7 @@
     width:100%;padding:13px 14px;font-family:inherit;font-size:16px;
     color:var(--ink);background:#fff;border:1px solid var(--line);
     border-radius:8px;appearance:none;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236cb33f' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a5c32a' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat:no-repeat;background-position:right 16px center;
   }
   select.evaluador:focus{outline:none;border-color:var(--gold);}
@@ -84,11 +84,11 @@
     font-family:"Playfair Display",serif;font-weight:700;font-size:30px;
     color:var(--navy);min-width:58px;text-align:center;
   }
-  .score-val.empty{color:#b5c4b8;font-size:24px;}
+  .score-val.empty{color:#c2c3bd;font-size:24px;}
   .slider-c{flex:1;}
   input[type=range]{
     -webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;
-    background:linear-gradient(90deg,var(--gold) 0%,var(--gold) 50%,#d5e0d7 50%,#d5e0d7 100%);
+    background:linear-gradient(90deg,var(--gold) 0%,var(--gold) 50%,#dcddd8 50%,#dcddd8 100%);
     outline:none;margin:0;
   }
   input[type=range]::-webkit-slider-thumb{
@@ -117,13 +117,13 @@
     resize:vertical;line-height:1.45;
   }
   textarea:focus{outline:none;border-color:var(--gold);}
-  textarea:disabled{background:#edf2ee;}
+  textarea:disabled{background:#f0f0ee;}
 
   /* PAUTA (10 categorías) */
   .pauta-block{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px;}
   .pauta-title{
     font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
-    color:rgba(10,74,50,.5);margin-bottom:12px;
+    color:rgba(79,80,82,.5);margin-bottom:12px;
   }
   .grupo-block{margin-bottom:8px;}
   .grupo-block + .grupo-block{margin-top:6px;padding-top:16px;border-top:1px solid var(--line);}
@@ -134,7 +134,7 @@
   }
   .grupo-num{
     display:flex;align-items:center;justify-content:center;
-    width:22px;height:22px;border-radius:50%;background:var(--gold-pale,#e6f3dc);
+    width:22px;height:22px;border-radius:50%;background:var(--gold-pale,#f1f6d9);
     color:var(--navy);font-size:12px;font-weight:700;flex-shrink:0;
   }
   .cat{margin-bottom:16px;}
@@ -162,7 +162,7 @@
   }
 
   .pending{
-    background:#f2f9ec;border:1px solid #cde8b8;border-radius:8px;color:#3d6e1e;
+    background:#f7fae8;border:1px solid #e3edb5;border-radius:8px;color:#5f7a0e;
     font-size:14px;padding:12px 14px;margin:6px 0 16px;
   }
   .pending.hidden{display:none;}
@@ -357,7 +357,7 @@ function paintSlider(el){
   const min = parseFloat(el.min), max = parseFloat(el.max);
   const pct = ((el.value - min) / (max - min)) * 100;
   el.style.background =
-    `linear-gradient(90deg,var(--gold) 0%,var(--gold) ${pct}%,#d5e0d7 ${pct}%,#d5e0d7 100%)`;
+    `linear-gradient(90deg,var(--gold) 0%,var(--gold) ${pct}%,#dcddd8 ${pct}%,#dcddd8 100%)`;
 }
 
 function wireCard(i){

@@ -7,20 +7,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
 <style>
   :root {
-    --navy: #0a4a32;
-    --navy-mid: #0f5c40;
-    --gold: #6cb33f;
-    --gold-light: #a8d888;
-    --gold-pale: #e6f3dc;
-    --cream: #f7faf7;
-    --warm-gray: #e9efe9;
-    --green: #1d6a8a;
-    --green-light: #e5f1f6;
+    --navy: #4f5052;
+    --navy-mid: #646567;
+    --gold: #a5c32a;
+    --gold-light: #d4e57f;
+    --gold-pale: #f1f6d9;
+    --cream: #f8f8f6;
+    --warm-gray: #ececea;
+    --green: #5f7a0e;
+    --green-light: #f1f6d9;
     --red-accent: #8b2e2e;
     --red-light: #f5eaea;
     --orange: #c46020;
     --orange-light: #fdf0e6;
-    --border: #c8d5cb;
+    --border: #d3d4cf;
     --font-display: 'Playfair Display', serif;
     --font-body: 'Source Serif 4', serif;
   }
@@ -59,7 +59,7 @@
     font-size: 1.6rem;
   }
   .pin-screen h2 { font-family: var(--font-display); font-size: 1.2rem; color: var(--navy); text-align: center; }
-  .pin-screen p { font-size: 0.82rem; color: rgba(10,74,50,0.55); text-align: center; font-style: italic; }
+  .pin-screen p { font-size: 0.82rem; color: rgba(79,80,82,0.55); text-align: center; font-style: italic; }
   .pin-input {
     width: 100%;
     padding: 12px 16px;
@@ -104,7 +104,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.07em;
-    color: rgba(10,74,50,0.55);
+    color: rgba(79,80,82,0.55);
     margin-bottom: 6px;
   }
   .fellow-select {
@@ -118,7 +118,7 @@
     font-weight: 600;
     color: var(--navy);
     appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236cb33f' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a5c32a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 12px center;
     cursor: pointer;
@@ -130,13 +130,13 @@
   .loading {
     text-align: center;
     padding: 48px 24px;
-    color: rgba(10,74,50,0.4);
+    color: rgba(79,80,82,0.4);
     font-style: italic;
     font-size: 0.85rem;
   }
 
   .empty-state { text-align: center; padding: 48px 24px; }
-  .empty-state p { color: rgba(10,74,50,0.45); font-style: italic; font-size: 0.85rem; line-height: 1.6; }
+  .empty-state p { color: rgba(79,80,82,0.45); font-style: italic; font-size: 0.85rem; line-height: 1.6; }
 
   .stats-row {
     display: grid;
@@ -160,7 +160,7 @@
   }
   .stat-label {
     font-size: 0.72rem;
-    color: rgba(10,74,50,0.55);
+    color: rgba(79,80,82,0.55);
     margin-top: 4px;
     text-transform: uppercase;
     letter-spacing: 0.05em;
@@ -169,8 +169,8 @@
   .band-I  { background: var(--red-light);    color: var(--red-accent); }
   .band-LM { background: var(--orange-light); color: var(--orange); }
   .band-LP { background: var(--green-light);  color: var(--green); }
-  .band-LC { background: var(--gold-pale);    color: #3d6e1e; }
-  .band-na { background: var(--warm-gray);    color: rgba(10,74,50,0.5); }
+  .band-LC { background: var(--gold-pale);    color: #5f7a0e; }
+  .band-na { background: var(--warm-gray);    color: rgba(79,80,82,0.5); }
 
   .comentarios-block {
     background: var(--warm-gray);
@@ -188,7 +188,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    color: rgba(10,74,50,0.5);
+    color: rgba(79,80,82,0.5);
     display: block;
     margin-bottom: 4px;
   }
@@ -197,7 +197,7 @@
     width: 100%;
     padding: 11px;
     background: transparent;
-    color: rgba(10,74,50,0.4);
+    color: rgba(79,80,82,0.4);
     border: 1px solid var(--border);
     border-radius: 8px;
     font-family: var(--font-body);
@@ -224,7 +224,7 @@
   }
   .grade-row:last-child { border-bottom: none; }
   .grade-evaluador { font-size: 0.82rem; color: var(--navy); font-weight: 600; }
-  .grade-fecha { font-size: 0.68rem; color: rgba(10,74,50,0.45); margin-top: 1px; }
+  .grade-fecha { font-size: 0.68rem; color: rgba(79,80,82,0.45); margin-top: 1px; }
   .grade-val {
     font-family: var(--font-display); font-weight: 700; font-size: 0.85rem;
     padding: 3px 11px; border-radius: 14px; flex-shrink: 0;
@@ -248,7 +248,7 @@
   .radar-svg { display: block; width: 100%; height: auto; }
   .radar-grid { fill: none; stroke: var(--border); stroke-width: 1; }
   .radar-axis { stroke: var(--border); stroke-width: 1; }
-  .radar-data { fill: rgba(108,179,63,0.28); stroke: var(--gold); stroke-width: 2; stroke-linejoin: round; }
+  .radar-data { fill: rgba(181,211,52,0.28); stroke: var(--gold); stroke-width: 2; stroke-linejoin: round; }
   .radar-dot { fill: var(--navy); }
   .radar-label {
     font-family: var(--font-body); font-size: 9px; font-weight: 700;
@@ -256,12 +256,12 @@
   }
   .radar-val {
     font-family: var(--font-display); font-size: 9px; font-weight: 700;
-    fill: #3d6e1e; text-anchor: middle; dominant-baseline: middle;
+    fill: #5f7a0e; text-anchor: middle; dominant-baseline: middle;
   }
   .radar-legend { margin-top: 6px; }
   .radar-legend-item {
     display: flex; align-items: baseline; gap: 7px;
-    font-size: 0.72rem; color: rgba(10,74,50,0.65);
+    font-size: 0.72rem; color: rgba(79,80,82,0.65);
     padding: 3px 0;
   }
   .radar-legend-num {
@@ -279,7 +279,7 @@
   }
   .comment-meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
   .comment-evaluador { font-size: 0.8rem; font-weight: 600; color: var(--navy); }
-  .comment-fecha { font-size: 0.68rem; color: rgba(10,74,50,0.45); }
+  .comment-fecha { font-size: 0.68rem; color: rgba(79,80,82,0.45); }
 
   /* COMENTARIOS AGRUPADOS */
   .fb-group { margin-top: 18px; }
@@ -292,7 +292,7 @@
   .fb-group.neg .fb-group-head { color: var(--orange); }
   .fb-toggle-all {
     background: none; border: none; font-family: var(--font-body); font-size: 0.72rem;
-    color: rgba(10,74,50,0.5); text-decoration: underline; cursor: pointer;
+    color: rgba(79,80,82,0.5); text-decoration: underline; cursor: pointer;
   }
   .fb-item {
     display: flex; gap: 10px; align-items: flex-start;
@@ -306,11 +306,11 @@
   .fb-group.pos .fb-item.checked { border-color: var(--green); background: var(--green-light); }
   .fb-group.neg .fb-item.checked { border-color: var(--orange); background: var(--orange-light); }
   .fb-text { font-size: 0.84rem; line-height: 1.5; color: var(--navy); white-space: pre-line; }
-  .fb-meta { font-size: 0.66rem; color: rgba(10,74,50,0.45); margin-top: 3px; }
+  .fb-meta { font-size: 0.66rem; color: rgba(79,80,82,0.45); margin-top: 3px; }
 
   .sheet-bar {
     position: sticky; bottom: 0; z-index: 50;
-    background: linear-gradient(to top, var(--cream) 70%, rgba(247,250,247,0));
+    background: linear-gradient(to top, var(--cream) 70%, rgba(248,248,246,0));
     padding: 14px 0 12px; margin-top: 10px;
   }
   .sheet-btn {
@@ -322,7 +322,7 @@
   /* MODAL HOJA */
   .sheet-modal {
     display: none; position: fixed; inset: 0; z-index: 200;
-    background: rgba(10,74,50,0.75); overflow-y: auto; padding: 16px;
+    background: rgba(79,80,82,0.75); overflow-y: auto; padding: 16px;
   }
   .sheet-modal.open { display: block; }
   .sheet-panel {
@@ -331,7 +331,7 @@
   }
   .sheet-panel label {
     display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
-    letter-spacing: 0.07em; color: rgba(10,74,50,0.55); margin-bottom: 6px;
+    letter-spacing: 0.07em; color: rgba(79,80,82,0.55); margin-bottom: 6px;
   }
   .sheet-title-input {
     width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px;
@@ -351,7 +351,7 @@
   .btn-download { background: var(--navy); color: var(--gold); }
   .btn-close {
     grid-column: 1 / -1; background: transparent !important;
-    color: rgba(10,74,50,0.5) !important; border: 1px solid var(--border) !important;
+    color: rgba(79,80,82,0.5) !important; border: 1px solid var(--border) !important;
     font-family: var(--font-body) !important; font-weight: 400 !important;
   }
 </style>
@@ -696,7 +696,7 @@ function drawRadar(ctx, cx, cy, R, cats, avg, draw) {
   if (!draw) return;
   const n = cats.length, step = 360 / n;
   const pt = (r, i) => polarPoint(cx, cy, r, i * step);
-  ctx.lineWidth = 1.5; ctx.strokeStyle = '#c8d5cb';
+  ctx.lineWidth = 1.5; ctx.strokeStyle = '#d3d4cf';
   [1/3, 2/3, 1].forEach(f => {
     ctx.beginPath();
     cats.forEach((c, i) => { const p = pt(R * f, i); i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y); });
@@ -705,20 +705,20 @@ function drawRadar(ctx, cx, cy, R, cats, avg, draw) {
   cats.forEach((c, i) => { const p = pt(R, i); ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p.x, p.y); ctx.stroke(); });
   const dps = cats.map((c, i) => { const v = avg[c.titulo]; return pt(v != null ? Math.max((v - 1) / 6 * R, 0) : 0, i); });
   ctx.beginPath(); dps.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)); ctx.closePath();
-  ctx.fillStyle = 'rgba(108,179,63,0.28)'; ctx.fill();
-  ctx.lineWidth = 3; ctx.strokeStyle = '#6cb33f'; ctx.lineJoin = 'round'; ctx.stroke();
+  ctx.fillStyle = 'rgba(181,211,52,0.28)'; ctx.fill();
+  ctx.lineWidth = 3; ctx.strokeStyle = '#a5c32a'; ctx.lineJoin = 'round'; ctx.stroke();
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   cats.forEach((c, i) => {
     const d = dps[i];
-    ctx.fillStyle = '#0a4a32'; ctx.beginPath(); ctx.arc(d.x, d.y, 5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#4f5052'; ctx.beginPath(); ctx.arc(d.x, d.y, 5, 0, Math.PI * 2); ctx.fill();
     const lp = pt(R + 26, i);
-    ctx.font = '700 22px "Source Serif 4", serif'; ctx.fillStyle = '#0a4a32';
+    ctx.font = '700 22px "Source Serif 4", serif'; ctx.fillStyle = '#4f5052';
     ctx.fillText(String(i + 1), lp.x, lp.y);
     const v = avg[c.titulo];
     if (v != null) {
       const rv = (v - 1) / 6 * R;
       const vp = pt(rv + 20 > R - 8 ? rv - 24 : rv + 20, i);
-      ctx.font = '700 19px "Playfair Display", serif'; ctx.fillStyle = '#3d6e1e';
+      ctx.font = '700 19px "Playfair Display", serif'; ctx.fillStyle = '#5f7a0e';
       ctx.fillText(fmt1(v), vp.x, vp.y);
     }
   });
@@ -729,12 +729,12 @@ function radarCard(ctx, x, y, w, h, gi, grupo, cats, avg, draw) {
   const pad = 24, R = 130;
   let cy = y + pad;
   if (draw) {
-    ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#c8d5cb'; ctx.lineWidth = 1.5;
+    ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#d3d4cf'; ctx.lineWidth = 1.5;
     roundRect(ctx, x, y, w, h, 16); ctx.fill(); ctx.stroke();
   }
   ctx.font = '700 25px "Playfair Display", serif';
   const tl = wrapLines(ctx, `${gi + 1}. ${grupo.titulo}`, w - pad * 2);
-  ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = '#0a4a32';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = '#4f5052';
   tl.forEach(l => { if (draw) ctx.fillText(l, x + w / 2, cy); cy += 32; });
   cy += 14;
   drawRadar(ctx, x + w / 2, cy + R + 30, R, cats, avg, draw);
@@ -745,9 +745,9 @@ function radarCard(ctx, x, y, w, h, gi, grupo, cats, avg, draw) {
     ctx.font = '400 19px "Source Serif 4", serif';
     const lines = wrapLines(ctx, c.titulo + (v != null ? ' — ' + fmt1(v) : ''), w - pad * 2 - 30);
     if (draw) {
-      ctx.font = '700 19px "Playfair Display", serif'; ctx.fillStyle = '#6cb33f';
+      ctx.font = '700 19px "Playfair Display", serif'; ctx.fillStyle = '#a5c32a';
       ctx.fillText(String(i + 1), x + pad, cy);
-      ctx.font = '400 19px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(10,74,50,0.75)';
+      ctx.font = '400 19px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(79,80,82,0.75)';
     }
     lines.forEach(l => { if (draw) ctx.fillText(l, x + pad + 30, cy); cy += 26; });
     cy += 4;
@@ -765,7 +765,7 @@ function layoutSheet(ctx, draw, H) {
   const { W, PAD } = SHEET;
   const titulo = document.getElementById('sheetTitle').value.trim() || 'Feedback';
   const cw = W - PAD * 2;
-  if (draw) { ctx.fillStyle = '#f7faf7'; ctx.fillRect(0, 0, W, H); }
+  if (draw) { ctx.fillStyle = '#f8f8f6'; ctx.fillRect(0, 0, W, H); }
 
   // Encabezado
   let y = 0;
@@ -775,15 +775,15 @@ function layoutSheet(ctx, draw, H) {
   const nameLines = wrapLines(ctx, CURRENT.fellow, cw);
   const headH = 64 + 30 + titleLines.length * 74 + 8 + nameLines.length * 52 + 48;
   if (draw) {
-    ctx.fillStyle = '#0a4a32'; ctx.fillRect(0, 0, W, headH);
-    ctx.fillStyle = '#6cb33f'; ctx.fillRect(0, headH - 8, W, 8);
+    ctx.fillStyle = '#4f5052'; ctx.fillRect(0, 0, W, headH);
+    ctx.fillStyle = '#a5c32a'; ctx.fillRect(0, headH - 8, W, 8);
     ctx.textAlign = 'left'; ctx.textBaseline = 'top';
     ctx.font = '700 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(255,255,255,0.55)';
     ctx.fillText('EQUIPO DE RODILLA MUTUAL  ·  FELLOWSHIP', PAD, 64);
   }
   y = 64 + 30 + 14;
   ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-  titleLines.forEach(l => { if (draw) { ctx.font = '700 62px "Playfair Display", serif'; ctx.fillStyle = '#6cb33f'; ctx.fillText(l, PAD, y); } y += 74; });
+  titleLines.forEach(l => { if (draw) { ctx.font = '700 62px "Playfair Display", serif'; ctx.fillStyle = '#a5c32a'; ctx.fillText(l, PAD, y); } y += 74; });
   y += 8;
   nameLines.forEach(l => { if (draw) { ctx.font = '600 42px "Playfair Display", serif'; ctx.fillStyle = '#ffffff'; ctx.fillText(l, PAD, y); } y += 52; });
   y = headH + 44;
@@ -793,7 +793,7 @@ function layoutSheet(ctx, draw, H) {
   const hasData = Object.values(CURRENT.avgByTitulo).some(v => v != null);
   if (grupos.length && hasData) {
     if (draw) {
-      ctx.font = '700 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(10,74,50,0.5)';
+      ctx.font = '700 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(79,80,82,0.5)';
       ctx.textAlign = 'left'; ctx.textBaseline = 'top';
       ctx.fillText('EVALUACIÓN PROMEDIO DEL STAFF  (ESCALA 1–7)', PAD, y);
     }
@@ -814,7 +814,7 @@ function layoutSheet(ctx, draw, H) {
 
   // Comentarios marcados
   const sel = CURRENT.items.filter(i => CURRENT.selected.has(i.key));
-  [['pos', 'Fortalezas', '#1d6a8a'], ['neg', 'Oportunidades de mejora', '#c46020']].forEach(([tipo, tit, color]) => {
+  [['pos', 'Fortalezas', '#5f7a0e'], ['neg', 'Oportunidades de mejora', '#c46020']].forEach(([tipo, tit, color]) => {
     const list = sel.filter(i => i.tipo === tipo);
     if (!list.length) return;
     if (draw) {
@@ -829,7 +829,7 @@ function layoutSheet(ctx, draw, H) {
       const lines = wrapLines(ctx, it.texto, cw - 34);
       if (draw) {
         ctx.fillStyle = color; ctx.beginPath(); ctx.arc(PAD + 8, y + 17, 6, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#0a4a32'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+        ctx.fillStyle = '#4f5052'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
       }
       lines.forEach(l => { if (draw) ctx.fillText(l, PAD + 34, y); y += 38; });
       y += 18;
@@ -840,8 +840,8 @@ function layoutSheet(ctx, draw, H) {
   // Pie
   y += 10;
   if (draw) {
-    ctx.fillStyle = '#c8d5cb'; ctx.fillRect(PAD, y, cw, 1.5);
-    ctx.font = '400 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(10,74,50,0.5)';
+    ctx.fillStyle = '#d3d4cf'; ctx.fillRect(PAD, y, cw, 1.5);
+    ctx.font = '400 20px "Source Serif 4", serif'; ctx.fillStyle = 'rgba(79,80,82,0.5)';
     ctx.textBaseline = 'top'; ctx.textAlign = 'left';
     ctx.fillText('Equipo de Rodilla Mutual', PAD, y + 20);
     ctx.textAlign = 'right';
